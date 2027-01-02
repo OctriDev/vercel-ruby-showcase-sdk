@@ -54,8 +54,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -98,8 +97,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :access_group, :entitlements_added, :entitlements_removed, :name, :previous_name,
-                :previous_team_permissions, :previous_team_roles, :team_permissions, :team_roles
+    attr_reader :access_group,
+                :entitlements_added,
+                :entitlements_removed,
+                :name,
+                :previous_name,
+                :previous_team_permissions,
+                :previous_team_roles,
+                :team_permissions,
+                :team_roles
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -125,8 +131,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -155,8 +160,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :username
@@ -222,8 +226,7 @@ module OctridevVercel
       price: 'price'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :currency, :price
@@ -319,8 +322,18 @@ module OctridevVercel
       deployment deployment_id old_deployment_id redirect_status_code target
     ].freeze
 
-    attr_reader :alias_, :alias_id, :alias_updated_at, :deployment, :deployment_id, :deployment_url,
-                :old_deployment_id, :redirect, :redirect_status_code, :rule_count, :system, :target
+    attr_reader :alias_,
+                :alias_id,
+                :alias_updated_at,
+                :deployment,
+                :deployment_id,
+                :deployment_url,
+                :old_deployment_id,
+                :redirect,
+                :redirect_status_code,
+                :rule_count,
+                :system,
+                :target
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -424,8 +437,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name
@@ -453,8 +465,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name
@@ -523,8 +534,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[alias_ alias_id deployment_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[deployment_id].freeze
 
     attr_reader :alias_, :alias_id, :deployment_id, :name
@@ -554,8 +564,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :alias_, :email, :username
@@ -583,8 +592,7 @@ module OctridevVercel
       alias_: 'alias'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :alias_
@@ -613,8 +621,7 @@ module OctridevVercel
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :alias_, :email
@@ -645,8 +652,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :alias_, :alias_id, :project_id, :project_name

@@ -14,8 +14,7 @@ module OctridevVercel
           ready_state: 'readyState'
         }.freeze
         REQUIRED_FIELDS = %i[deployment_id deployment_created_at event_at].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :deployment_id, :deployment_created_at, :event_at, :ready_state
@@ -68,8 +67,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :invocation_id, :invocation_attempt, :job_definition_id, :job_run_attempt,
-                    :task_definition_id, :attempt, :created_at, :started, :completed,
+        attr_reader :invocation_id,
+                    :invocation_attempt,
+                    :job_definition_id,
+                    :job_run_attempt,
+                    :task_definition_id,
+                    :attempt,
+                    :created_at,
+                    :started,
+                    :completed,
                     :deployment_binding
 
         def initialize(**attributes)
@@ -170,6 +176,7 @@ module OctridevVercel
 
       class GetVercelCiInvocationTreeResponse
         include ::Enumerable
+
         FIELDS = {
           invocation: 'invocation',
           repositories: 'repositories',
@@ -218,8 +225,7 @@ module OctridevVercel
           reason: 'reason'
         }.freeze
         REQUIRED_FIELDS = %i[reason].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :reason
@@ -247,8 +253,7 @@ module OctridevVercel
           started_at: 'startedAt'
         }.freeze
         REQUIRED_FIELDS = %i[started_at].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :started_at
@@ -276,8 +281,7 @@ module OctridevVercel
           reason: 'reason'
         }.freeze
         REQUIRED_FIELDS = %i[reason].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :reason
@@ -307,8 +311,7 @@ module OctridevVercel
           snapshotted_at: 'snapshottedAt'
         }.freeze
         REQUIRED_FIELDS = %i[sandbox_snapshot_id working_directory].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :sandbox_snapshot_id, :working_directory, :snapshotted_at
@@ -338,8 +341,7 @@ module OctridevVercel
           ready_at: 'readyAt'
         }.freeze
         REQUIRED_FIELDS = %i[sandbox_name working_directory].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :sandbox_name, :working_directory, :ready_at

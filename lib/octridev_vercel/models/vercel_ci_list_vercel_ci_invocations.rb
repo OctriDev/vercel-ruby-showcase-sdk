@@ -10,8 +10,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -71,7 +70,7 @@ module OctridevVercel
     GITLAB = 'gitlab'
     BITBUCKET = 'bitbucket'
     VERCEL = 'vercel'
-    VALUES = ['github', 'gitlab', 'bitbucket', 'vercel'].freeze
+    VALUES = %w[github gitlab bitbucket vercel].freeze
     def self.from_value(value)
       value
     end
@@ -85,8 +84,7 @@ module OctridevVercel
       limit: 'limit'
     }.freeze
     REQUIRED_FIELDS = %i[code name message limit].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :name, :message, :limit
@@ -216,6 +214,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -258,7 +257,7 @@ module OctridevVercel
   module ListVercelCiInvocationsSource
     VERCEL_CI = 'vercel-ci'
     VERCEL_NATIVE_CHECKS = 'vercel-native-checks'
-    VALUES = ['vercel-ci', 'vercel-native-checks'].freeze
+    VALUES = %w[vercel-ci vercel-native-checks].freeze
     def self.from_value(value)
       value
     end
@@ -277,10 +276,10 @@ module OctridevVercel
     JOBS_ON_HIVE_FAILED = 'jobs_on_hive_failed'
     AWAITING_JOBS = 'awaiting_jobs'
     COMPLETED = 'completed'
-    VALUES = [
-      'new', 'skipped', 'bootstrapping', 'bootstrapping_failed', 'snapshotted', 'sandbox_named',
-      'jobs_on_hive_clone_dispatched', 'jobs_on_hive_dispatched', 'jobs_on_hive_completed',
-      'jobs_on_hive_failed', 'awaiting_jobs', 'completed'
+    VALUES = %w[
+      new skipped bootstrapping bootstrapping_failed snapshotted sandbox_named
+      jobs_on_hive_clone_dispatched jobs_on_hive_dispatched jobs_on_hive_completed
+      jobs_on_hive_failed awaiting_jobs completed
     ].freeze
     def self.from_value(value)
       value
@@ -293,8 +292,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -355,8 +353,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -417,8 +414,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -481,8 +477,7 @@ module OctridevVercel
       limit: 'limit'
     }.freeze
     REQUIRED_FIELDS = %i[code name message limit].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :name, :message, :limit
@@ -543,8 +538,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -605,8 +599,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -667,8 +660,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message

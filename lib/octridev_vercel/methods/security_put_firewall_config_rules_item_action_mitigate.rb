@@ -106,7 +106,13 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :id, :name, :description, :active, :condition_group, :action, :valid,
+        attr_reader :id,
+                    :name,
+                    :description,
+                    :active,
+                    :condition_group,
+                    :action,
+                    :valid,
                     :validation_errors
 
         def initialize(**attributes)
@@ -288,7 +294,13 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :id, :name, :description, :active, :condition_group, :action, :valid,
+        attr_reader :id,
+                    :name,
+                    :description,
+                    :active,
+                    :condition_group,
+                    :action,
+                    :valid,
                     :validation_errors
 
         def initialize(**attributes)
@@ -370,7 +382,12 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :firewall_enabled, :managed_rules, :rules, :rulesets, :ips, :bot_id_enabled,
+        attr_reader :firewall_enabled,
+                    :managed_rules,
+                    :rules,
+                    :rulesets,
+                    :ips,
+                    :bot_id_enabled,
                     :log_headers
         # @return [PutFirewallConfigCrs] Custom Ruleset
         attr_reader :crs

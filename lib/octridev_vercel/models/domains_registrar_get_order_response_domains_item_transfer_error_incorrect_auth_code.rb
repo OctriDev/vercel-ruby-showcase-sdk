@@ -73,8 +73,7 @@ module OctridevVercel
       num_days_until_transferrable: 'numDaysUntilTransferrable'
     }.freeze
     REQUIRED_FIELDS = %i[num_days_until_transferrable].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :num_days_until_transferrable
@@ -303,8 +302,7 @@ module OctridevVercel
       details: 'details'
     }.freeze
     REQUIRED_FIELDS = %i[code].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[details].freeze
 
     attr_reader :code, :details
@@ -384,6 +382,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['purchaseType']]&.call
       return type.from_hash(hash) if type
 
@@ -488,9 +487,9 @@ module OctridevVercel
     COUNTRY = 'country'
     COMPANY_NAME = 'companyName'
     FAX = 'fax'
-    VALUES = [
-      'firstName', 'lastName', 'email', 'phone', 'address1', 'address2', 'city', 'state', 'zip',
-      'country', 'companyName', 'fax'
+    VALUES = %w[
+      firstName lastName email phone address1 address2 city state zip
+      country companyName fax
     ].freeze
     def self.from_value(value)
       value
@@ -517,7 +516,7 @@ module OctridevVercel
     FAILED = 'failed'
     REFUNDED = 'refunded'
     REFUND_FAILED = 'refund-failed'
-    VALUES = ['pending', 'completed', 'failed', 'refunded', 'refund-failed'].freeze
+    VALUES = %w[pending completed failed refunded refund-failed].freeze
     def self.from_value(value)
       value
     end
@@ -616,9 +615,9 @@ module OctridevVercel
     COUNTRY = 'country'
     COMPANY_NAME = 'companyName'
     FAX = 'fax'
-    VALUES = [
-      'firstName', 'lastName', 'email', 'phone', 'address1', 'address2', 'city', 'state', 'zip',
-      'country', 'companyName', 'fax'
+    VALUES = %w[
+      firstName lastName email phone address1 address2 city state zip
+      country companyName fax
     ].freeze
     def self.from_value(value)
       value
@@ -645,7 +644,7 @@ module OctridevVercel
     FAILED = 'failed'
     REFUNDED = 'refunded'
     REFUND_FAILED = 'refund-failed'
-    VALUES = ['pending', 'completed', 'failed', 'refunded', 'refund-failed'].freeze
+    VALUES = %w[pending completed failed refunded refund-failed].freeze
     def self.from_value(value)
       value
     end

@@ -85,6 +85,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -162,7 +163,8 @@ module OctridevVercel
   module UpdateInstallationRequestNotification
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return UpdateInstallationRequestNotificationObject.from_hash(hash)
+
+      UpdateInstallationRequestNotificationObject.from_hash(hash)
     end
   end
 
@@ -170,7 +172,7 @@ module OctridevVercel
     INFO = 'info'
     WARN = 'warn'
     ERROR = 'error'
-    VALUES = ['info', 'warn', 'error'].freeze
+    VALUES = %w[info warn error].freeze
     def self.from_value(value)
       value
     end
@@ -214,7 +216,8 @@ module OctridevVercel
   module UpdateResourceRequestNotification
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return UpdateResourceRequestNotificationObject.from_hash(hash)
+
+      UpdateResourceRequestNotificationObject.from_hash(hash)
     end
   end
 
@@ -222,7 +225,7 @@ module OctridevVercel
     INFO = 'info'
     WARN = 'warn'
     ERROR = 'error'
-    VALUES = ['info', 'warn', 'error'].freeze
+    VALUES = %w[info warn error].freeze
     def self.from_value(value)
       value
     end

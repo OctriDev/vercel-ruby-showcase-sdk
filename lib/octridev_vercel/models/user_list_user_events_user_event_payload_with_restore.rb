@@ -21,7 +21,11 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :config_change_count, :config_changes, :config_version, :project_id, :project_name,
+    attr_reader :config_change_count,
+                :config_changes,
+                :config_version,
+                :project_id,
+                :project_name,
                 :restore
 
     def initialize(**attributes)
@@ -49,8 +53,7 @@ module OctridevVercel
       ruleset_name: 'rulesetName'
     }.freeze
     REQUIRED_FIELDS = %i[project_id rule_groups ruleset_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :rule_groups, :ruleset_name
@@ -119,8 +122,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[consumer_project_id project_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :consumer_project_id, :consumer_project_name, :project_id, :project_name
@@ -151,8 +153,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[new_owner_id previous_owner_id project_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :new_owner_id, :previous_owner_id, :project_id, :project_name
@@ -329,8 +330,7 @@ module OctridevVercel
       to_deployment_id: 'toDeploymentId'
     }.freeze
     REQUIRED_FIELDS = %i[from_deployment_id project_id project_name to_deployment_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :from_deployment_id, :project_id, :project_name, :reason, :to_deployment_id
@@ -361,8 +361,7 @@ module OctridevVercel
       integration_slug: 'integrationSlug'
     }.freeze
     REQUIRED_FIELDS = %i[configuration_id integration_id integration_name integration_slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :configuration_id, :integration_id, :integration_name, :integration_slug
@@ -391,8 +390,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[id username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :username
@@ -432,7 +430,11 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[new_owner].freeze
 
-    attr_reader :configuration_id, :integration_id, :integration_name, :integration_slug, :new_owner,
+    attr_reader :configuration_id,
+                :integration_id,
+                :integration_name,
+                :integration_slug,
+                :new_owner,
                 :user_id
 
     def initialize(**attributes)
@@ -466,12 +468,16 @@ module OctridevVercel
     REQUIRED_FIELDS = %i[
       configuration_id confirmed_scopes integration_id integration_name integration_slug owner_id
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :configuration_id, :confirmed_scopes, :integration_id, :integration_name,
-                :integration_slug, :owner_id, :project_ids
+    attr_reader :configuration_id,
+                :confirmed_scopes,
+                :integration_id,
+                :integration_name,
+                :integration_slug,
+                :owner_id,
+                :project_ids
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -499,8 +505,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[configuration_id id name slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :configuration_id, :id, :name, :slug
@@ -565,8 +570,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[configuration_id id name slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :configuration_id, :id, :name, :slug
@@ -631,8 +635,7 @@ module OctridevVercel
       integration_slug: 'integrationSlug'
     }.freeze
     REQUIRED_FIELDS = %i[configuration_id integration_id integration_slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :configuration_id, :integration_id, :integration_name, :integration_slug

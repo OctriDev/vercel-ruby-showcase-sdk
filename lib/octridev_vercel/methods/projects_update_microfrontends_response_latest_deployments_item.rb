@@ -105,12 +105,39 @@ module OctridevVercel
           alias_assigned alias_error alias_final creator monorepo_manager target team_id
         ].freeze
 
-        attr_reader :alias_, :alias_assigned, :alias_error, :alias_final, :automatic_aliases,
-                    :branch_matcher, :building_at, :builds, :checks_conclusion, :checks_state,
-                    :connect_builds_enabled, :connect_configuration_id, :created_at, :created_in,
-                    :creator, :deleted_at, :deployment_hostname, :forced, :id, :meta,
-                    :monorepo_manager, :name, :oidc_token_claims, :plan, :private, :ready_at,
-                    :ready_state, :ready_substate, :requested_at, :target, :team_id, :type, :url,
+        attr_reader :alias_,
+                    :alias_assigned,
+                    :alias_error,
+                    :alias_final,
+                    :automatic_aliases,
+                    :branch_matcher,
+                    :building_at,
+                    :builds,
+                    :checks_conclusion,
+                    :checks_state,
+                    :connect_builds_enabled,
+                    :connect_configuration_id,
+                    :created_at,
+                    :created_in,
+                    :creator,
+                    :deleted_at,
+                    :deployment_hostname,
+                    :forced,
+                    :id,
+                    :meta,
+                    :monorepo_manager,
+                    :name,
+                    :oidc_token_claims,
+                    :plan,
+                    :private,
+                    :ready_at,
+                    :ready_state,
+                    :ready_substate,
+                    :requested_at,
+                    :target,
+                    :team_id,
+                    :type,
+                    :url,
                     :with_cache
         # @return
         #   [UpdateMicrofrontendsResponseLatestDeploymentsItemPreviewCommentsEnabled]
@@ -184,8 +211,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :value

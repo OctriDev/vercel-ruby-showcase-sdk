@@ -48,7 +48,8 @@ module OctridevVercel
   module AddRouteResponseRouteRouteDestination
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return AddRouteResponseRouteRouteDestinationService.from_hash(hash)
+
+      AddRouteResponseRouteRouteDestinationService.from_hash(hash)
     end
   end
 
@@ -75,8 +76,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -147,8 +147,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -223,7 +222,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -244,8 +243,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -316,8 +314,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -392,7 +389,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -412,8 +409,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :suf
@@ -441,8 +437,7 @@ module OctridevVercel
       key: 'key'
     }.freeze
     REQUIRED_FIELDS = %i[key].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :key
@@ -558,7 +553,7 @@ module OctridevVercel
     APPEND = 'append'
     DELETE = 'delete'
     SET = 'set'
-    VALUES = ['append', 'delete', 'set'].freeze
+    VALUES = %w[append delete set].freeze
     def self.from_value(value)
       value
     end
@@ -634,7 +629,8 @@ module OctridevVercel
   module EditRouteResponseRouteRouteDestination
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return EditRouteResponseRouteRouteDestinationService.from_hash(hash)
+
+      EditRouteResponseRouteRouteDestinationService.from_hash(hash)
     end
   end
 

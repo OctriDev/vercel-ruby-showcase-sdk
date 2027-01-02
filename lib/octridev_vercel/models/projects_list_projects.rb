@@ -7,7 +7,7 @@ module OctridevVercel
   module ListProjectsBuildQueueConfiguration
     SKIP_NAMESPACE_QUEUE = 'SKIP_NAMESPACE_QUEUE'
     WAIT_FOR_NAMESPACE_QUEUE = 'WAIT_FOR_NAMESPACE_QUEUE'
-    VALUES = ['SKIP_NAMESPACE_QUEUE', 'WAIT_FOR_NAMESPACE_QUEUE'].freeze
+    VALUES = %w[SKIP_NAMESPACE_QUEUE WAIT_FOR_NAMESPACE_QUEUE].freeze
     def self.from_value(value)
       value
     end
@@ -16,7 +16,7 @@ module OctridevVercel
   module ListProjectsDomainsOrder
     ASC = 'ASC'
     DESC = 'DESC'
-    VALUES = ['ASC', 'DESC'].freeze
+    VALUES = %w[ASC DESC].freeze
     def self.from_value(value)
       value
     end
@@ -25,7 +25,7 @@ module OctridevVercel
   module ListProjectsDomainsProduction
     TRUE = 'true'
     FALSE = 'false'
-    VALUES = ['true', 'false'].freeze
+    VALUES = %w[true false].freeze
     def self.from_value(value)
       value
     end
@@ -34,7 +34,7 @@ module OctridevVercel
   module ListProjectsDomainsRedirects
     TRUE = 'true'
     FALSE = 'false'
-    VALUES = ['true', 'false'].freeze
+    VALUES = %w[true false].freeze
     def self.from_value(value)
       value
     end
@@ -53,8 +53,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[domain reason type value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :domain, :reason, :type, :value
@@ -107,8 +106,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_environment_id git_branch redirect redirect_status_code].freeze
 
-    attr_reader :apex_name, :created_at, :custom_environment_id, :git_branch, :name, :project_id,
-                :redirect, :redirect_status_code, :updated_at
+    attr_reader :apex_name,
+                :created_at,
+                :custom_environment_id,
+                :git_branch,
+                :name,
+                :project_id,
+                :redirect,
+                :redirect_status_code,
+                :updated_at
     # @return
     #   [Array_of_ListProjectsDomainsResponseWithObjectPaginationDomainsItemVerificationItem]
     #   A list of verification challenges, one of which must be completed to verify
@@ -148,8 +154,7 @@ module OctridevVercel
       prev: 'prev'
     }.freeze
     REQUIRED_FIELDS = %i[count next_ prev].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[next_ prev].freeze
 
     attr_reader :count, :next_, :prev
@@ -223,8 +228,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[domain reason type value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :domain, :reason, :type, :value
@@ -277,8 +281,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_environment_id git_branch redirect redirect_status_code].freeze
 
-    attr_reader :apex_name, :created_at, :custom_environment_id, :git_branch, :name, :project_id,
-                :redirect, :redirect_status_code, :updated_at
+    attr_reader :apex_name,
+                :created_at,
+                :custom_environment_id,
+                :git_branch,
+                :name,
+                :project_id,
+                :redirect,
+                :redirect_status_code,
+                :updated_at
     # @return
     #   [Array_of_ListProjectsDomainsResponseWithPaginationPaginationDomainsItemVerificationItem]
     #   A list of verification challenges, one of which must be completed to verify
@@ -406,7 +417,7 @@ module OctridevVercel
   module ListProjectsDomainsTarget
     PRODUCTION = 'production'
     PREVIEW = 'preview'
-    VALUES = ['production', 'preview'].freeze
+    VALUES = %w[production preview].freeze
     def self.from_value(value)
       value
     end
@@ -415,7 +426,7 @@ module OctridevVercel
   module ListProjectsDomainsVerified
     TRUE = 'true'
     FALSE = 'false'
-    VALUES = ['true', 'false'].freeze
+    VALUES = %w[true false].freeze
     def self.from_value(value)
       value
     end
@@ -424,7 +435,7 @@ module OctridevVercel
   module ListProjectsElasticConcurrencyEnabled
     V_1 = '1'
     V_0 = '0'
-    VALUES = ['1', '0'].freeze
+    VALUES = %w[1 0].freeze
     def self.from_value(value)
       value
     end
@@ -433,7 +444,7 @@ module OctridevVercel
   module ListProjectsGitForkProtection
     V_1 = '1'
     V_0 = '0'
-    VALUES = ['1', '0'].freeze
+    VALUES = %w[1 0].freeze
     def self.from_value(value)
       value
     end
@@ -445,8 +456,7 @@ module OctridevVercel
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The protocol-facing OAuth client ID. This may differ from
@@ -519,8 +529,7 @@ module OctridevVercel
       integration_id: 'integrationId'
     }.freeze
     REQUIRED_FIELDS = %i[configuration_id integration_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :configuration_id, :integration_id
@@ -588,8 +597,7 @@ module OctridevVercel
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id
@@ -655,8 +663,7 @@ module OctridevVercel
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The protocol-facing OAuth client ID. This may differ from

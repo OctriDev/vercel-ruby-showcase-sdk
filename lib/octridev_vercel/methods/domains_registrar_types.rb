@@ -76,8 +76,7 @@ module OctridevVercel
           supported_language_codes: 'supportedLanguageCodes'
         }.freeze
         REQUIRED_FIELDS = %i[supported_language_codes].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Hash] The language codes that are supported for the TLD. The key is
@@ -110,8 +109,7 @@ module OctridevVercel
           transfer_price: 'transferPrice'
         }.freeze
         REQUIRED_FIELDS = %i[years purchase_price renewal_price transfer_price].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :purchase_price, :renewal_price, :transfer_price
@@ -141,8 +139,7 @@ module OctridevVercel
           available: 'available'
         }.freeze
         REQUIRED_FIELDS = %i[available].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :available
@@ -173,8 +170,7 @@ module OctridevVercel
           transfer_price: 'transferPrice'
         }.freeze
         REQUIRED_FIELDS = %i[years purchase_price renewal_price transfer_price].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :years, :purchase_price, :renewal_price, :transfer_price
@@ -413,8 +409,7 @@ module OctridevVercel
           auth_code: 'authCode'
         }.freeze
         REQUIRED_FIELDS = %i[auth_code].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :auth_code

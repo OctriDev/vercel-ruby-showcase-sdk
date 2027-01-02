@@ -13,8 +13,7 @@ module OctridevVercel
           snapshotted_at: 'snapshottedAt'
         }.freeze
         REQUIRED_FIELDS = %i[sandbox_snapshot_id working_directory].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :sandbox_snapshot_id, :working_directory, :snapshotted_at
@@ -44,8 +43,7 @@ module OctridevVercel
           ready_at: 'readyAt'
         }.freeze
         REQUIRED_FIELDS = %i[sandbox_name working_directory].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :sandbox_name, :working_directory, :ready_at
@@ -335,9 +333,21 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :invocation_id, :attempt, :team_id, :source, :created_at, :repository_key, :ref,
-                    :commit_sha, :skipped, :bootstrapping_started, :bootstrapping_failed,
-                    :sandbox_snapshotted, :sandbox_named, :job_definitions_created, :completed,
+        attr_reader :invocation_id,
+                    :attempt,
+                    :team_id,
+                    :source,
+                    :created_at,
+                    :repository_key,
+                    :ref,
+                    :commit_sha,
+                    :skipped,
+                    :bootstrapping_started,
+                    :bootstrapping_failed,
+                    :sandbox_snapshotted,
+                    :sandbox_named,
+                    :job_definitions_created,
+                    :completed,
                     :status
         # @return [ListVercelCiInvocationAttemptsResponseAttemptsItemSetupConclusion]
         #   The terminal setup result. Omitted while invocation setup is still running.
@@ -369,6 +379,7 @@ module OctridevVercel
 
       class ListVercelCiInvocationAttemptsResponse
         include ::Enumerable
+
         FIELDS = {
           attempts: 'attempts',
           repositories: 'repositories'
@@ -413,8 +424,7 @@ module OctridevVercel
           reason: 'reason'
         }.freeze
         REQUIRED_FIELDS = %i[reason].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :reason
@@ -442,8 +452,7 @@ module OctridevVercel
           started_at: 'startedAt'
         }.freeze
         REQUIRED_FIELDS = %i[started_at].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :started_at
@@ -471,8 +480,7 @@ module OctridevVercel
           reason: 'reason'
         }.freeze
         REQUIRED_FIELDS = %i[reason].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :reason
@@ -502,8 +510,7 @@ module OctridevVercel
           snapshotted_at: 'snapshottedAt'
         }.freeze
         REQUIRED_FIELDS = %i[sandbox_snapshot_id working_directory].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :sandbox_snapshot_id, :working_directory, :snapshotted_at
@@ -533,8 +540,7 @@ module OctridevVercel
           ready_at: 'readyAt'
         }.freeze
         REQUIRED_FIELDS = %i[sandbox_name working_directory].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :sandbox_name, :working_directory, :ready_at

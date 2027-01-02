@@ -7,612 +7,916 @@
 module OctridevVercel
   module AddBypassIpResponse
   end
+
   module AddRouteResponseRouteRouteDestination
   end
+
   module AddRouteResponseRouteRouteHasItem
   end
+
   module AddRouteResponseRouteRouteMissingItem
   end
+
   module AddRouteResponseRouteRouteTransformsItem
   end
+
   module AggregateEventsBy
   end
+
   module AggregateEventsSince
   end
+
   module AggregateEventsUntil
   end
+
   module AggregatePageviewsBy
   end
+
   module AggregatePageviewsSince
   end
+
   module AggregatePageviewsUntil
   end
+
   module AiGatewayEvaluationFallbackCondition
   end
+
   module AiGatewayVirtualModelConfigModelsItem
   end
+
   module AuthTokenScopesItem
   end
+
   module BuyCreditsResponse
   end
+
   module BuyDomainsBadRequestError
   end
+
   module BuyDomainsPermissionDeniedError
   end
+
   module BuySingleDomainBadRequestError
   end
+
   module BuySingleDomainPermissionDeniedError
   end
+
   module CancelDeploymentResponseAtproto
   end
+
   module CancelDeploymentResponseCustomEnvironment
   end
+
   module CancelDeploymentResponseGitRepo
   end
+
   module CancelDeploymentResponseGitSource
   end
+
   module CancelDeploymentResponseMicrofrontends
   end
+
   module CancelDeploymentResponseRoutesItem
   end
+
   module CancelDeploymentResponseServicesItem
   end
+
   module ConnectConnectorCreateData
   end
+
   module ConnectConnectorCreateDataRequest
   end
+
   module ConnectConnectorCreatedBy
   end
+
   module ConnectConnectorCreateResultCreatedBy
   end
+
   module ConnectConnectorCreateResultUpdatedBy
   end
+
   module ConnectConnectorUpdateData
   end
+
   module ConnectConnectorUpdateDataRequest
   end
+
   module ConnectConnectorUpdatedBy
   end
+
   module ConnectCreateConnectorRequestTriggerDestination
   end
+
   module ConnectEnvironment
   end
+
   module ConnectTriggerDestinationInput
   end
+
   module CountEventsResponseData
   end
+
   module CountEventsSince
   end
+
   module CountEventsUntil
   end
+
   module CountPageviewsResponseData
   end
+
   module CountPageviewsSince
   end
+
   module CountPageviewsUntil
   end
+
   module CreateConditionalBypassRequestConditionGroupItemConditionsItem
   end
+
   module CreateConnectorAuthorizationRequestRequestSubject
   end
+
   module CreateDeploymentCheckRunResponse
   end
+
   module CreateDeploymentRequestFilesItem
   end
+
   module CreateDeploymentRequestGitSource
   end
+
   module CreateDeploymentResponse
   end
+
   module CreateDrainRequestDelivery
   end
+
   module CreateDrainRequestFilterFilter
   end
+
   module CreateDrainRequestSource
   end
+
   module CreateDrainResponse
   end
+
   module CreateEventRequestEvent
   end
+
   module CreateFlagSegmentRequestDataRulesItemConditionsItemLhs
   end
+
   module CreateFlagSegmentRequestDataRulesItemConditionsItemRhs
   end
+
   module CreateFlagSegmentRequestDataRulesItemOutcome
   end
+
   module CreateFlagSegmentResponseDataRulesItemConditionsItemLhs
   end
+
   module CreateFlagSegmentResponseDataRulesItemConditionsItemRhs
   end
+
   module CreateFlagSegmentResponseDataRulesItemOutcome
   end
+
   module CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation
   end
+
   module CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotation
   end
+
   module CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotation
   end
+
   module CreateKmsIssuerPolicyResponse
   end
+
   module CreateKmsIssuerRequestPolicy
   end
+
   module CreateKmsIssuerResponsePoliciesItem
   end
+
   module CreateLogDrainResponseSource
   end
+
   module CreateProjectCheckRequestSource
   end
+
   module CreateProjectCheckResponseSource
   end
+
   module CreateProjectEnvResponseCreatedItemContentHint
   end
+
   module CreateProjectResponseCreator
   end
+
   module CreateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
   end
+
   module CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
   end
+
   module CreateProjectResponseDeploymentPolicyGitSourcesItemSourcesItem
   end
+
   module CreateProjectResponseDismissedToastsItemValue
   end
+
   module CreateProjectResponseEnvItemContentHint
   end
+
   module CreateProjectResponseExpiration
   end
+
   module CreateProjectResponseInternalRoutesItem
   end
+
   module CreateProjectResponseLink
   end
+
   module CreateProjectResponseMicrofrontends
   end
+
   module CreateProjectResponseTrustedIps
   end
+
   module CreateRecordResponse
   end
+
   module CreateSandboxesByNameForkV2RequestNetworkPolicy
   end
+
   module CreateSandboxesByNameForkV3RequestKeepLastSnapshots
   end
+
   module CreateSandboxesByNameForkV3RequestNetworkPolicy
   end
+
   module CreateSandboxesV2RequestNetworkPolicy
   end
+
   module CreateSandboxesV2RequestSource
   end
+
   module CreateSandboxesV3RequestNetworkPolicy
   end
+
   module CreateSandboxesV3RequestSource
   end
+
   module CreateSandboxesV4RequestKeepLastSnapshots
   end
+
   module CreateSandboxesV4RequestNetworkPolicy
   end
+
   module CreateSandboxesV4RequestSource
   end
+
   module CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItem
   end
+
   module CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal
   end
+
   module DeleteProjectAvatarResponseCreator
   end
+
   module DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
   end
+
   module DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
   end
+
   module DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem
   end
+
   module DeleteProjectAvatarResponseDismissedToastsItemValue
   end
+
   module DeleteProjectAvatarResponseEnvItemContentHint
   end
+
   module DeleteProjectAvatarResponseExpiration
   end
+
   module DeleteProjectAvatarResponseInternalRoutesItem
   end
+
   module DeleteProjectAvatarResponseLink
   end
+
   module DeleteProjectAvatarResponseMicrofrontends
   end
+
   module DeleteProjectAvatarResponseTrustedIps
   end
+
   module DeleteRedirectsResponse
   end
+
   module EditProjectEnvResponseContentHint
   end
+
   module EditRouteResponseRouteRouteDestination
   end
+
   module EditRouteResponseRouteRouteHasItem
   end
+
   module EditRouteResponseRouteRouteMissingItem
   end
+
   module EditRouteResponseRouteRouteTransformsItem
   end
+
   module ExchangeSsoTokenResponse
   end
+
   module FilterProjectEnvsResponse
   end
+
   module FlagJSONValue
   end
+
   module GetAiGatewayVirtualModelConfigResponse
   end
+
   module GetAuthUserResponseUser
   end
+
   module GetBulkPriceBadRequestError
   end
+
   module GetConditionalBypassResponse
   end
+
   module GetConfigurationResponse
   end
+
   module GetConnectorTokenRequestSubject
   end
+
   module GetContactInfoSchemaBadRequestError
   end
+
   module GetDeploymentCheckRunResponse
   end
+
   module GetDeploymentEventsResponse
   end
+
   module GetDeploymentEventsResponseItem
   end
+
   module GetDeploymentEventsStatusCode
   end
+
   module GetDeploymentResponse
   end
+
   module GetDomainAuthCodeBadRequestError
   end
+
   module GetDomainAuthCodePermissionDeniedError
   end
+
   module GetDomainContactVerificationBadRequestError
   end
+
   module GetDomainContactVerificationPermissionDeniedError
   end
+
   module GetDomainContactVerificationResponse
   end
+
   module GetDomainPriceBadRequestError
   end
+
   module GetDomainTransferInPermissionDeniedError
   end
+
   module GetDrainResponse
   end
+
   module GetDrainsResponseDrainsItemDelivery
   end
+
   module GetDrainsResponseDrainsItemDeliveryValue
   end
+
   module GetDrainsResponseDrainsItemFilterV2Filter
   end
+
   module GetDrainsResponseDrainsItemFilterV2FilterValue
   end
+
   module GetDrainsResponseDrainsItemProjectAccess
   end
+
   module GetDrainsResponseDrainsItemSource
   end
+
   module GetDrainsResponseDrainsItemSourceValue
   end
+
   module GetEdgeConfigBackupResponse
   end
+
   module GetFirewallConfigResponseRulesItem
   end
+
   module GetIntegrationLogDrainsResponseItemSource
   end
+
   module GetKmsIssuerResponsePoliciesItem
   end
+
   module GetMicrofrontendsInGroupResponseProjectsItemCreator
   end
+
   module GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
   end
+
   module GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemEnvironmentsItem
   end
+
   module GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItem
   end
+
   module GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValue
   end
+
   module GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint
   end
+
   module GetMicrofrontendsInGroupResponseProjectsItemExpiration
   end
+
   module GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem
   end
+
   module GetMicrofrontendsInGroupResponseProjectsItemLink
   end
+
   module GetMicrofrontendsInGroupResponseProjectsItemMicrofrontends
   end
+
   module GetMicrofrontendsInGroupResponseProjectsItemTrustedIps
   end
+
   module GetOrderPermissionDeniedError
   end
+
   module GetOrderResponseDomainsItem
   end
+
   module GetOrderResponseError
   end
+
   module GetProjectCheckResponseSource
   end
+
   module GetProjectEnvResponse
   end
+
   module GetProjectsResponseCreator
   end
+
   module GetProjectsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
   end
+
   module GetProjectsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
   end
+
   module GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem
   end
+
   module GetProjectsResponseDismissedToastsItemValue
   end
+
   module GetProjectsResponseEnvItemContentHint
   end
+
   module GetProjectsResponseExpiration
   end
+
   module GetProjectsResponseInternalRoutesItem
   end
+
   module GetProjectsResponseLink
   end
+
   module GetProjectsResponseMicrofrontends
   end
+
   module GetProjectsResponseTrustedIps
   end
+
   module GetRedirectsDiff
   end
+
   module GetRollingReleaseBillingStatusResponse
   end
+
   module GetRoutesDiff
   end
+
   module GetSecurityFirewallConfigResponseActiveRulesItem
   end
+
   module GetSecurityFirewallConfigResponseDraftRulesItem
   end
+
   module GetSecurityFirewallConfigResponseVersionsItemRulesItem
   end
+
   module GetSessionCommandLogsResponse
   end
+
   module GetSharedEnvVarResponseLastEditedByPrincipal
   end
+
   module GetTldBadRequestError
   end
+
   module GetTldPriceBadRequestError
   end
+
   module GetVercelCiInvocationResponseInvocationSource
   end
+
   module GetVercelCiInvocationTreeResponseInvocationSource
   end
+
   module GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusion
   end
+
   module GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperation
   end
+
   module GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusion
   end
+
   module GetVercelCiJobRunResponseJobRunCompletedConclusion
   end
+
   module GetVercelCiTaskLogsResponseTasksItemConclusion
   end
+
   module GlobalConfigItemValue
   end
+
   module ListAliasesDomain
   end
+
   module ListAuthTokensResponse
   end
+
   module ListCheckRunsResponseRunsItem
   end
+
   module ListDeploymentCheckRunsResponseRunsItem
   end
+
   module ListFlagsV2ResponseDataItem
   end
+
   module ListKmsIssuersResponseIssuersItemPoliciesItem
   end
+
   module ListNamedSandboxesTags
   end
+
   module ListProjectChecksResponseChecksItemSource
   end
+
   module ListProjectsDomainsResponse
   end
+
   module ListProjectsResponseItemCreator
   end
+
   module ListProjectsResponseItemEnvItemContentHint
   end
+
   module ListProjectsResponseItemInternalRoutesItem
   end
+
   module ListProjectsResponseItemLink
   end
+
   module ListProjectsResponseItemSecurityFirewallRoutesItemHasItemValue
   end
+
   module ListProjectsResponseItemSecurityFirewallRoutesItemMissingItemValue
   end
+
   module ListProjectsResponseItemSecurityFirewallRoutesItemResponseHasItemValue
   end
+
   module ListProjectsResponseItemSecurityFirewallRoutesItemSrc
   end
+
   module ListSharedEnvVariableResponseDataItemLastEditedByPrincipal
   end
+
   module ListTeamFlagsV2ResponseDataItem
   end
+
   module ListTeamsResponseTeamsItem
   end
+
   module ListVercelCiInvocationAttemptsResponseAttemptsItemSource
   end
+
   module ListVercelCiInvocationsResponseInvocationsItemSource
   end
+
   module ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion
   end
+
   module ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation
   end
+
   module ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusion
   end
+
   module PatchEdgeConfigItemsRequestItemsItem
   end
+
   module PropertyKey
   end
+
   module PutFirewallConfigResponseActiveRulesItem
   end
+
   module RegistrantField
   end
+
   module RemoveProjectEnvResponseItemContentHint
   end
+
   module RenewDomainBadRequestError
   end
+
   module RenewDomainPermissionDeniedError
   end
+
   module RevokeKmsSigningKeyResponsePoliciesItem
   end
+
   module RunSessionCommandResponse
   end
+
   module SearchDomainsResponseResultsItem
   end
+
   module SearchRepoNamespaceId
   end
+
   module SearchVercelCiLogsResponseInvocationsItemTasksItemConclusion
   end
+
   module SegmentDataRulesItemConditionsItemLhs
   end
+
   module SegmentDataRulesItemConditionsItemRhs
   end
+
   module SegmentDataRulesItemOutcome
   end
+
   module StatusResponse
   end
+
   module StopSessionResponse
   end
+
   module TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
   end
+
   module TeamDeploymentPolicyGitSourcesItemEnvironmentsItem
   end
+
   module TeamDeploymentPolicyGitSourcesItemSourcesItem
   end
+
   module TestDrainRequestDelivery
   end
+
   module TransferInDomainBadRequestError
   end
+
   module TransferInDomainPermissionDeniedError
   end
+
   module UpdateDeploymentCheckRunResponse
   end
+
   module UpdateDomainAutoRenewBadRequestError
   end
+
   module UpdateDomainAutoRenewPermissionDeniedError
   end
+
   module UpdateDomainNameserversBadRequestError
   end
+
   module UpdateDomainNameserversPermissionDeniedError
   end
+
   module UpdateDomainsResponse
   end
+
   module UpdateDrainRequestDelivery
   end
+
   module UpdateDrainRequestFilter
   end
+
   module UpdateDrainRequestSource
   end
+
   module UpdateDrainResponse
   end
+
   module UpdateFlagSegmentRequestDataRulesItemConditionsItemLhs
   end
+
   module UpdateFlagSegmentRequestDataRulesItemConditionsItemRhs
   end
+
   module UpdateFlagSegmentRequestDataRulesItemOutcome
   end
+
   module UpdateFlagSegmentResponse
   end
+
   module UpdateInstallationRequestNotification
   end
+
   module UpdateIntegrationDeploymentActionRequestOutcomesItem
   end
+
   module UpdateKmsIssuerPolicyResponse
   end
+
   module UpdateKmsIssuerResponsePoliciesItem
   end
+
   module UpdateMicrofrontendsResponseCreator
   end
+
   module UpdateMicrofrontendsResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
   end
+
   module UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
   end
+
   module UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem
   end
+
   module UpdateMicrofrontendsResponseDismissedToastsItemValue
   end
+
   module UpdateMicrofrontendsResponseEnvItemContentHint
   end
+
   module UpdateMicrofrontendsResponseExpiration
   end
+
   module UpdateMicrofrontendsResponseInternalRoutesItem
   end
+
   module UpdateMicrofrontendsResponseLink
   end
+
   module UpdateMicrofrontendsResponseMicrofrontends
   end
+
   module UpdateMicrofrontendsResponseTrustedIps
   end
+
   module UpdateProjectCheckResponseSource
   end
+
   module UpdateProjectRequestDeploymentPolicy
   end
+
   module UpdateProjectRequestDismissedToastsItemValue
   end
+
   module UpdateProjectResponseCreator
   end
+
   module UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
   end
+
   module UpdateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
   end
+
   module UpdateProjectResponseDeploymentPolicyGitSourcesItemSourcesItem
   end
+
   module UpdateProjectResponseDismissedToastsItemValue
   end
+
   module UpdateProjectResponseEnvItemContentHint
   end
+
   module UpdateProjectResponseExpiration
   end
+
   module UpdateProjectResponseInternalRoutesItem
   end
+
   module UpdateProjectResponseLink
   end
+
   module UpdateProjectResponseMicrofrontends
   end
+
   module UpdateProjectResponseTrustedIps
   end
+
   module UpdateResourceRequestNotification
   end
+
   module UpdateRollingReleaseConfigResponse
   end
+
   module UpdateSandboxRequestKeepLastSnapshots
   end
+
   module UpdateSandboxRequestNetworkPolicy
   end
+
   module UpdateSandboxResponse
   end
+
   module UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal
   end
+
   module UpdateTeamRequestDefaultProjectJobs
   end
+
   module UpdateTeamRequestDeploymentPolicy
   end
+
   module UpdateTeamRequestNsnbConfig
   end
+
   module UploadProjectAvatarResponseCreator
   end
+
   module UploadProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem
   end
+
   module UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
   end
+
   module UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem
   end
+
   module UploadProjectAvatarResponseDismissedToastsItemValue
   end
+
   module UploadProjectAvatarResponseEnvItemContentHint
   end
+
   module UploadProjectAvatarResponseExpiration
   end
+
   module UploadProjectAvatarResponseInternalRoutesItem
   end
+
   module UploadProjectAvatarResponseLink
   end
+
   module UploadProjectAvatarResponseMicrofrontends
   end
+
   module UploadProjectAvatarResponseTrustedIps
   end
+
   module UserEventPayload
   end
+
   module UserEventPrincipal
   end
+
   module UserEventViaItem
   end
+
   module VcrImageLayer
   end
 end

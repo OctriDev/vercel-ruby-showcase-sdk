@@ -13,8 +13,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id name ref url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref, :url
@@ -67,8 +66,14 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :deploy_hooks, :git_credential_id, :production_branch, :repo, :sourceless,
-                :type, :updated_at
+    attr_reader :created_at,
+                :deploy_hooks,
+                :git_credential_id,
+                :production_branch,
+                :repo,
+                :sourceless,
+                :type,
+                :updated_at
     # @return [String] Owner (namespace) slug, e.g. `acme`.
     attr_reader :owner
     # @return [String] Origin namespace id (`ns_…`) of the owner.
@@ -108,6 +113,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -596,8 +602,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :note, :value

@@ -7,6 +7,7 @@ module OctridevVercel
   module AggregateEventsBy
     def self.from_hash(hash)
       return AggregateEventsByPreset.from_value(hash) if hash.is_a?(::String)
+
       hash
     end
   end
@@ -33,10 +34,10 @@ module OctridevVercel
     EVENT_NAME = 'eventName'
     FLAGS = 'flags'
     EVENT_DATA = 'eventData'
-    VALUES = [
-      'hour', 'day', 'week', 'month', 'year', 'country', 'deviceType', 'environment', 'requestPath',
-      'referrerHostname', 'osName', 'browserName', 'route', 'utmSource', 'utmMedium', 'utmCampaign',
-      'utmContent', 'utmTerm', 'eventName', 'flags', 'eventData'
+    VALUES = %w[
+      hour day week month year country deviceType environment requestPath
+      referrerHostname osName browserName route utmSource utmMedium utmCampaign
+      utmContent utmTerm eventName flags eventData
     ].freeze
     def self.from_value(value)
       value
@@ -47,6 +48,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::Numeric)
       return hash if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'AggregateEventsSince',
         'variant',
@@ -59,6 +61,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::Numeric)
       return hash if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'AggregateEventsUntil',
         'variant',
@@ -70,6 +73,7 @@ module OctridevVercel
   module AggregatePageviewsBy
     def self.from_hash(hash)
       return AggregatePageviewsByPreset.from_value(hash) if hash.is_a?(::String)
+
       hash
     end
   end
@@ -94,10 +98,10 @@ module OctridevVercel
     UTM_CONTENT = 'utmContent'
     UTM_TERM = 'utmTerm'
     FLAGS = 'flags'
-    VALUES = [
-      'hour', 'day', 'week', 'month', 'year', 'country', 'deviceType', 'environment', 'requestPath',
-      'referrerHostname', 'osName', 'browserName', 'route', 'utmSource', 'utmMedium', 'utmCampaign',
-      'utmContent', 'utmTerm', 'flags'
+    VALUES = %w[
+      hour day week month year country deviceType environment requestPath
+      referrerHostname osName browserName route utmSource utmMedium utmCampaign
+      utmContent utmTerm flags
     ].freeze
     def self.from_value(value)
       value
@@ -108,6 +112,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::Numeric)
       return hash if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'AggregatePageviewsSince',
         'variant',
@@ -120,6 +125,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::Numeric)
       return hash if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'AggregatePageviewsUntil',
         'variant',
@@ -156,14 +162,29 @@ module OctridevVercel
       project_name referrer_hostname request_hostname request_path route utm_campaign utm_content
       utm_medium utm_source utm_term visitor_id
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :browser_name, :country, :device_type, :environment, :event_data, :event_name, :flags,
-                :os_name, :project_id, :project_name, :referrer_hostname, :request_hostname,
-                :request_path, :route, :utm_campaign, :utm_content, :utm_medium, :utm_source,
-                :utm_term, :visitor_id
+    attr_reader :browser_name,
+                :country,
+                :device_type,
+                :environment,
+                :event_data,
+                :event_name,
+                :flags,
+                :os_name,
+                :project_id,
+                :project_name,
+                :referrer_hostname,
+                :request_hostname,
+                :request_path,
+                :route,
+                :utm_campaign,
+                :utm_content,
+                :utm_medium,
+                :utm_source,
+                :utm_term,
+                :visitor_id
     # @return [Hash{String => Object}] Keys the schema admits beside the declared fields.
     attr_reader :additional_properties
 
@@ -191,8 +212,7 @@ module OctridevVercel
       visitors: 'visitors'
     }.freeze
     REQUIRED_FIELDS = %i[count visitors].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :count, :visitors
@@ -225,6 +245,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::Numeric)
       return hash if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'CountEventsSince',
         'variant',
@@ -237,6 +258,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::Numeric)
       return hash if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'CountEventsUntil',
         'variant',
@@ -271,13 +293,27 @@ module OctridevVercel
       referrer_hostname request_hostname request_path route utm_campaign utm_content utm_medium
       utm_source utm_term visitor_id
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :browser_name, :country, :device_type, :environment, :flags, :os_name, :project_id,
-                :project_name, :referrer_hostname, :request_hostname, :request_path, :route,
-                :utm_campaign, :utm_content, :utm_medium, :utm_source, :utm_term, :visitor_id
+    attr_reader :browser_name,
+                :country,
+                :device_type,
+                :environment,
+                :flags,
+                :os_name,
+                :project_id,
+                :project_name,
+                :referrer_hostname,
+                :request_hostname,
+                :request_path,
+                :route,
+                :utm_campaign,
+                :utm_content,
+                :utm_medium,
+                :utm_source,
+                :utm_term,
+                :visitor_id
     # @return [Hash{String => Object}] Keys the schema admits beside the declared fields.
     attr_reader :additional_properties
 
@@ -305,8 +341,7 @@ module OctridevVercel
       visitors: 'visitors'
     }.freeze
     REQUIRED_FIELDS = %i[pageviews visitors].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :pageviews, :visitors
@@ -339,6 +374,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::Numeric)
       return hash if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'CountPageviewsSince',
         'variant',
@@ -351,6 +387,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::Numeric)
       return hash if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'CountPageviewsUntil',
         'variant',

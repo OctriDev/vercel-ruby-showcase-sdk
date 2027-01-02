@@ -25,6 +25,7 @@ module OctridevVercel
   module GetDomainAuthCodePermissionDeniedError
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'forbidden' => Forbidden, 'not_authorized_for_scope' => NotAuthorizedForScope }
       type = mapping[hash['code']]
       return type.from_hash(hash) if type
@@ -48,6 +49,7 @@ module OctridevVercel
   module GetDomainContactVerificationPermissionDeniedError
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'forbidden' => Forbidden, 'not_authorized_for_scope' => NotAuthorizedForScope }
       type = mapping[hash['code']]
       return type.from_hash(hash) if type
@@ -65,6 +67,7 @@ module OctridevVercel
   module GetDomainContactVerificationResponse
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'true' => ContactVerified, 'false' => ContactPendingVerification }
       type = mapping[hash['verified']&.to_s]
       return type.from_hash(hash) if type
@@ -88,6 +91,7 @@ module OctridevVercel
   module GetDomainTransferInPermissionDeniedError
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'forbidden' => Forbidden, 'not_authorized_for_scope' => NotAuthorizedForScope }
       type = mapping[hash['code']]
       return type.from_hash(hash) if type
@@ -105,6 +109,7 @@ module OctridevVercel
   module GetOrderPermissionDeniedError
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'not_authorized_for_scope' => NotAuthorizedForScope, 'forbidden' => Forbidden }
       type = mapping[hash['code']]
       return type.from_hash(hash) if type
@@ -124,8 +129,7 @@ module OctridevVercel
       detected_language_code: 'detectedLanguageCode'
     }.freeze
     REQUIRED_FIELDS = %i[detected_language_code].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :detected_language_code
@@ -189,8 +193,7 @@ module OctridevVercel
       detected_language_code: 'detectedLanguageCode'
     }.freeze
     REQUIRED_FIELDS = %i[detected_language_code].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :detected_language_code
@@ -350,8 +353,7 @@ module OctridevVercel
       num_days_until_transferrable: 'numDaysUntilTransferrable'
     }.freeze
     REQUIRED_FIELDS = %i[num_days_until_transferrable].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :num_days_until_transferrable
@@ -580,8 +582,7 @@ module OctridevVercel
       details: 'details'
     }.freeze
     REQUIRED_FIELDS = %i[code].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[details].freeze
 
     attr_reader :code, :details
@@ -657,8 +658,7 @@ module OctridevVercel
       detected_language_code: 'detectedLanguageCode'
     }.freeze
     REQUIRED_FIELDS = %i[detected_language_code].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :detected_language_code

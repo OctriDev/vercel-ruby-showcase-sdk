@@ -726,9 +726,7 @@ module OctridevVercel
             timeout: timeout
           )
         rescue SdkTimeoutError, SdkNetworkError => e
-          if attempt >= retry_config.max_attempts || !repeatable
-            raise log_error(config, method, path, operation_id, e)
-          end
+          raise log_error(config, method, path, operation_id, e) if attempt >= retry_config.max_attempts || !repeatable
 
           sleep(backoff(retry_config, attempt))
           next
@@ -1324,6 +1322,7 @@ module OctridevVercel
     def self.serialize_headers(values, cookies: [])
       headers = values.each_with_object({}) do |(key, value), result|
         next if value.nil?
+
         result[key.to_s] = value.to_s
       end
       pairs = cookies.flatten
@@ -1466,9 +1465,7 @@ module OctridevVercel
     @oauth2_flights_mutex = Mutex.new
     @oauth2_flights_done = ConditionVariable.new
     OAUTH2_EXPIRY_SKEW_S = 30.0
-    OPERATION_SCOPES = {
-
-    }.freeze
+    OPERATION_SCOPES = {}.freeze
 
     def self.oauth2_token_request(scheme, token_url, refresh_url, operation_id)
       scopes = OPERATION_SCOPES.fetch(operation_id, {}).fetch(scheme, [])
@@ -1552,17 +1549,16 @@ module OctridevVercel
 
     def self.resolve_oauth2_token(auth, default_token_url)
       return auth.access_token if auth.access_token
+
       token_url = auth.token_url || default_token_url
       if token_url.empty?
-        raise SdkNetworkError, ::StandardError.new("oauth2: token_url is required for client credentials flow")
+        raise SdkNetworkError, ::StandardError.new('oauth2: token_url is required for client credentials flow')
       end
 
       sorted_scopes = (auth.scopes || []).sort
       cache_key = "#{auth.client_id}|#{token_url}|#{sorted_scopes.join(',')}"
       cached = @oauth2_cache_mutex.synchronize { @oauth2_cache[cache_key] }
-      if cached && cached[:expires_at] > ::Time.now + OAUTH2_EXPIRY_SKEW_S
-        return cached[:access_token]
-      end
+      return cached[:access_token] if cached && cached[:expires_at] > ::Time.now + OAUTH2_EXPIRY_SKEW_S
 
       single_flight(@oauth2_cache, cache_key) { exchange_client_credentials(auth, token_url, cache_key) }
     end
@@ -1579,8 +1575,9 @@ module OctridevVercel
       payload = post_token_form(token_url, form)
       access_token = payload['access_token']
       unless access_token.is_a?(::String)
-        raise SdkNetworkError, ::StandardError.new("oauth2: token response missing access_token")
+        raise SdkNetworkError, ::StandardError.new('oauth2: token response missing access_token')
       end
+
       expires_in = payload['expires_in'] || 3600
       @oauth2_cache_mutex.synchronize do
         @oauth2_cache[cache_key] = { access_token: access_token, expires_at: ::Time.now + expires_in.to_f }
@@ -1731,6 +1728,7 @@ module OctridevVercel
     # a key sent to an operation that declares the server deduplicates on it.
     def self.may_repeat_request?(method, operation_id, idempotency_key)
       return true if IDEMPOTENT_METHODS.include?(method)
+
       !idempotency_key.nil? && IDEMPOTENCY_KEY_OPERATIONS.include?(operation_id)
     end
 
@@ -1976,7 +1974,7 @@ module OctridevVercel
       [http, req]
     end
 
-    def self.consume_stream_response(response, stream_format, chunk_domain, errors, declares_error, &block)
+    def self.consume_stream_response(response, stream_format, chunk_domain, _errors, declares_error, &block)
       refuse_json_answer(response) if stream_format == :sse
 
       if stream_format == :chunked
@@ -2168,7 +2166,7 @@ module OctridevVercel
       }
       params['scope'] = scopes.join(' ') if scopes && !scopes.empty?
       params['state'] = state unless state.nil?
-      base = authorization_url || "https://api.vercel.com/oauth/authorize"
+      base = authorization_url || 'https://api.vercel.com/oauth/authorize'
       "#{base}#{base.include?('?') ? '&' : '?'}#{::URI.encode_www_form(params)}"
     end
 
@@ -2190,7 +2188,7 @@ module OctridevVercel
         'code_verifier' => code_verifier
       }
       form['client_secret'] = client_secret if client_secret
-      payload = SdkClient.post_token_form(token_url || "https://api.vercel.com/oauth/access_token", form)
+      payload = SdkClient.post_token_form(token_url || 'https://api.vercel.com/oauth/access_token', form)
       access_token = payload['access_token']
       unless access_token.is_a?(::String)
         raise SdkNetworkError, ::StandardError.new('oauth2: token response missing access_token')

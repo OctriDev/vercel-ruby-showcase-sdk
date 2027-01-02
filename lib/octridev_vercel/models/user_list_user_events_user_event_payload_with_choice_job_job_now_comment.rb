@@ -49,9 +49,22 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_env_id project_id].freeze
 
-    attr_reader :before_sha, :created_at, :custom_env_id, :custom_host, :eventful, :git_comments,
-                :installation_id, :is_private, :linked_project_id, :org, :pr_id, :project_id,
-                :provider, :repo, :repo_id, :type
+    attr_reader :before_sha,
+                :created_at,
+                :custom_env_id,
+                :custom_host,
+                :eventful,
+                :git_comments,
+                :installation_id,
+                :is_private,
+                :linked_project_id,
+                :org,
+                :pr_id,
+                :project_id,
+                :provider,
+                :repo,
+                :repo_id,
+                :type
     # @return [UserEventPayloadWithChoiceJobJobNowCommentHeadInfo] Information
     #   about the head commit/branch for a GitHub repository
     attr_reader :head_info
@@ -84,8 +97,7 @@ module OctridevVercel
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[author_avatar author_email author_id author_login author_name].freeze
 
     attr_reader :author_avatar, :author_email, :author_id, :author_login, :author_name, :id
@@ -116,8 +128,7 @@ module OctridevVercel
       ref: 'ref'
     }.freeze
     REQUIRED_FIELDS = %i[created_at id name ref].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref
@@ -188,8 +199,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[default_branch name namespace path url].freeze
 
     attr_reader :default_branch, :id, :name, :namespace, :path, :url
@@ -293,8 +303,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[default_branch name namespace path url].freeze
 
     attr_reader :default_branch, :id, :name, :namespace, :path, :url
@@ -408,9 +417,27 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_env_id repo_pushed_at target].freeze
 
-    attr_reader :authorized, :authorized_by, :commit, :created_at, :custom_env_id, :deploy_hook,
-                :deployment_id, :eventful, :force_new, :linked_project_id, :pr_id, :project,
-                :project_id, :provider, :ref, :repo_pushed_at, :sha, :silent, :target, :type, :url,
+    attr_reader :authorized,
+                :authorized_by,
+                :commit,
+                :created_at,
+                :custom_env_id,
+                :deploy_hook,
+                :deployment_id,
+                :eventful,
+                :force_new,
+                :linked_project_id,
+                :pr_id,
+                :project,
+                :project_id,
+                :provider,
+                :ref,
+                :repo_pushed_at,
+                :sha,
+                :silent,
+                :target,
+                :type,
+                :url,
                 :with_cache
     # @return [UserEventPayloadWithChoiceJobJobGitlabPushCommitVerification] Since
     #   6 Nov 2025 The verification status of the commit. - 'verified' if the commit
@@ -519,8 +546,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[default_branch name namespace path url].freeze
 
     attr_reader :default_branch, :id, :name, :namespace, :path, :url
@@ -588,8 +614,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[default_branch name namespace path url].freeze
 
     attr_reader :default_branch, :id, :name, :namespace, :path, :url
@@ -651,8 +676,18 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_env_id].freeze
 
-    attr_reader :created_at, :custom_env_id, :eventful, :git_comments, :linked_project_id, :pr_id,
-                :project, :project_id, :provider, :ref, :sha, :type
+    attr_reader :created_at,
+                :custom_env_id,
+                :eventful,
+                :git_comments,
+                :linked_project_id,
+                :pr_id,
+                :project,
+                :project_id,
+                :provider,
+                :ref,
+                :sha,
+                :type
     # @return [UserEventPayloadWithChoiceJobJobGitlabNowCommentHeadInfo] GitLab
     attr_reader :head_info
 

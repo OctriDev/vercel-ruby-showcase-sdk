@@ -162,8 +162,7 @@ module OctridevVercel
           memory: 'memory'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The number of virtual CPUs to allocate to the sandbox.
@@ -200,8 +199,7 @@ module OctridevVercel
           delete_evicted: 'deleteEvicted'
         }.freeze
         REQUIRED_FIELDS = %i[count].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[expiration].freeze
 
         # @return [Integer] Number of most recent snapshots to keep.
@@ -406,8 +404,7 @@ module OctridevVercel
           expiration: 'expiration'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[expiration].freeze
 
         # @return [Integer] The number of milliseconds after which the snapshot will
@@ -483,8 +480,7 @@ module OctridevVercel
           memory: 'memory'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The number of virtual CPUs to allocate to the sandbox.

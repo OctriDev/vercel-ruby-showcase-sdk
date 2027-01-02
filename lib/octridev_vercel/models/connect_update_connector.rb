@@ -61,8 +61,7 @@ module OctridevVercel
       logo_url: 'logoUrl'
     }.freeze
     REQUIRED_FIELDS = %i[id slug name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[logo_url].freeze
 
     # @return [String] Linear organization ID.
@@ -111,8 +110,7 @@ module OctridevVercel
       updated_at: 'updatedAt'
     }.freeze
     REQUIRED_FIELDS = %i[id client_id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[
       description developer developer_url image_url distribution webhook_url
     ].freeze
@@ -231,8 +229,7 @@ module OctridevVercel
       login_host: 'loginHost'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Salesforce connected app consumer key.
@@ -266,8 +263,7 @@ module OctridevVercel
       domain: 'domain'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Slack workspace ID.
@@ -303,8 +299,7 @@ module OctridevVercel
       should_escape: 'shouldEscape'
     }.freeze
     REQUIRED_FIELDS = %i[command description].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Slash command including its leading slash.
@@ -449,8 +444,7 @@ module OctridevVercel
       default_session_role: 'defaultSessionRole'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Snowflake account identifier.
@@ -481,8 +475,7 @@ module OctridevVercel
       account_identifier: 'accountIdentifier'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Snowflake account identifier.
@@ -511,8 +504,7 @@ module OctridevVercel
       phone_numbers: 'phoneNumbers'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :phone_numbers
@@ -541,8 +533,7 @@ module OctridevVercel
       phone_numbers: 'phoneNumbers'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Sendblue API key id (`sb-api-key-id`).
@@ -576,8 +567,7 @@ module OctridevVercel
       repair_webhook: 'repairWebhook'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether Connect should recreate the Photon webhook.
@@ -625,7 +615,7 @@ module OctridevVercel
   module ConnectConnectorUpdateDataTypeOauthServerConfigJwksKeysItemUse
     SIG = 'sig'
     ENC = 'enc'
-    VALUES = ['sig', 'enc'].freeze
+    VALUES = %w[sig enc].freeze
     def self.from_value(value)
       value
     end
@@ -636,7 +626,7 @@ module OctridevVercel
     ORGANIZATION_2 = 'organization'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['user', 'organization', 'User', 'Organization'].freeze
+    VALUES = %w[user organization User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -645,7 +635,7 @@ module OctridevVercel
   module ConnectConnectorUpdateDataTypeSlackShortcutsItemType
     GLOBAL = 'global'
     MESSAGE = 'message'
-    VALUES = ['global', 'message'].freeze
+    VALUES = %w[global message].freeze
     def self.from_value(value)
       value
     end

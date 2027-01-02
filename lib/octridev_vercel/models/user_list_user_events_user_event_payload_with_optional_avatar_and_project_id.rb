@@ -11,8 +11,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[avatar].freeze
 
     attr_reader :avatar, :project_id, :project_name
@@ -42,8 +41,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[avatar_dark_mode].freeze
 
     attr_reader :avatar_dark_mode, :project_id, :project_name
@@ -142,8 +140,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[next_ previous project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :next_, :previous, :project_id, :project_name
@@ -257,8 +254,12 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :is_system_initiated, :next_build_machine_selection, :next_build_machine_type,
-                :previous_build_machine_selection, :previous_build_machine_type, :project_id,
+    attr_reader :is_system_initiated,
+                :next_build_machine_selection,
+                :next_build_machine_type,
+                :previous_build_machine_selection,
+                :previous_build_machine_type,
+                :project_id,
                 :project_name
     # @return [String] Deployment whose outcome caused a system-initiated elastic
     #   resize.
@@ -329,8 +330,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :cert_id, :origin, :project_id, :project_name
@@ -394,8 +394,7 @@ module OctridevVercel
       subnet_ids: 'subnetIds'
     }.freeze
     REQUIRED_FIELDS = %i[subnet_ids].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :security_group_id, :subnet_ids
@@ -421,7 +420,7 @@ module OctridevVercel
   module UserEventPayloadWithOnlyProjectAndTeamProjectNewConnectConfigurationsItemEnvIdPreset
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -457,7 +456,13 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :aws, :builds_enabled, :connect_configuration_id, :created_at, :dc, :env_id, :passive,
+    attr_reader :aws,
+                :builds_enabled,
+                :connect_configuration_id,
+                :created_at,
+                :dc,
+                :env_id,
+                :passive,
                 :updated_at
 
     def initialize(**attributes)
@@ -484,8 +489,7 @@ module OctridevVercel
       subnet_ids: 'subnetIds'
     }.freeze
     REQUIRED_FIELDS = %i[subnet_ids].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :security_group_id, :subnet_ids
@@ -511,7 +515,7 @@ module OctridevVercel
   module UserEventPayloadWithOnlyProjectAndTeamProjectOldConnectConfigurationsItemEnvIdPreset
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -547,7 +551,13 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :aws, :builds_enabled, :connect_configuration_id, :created_at, :dc, :env_id, :passive,
+    attr_reader :aws,
+                :builds_enabled,
+                :connect_configuration_id,
+                :created_at,
+                :dc,
+                :env_id,
+                :passive,
                 :updated_at
 
     def initialize(**attributes)
@@ -616,8 +626,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name

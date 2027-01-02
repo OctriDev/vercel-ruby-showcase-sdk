@@ -21,8 +21,7 @@ module OctridevVercel
           units: 'units'
         }.freeze
         REQUIRED_FIELDS = %i[billing_plan_id name price quantity total units].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Partner's billing plan ID.
@@ -74,8 +73,7 @@ module OctridevVercel
           start: 'start'
         }.freeze
         REQUIRED_FIELDS = %i[end_ start].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :end_, :start
@@ -248,8 +246,7 @@ module OctridevVercel
           currency_value_in_cents: 'currencyValueInCents'
         }.freeze
         REQUIRED_FIELDS = %i[currency_value_in_cents].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Partner's resource ID, exclude if credits are tied to the
@@ -334,8 +331,7 @@ module OctridevVercel
           production: 'production'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Value used for development environment.
@@ -452,8 +448,7 @@ module OctridevVercel
           production: 'production'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Value used for development environment.

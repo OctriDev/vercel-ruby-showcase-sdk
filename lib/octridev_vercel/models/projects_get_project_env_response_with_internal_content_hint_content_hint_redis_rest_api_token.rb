@@ -451,7 +451,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :integration_configuration_id, :integration_id, :integration_product_id, :store_id,
+    attr_reader :integration_configuration_id,
+                :integration_id,
+                :integration_product_id,
+                :store_id,
                 :type
 
     def initialize(**attributes)
@@ -586,9 +589,23 @@ module OctridevVercel
       internal_content_hint updated_by
     ].freeze
 
-    attr_reader :comment, :configuration_id, :content_hint, :created_at, :created_by,
-                :custom_environment_ids, :decrypted, :edge_config_id, :edge_config_token_id,
-                :git_branch, :id, :key, :target, :type, :updated_at, :updated_by, :value
+    attr_reader :comment,
+                :configuration_id,
+                :content_hint,
+                :created_at,
+                :created_by,
+                :custom_environment_ids,
+                :decrypted,
+                :edge_config_id,
+                :edge_config_token_id,
+                :git_branch,
+                :id,
+                :key,
+                :target,
+                :type,
+                :updated_at,
+                :updated_by,
+                :value
     # @return [GetProjectEnvResponseWithInternalContentHintInternalContentHint]
     #   Similar to `contentHints`, but should not be exposed to the user.
     attr_reader :internal_content_hint

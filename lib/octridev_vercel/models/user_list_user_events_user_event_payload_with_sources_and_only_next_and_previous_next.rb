@@ -10,8 +10,7 @@ module OctridevVercel
       git_sources: 'gitSources'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[deployment_sources git_sources].freeze
 
     attr_reader :deployment_sources, :git_sources
@@ -40,8 +39,7 @@ module OctridevVercel
       git_sources: 'gitSources'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[deployment_sources git_sources].freeze
 
     attr_reader :deployment_sources, :git_sources
@@ -212,8 +210,7 @@ module OctridevVercel
       email_domain: 'emailDomain'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[email_domain].freeze
 
     attr_reader :email_domain
@@ -242,8 +239,7 @@ module OctridevVercel
       invite_ids: 'inviteIds'
     }.freeze
     REQUIRED_FIELDS = %i[deleted_count invite_ids].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :deleted_count, :invite_ids
@@ -272,8 +268,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[email username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email, :username
@@ -316,8 +311,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :directory_type, :entitlements, :invitation_role, :invited_email, :invited_uid,
-                :invited_user, :origin, :sso_type, :team_slug
+    attr_reader :directory_type,
+                :entitlements,
+                :invitation_role,
+                :invited_email,
+                :invited_uid,
+                :invited_user,
+                :origin,
+                :sso_type,
+                :team_slug
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -349,12 +351,17 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[team_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[bitbucket_username github_username gitlab_username].freeze
 
-    attr_reader :bitbucket_username, :github_username, :gitlab_username, :git_username, :team_id,
-                :team_name, :updated_uid, :username
+    attr_reader :bitbucket_username,
+                :github_username,
+                :gitlab_username,
+                :git_username,
+                :team_id,
+                :team_name,
+                :updated_uid,
+                :username
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -384,11 +391,14 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[team_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[bitbucket_username github_username gitlab_username git_username].freeze
 
-    attr_reader :bitbucket_username, :github_username, :gitlab_username, :git_username, :team_name,
+    attr_reader :bitbucket_username,
+                :github_username,
+                :gitlab_username,
+                :git_username,
+                :team_name,
                 :username
 
     def initialize(**attributes)
@@ -415,8 +425,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[email username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email, :username
@@ -473,8 +482,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[bitbucket_username github_username gitlab_username].freeze
 
-    attr_reader :bitbucket_username, :deleted_uid, :deleted_user, :directory_type, :github_username,
-                :gitlab_username, :new_plan, :previous_plan, :role
+    attr_reader :bitbucket_username,
+                :deleted_uid,
+                :deleted_user,
+                :directory_type,
+                :github_username,
+                :gitlab_username,
+                :new_plan,
+                :previous_plan,
+                :role
     # @return [UserEventPayloadWithNewPlanAutomated] Whether the removal was
     #   system-initiated rather than human-initiated.
     attr_reader :automated
@@ -507,8 +523,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[id username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :username
@@ -570,8 +585,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[id username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :username
@@ -635,8 +649,7 @@ module OctridevVercel
       user_id: 'userId'
     }.freeze
     REQUIRED_FIELDS = %i[email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email, :name, :user_id

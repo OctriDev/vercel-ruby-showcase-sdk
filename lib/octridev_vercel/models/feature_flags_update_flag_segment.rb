@@ -141,6 +141,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -193,8 +194,7 @@ module OctridevVercel
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[type].freeze
 
     attr_reader :type
@@ -224,8 +224,7 @@ module OctridevVercel
       attribute: 'attribute'
     }.freeze
     REQUIRED_FIELDS = %i[type kind attribute].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[type].freeze
 
     attr_reader :type, :kind, :attribute
@@ -267,8 +266,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :label, :note, :value
@@ -298,8 +296,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :label, :note, :value
@@ -362,8 +359,7 @@ module OctridevVercel
       flags: 'flags'
     }.freeze
     REQUIRED_FIELDS = %i[type pattern flags].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[type].freeze
 
     attr_reader :type, :pattern, :flags
@@ -391,6 +387,7 @@ module OctridevVercel
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Numeric)
       return hash if [true, false].include?(hash)
+
       SdkModel.closest(
         [
           UpdateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems,
@@ -415,8 +412,7 @@ module OctridevVercel
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[type].freeze
 
     attr_reader :type
@@ -446,8 +442,7 @@ module OctridevVercel
       attribute: 'attribute'
     }.freeze
     REQUIRED_FIELDS = %i[type kind attribute].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[type].freeze
 
     attr_reader :type, :kind, :attribute
@@ -621,8 +616,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :label, :note, :value
@@ -652,8 +646,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :label, :note, :value

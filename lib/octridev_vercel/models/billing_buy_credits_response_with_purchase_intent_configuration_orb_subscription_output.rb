@@ -9,8 +9,7 @@ module OctridevVercel
       pending_subscription_change_id: 'pendingSubscriptionChangeId'
     }.freeze
     REQUIRED_FIELDS = %i[pending_subscription_change_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the pending subscription change
@@ -89,8 +88,7 @@ module OctridevVercel
       unit_amount: 'unitAmount'
     }.freeze
     REQUIRED_FIELDS = %i[description id name product_id quantity unit_amount].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The description of the line item
@@ -192,8 +190,7 @@ module OctridevVercel
       pending_subscription_change_id: 'pendingSubscriptionChangeId'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the pending subscription change
@@ -266,8 +263,7 @@ module OctridevVercel
       resource_ids: 'resourceIds'
     }.freeze
     REQUIRED_FIELDS = %i[plan_item_id quantity].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the current plan item to set the quantity for
@@ -355,8 +351,7 @@ module OctridevVercel
       resource_ids: 'resourceIds'
     }.freeze
     REQUIRED_FIELDS = %i[plan_item_id quantity].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the plan item to set the quantity for
@@ -442,8 +437,7 @@ module OctridevVercel
       plan_change_id: 'planChangeId'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The committed Plan revision used to calculate the purchase
@@ -526,8 +520,7 @@ module OctridevVercel
       updated_at: 'updatedAt'
     }.freeze
     REQUIRED_FIELDS = %i[amount created_at currency id provider_id reason status updated_at].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[reason].freeze
 
     # @return [String] The disputed amount.
@@ -579,8 +572,7 @@ module OctridevVercel
       unit_amount: 'unitAmount'
     }.freeze
     REQUIRED_FIELDS = %i[description id name product_id quantity unit_amount].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The description of the line item

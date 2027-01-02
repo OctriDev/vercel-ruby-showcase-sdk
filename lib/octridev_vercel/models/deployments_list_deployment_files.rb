@@ -7,7 +7,7 @@ module OctridevVercel
   module CreateDeploymentSkipAutoDetectionConfirmation
     V_0 = '0'
     V_1 = '1'
-    VALUES = ['0', '1'].freeze
+    VALUES = %w[0 1].freeze
     def self.from_value(value)
       value
     end
@@ -75,7 +75,7 @@ module OctridevVercel
     LAMBDA = 'lambda'
     MIDDLEWARE = 'middleware'
     SYMLINK = 'symlink'
-    VALUES = ['directory', 'file', 'invalid', 'lambda', 'middleware', 'symlink'].freeze
+    VALUES = %w[directory file invalid lambda middleware symlink].freeze
     def self.from_value(value)
       value
     end
@@ -88,6 +88,7 @@ module OctridevVercel
       return FlagJSONValuePreset.from_value(hash) if [true, false].include?(hash)
       return hash.map { |item| FlagJSONValue.from_hash(item) } if hash.is_a?(::Array)
       return hash if hash.is_a?(::Hash)
+
       raise SdkValidationError.new(
         'FlagJSONValue',
         'variant',
@@ -108,7 +109,7 @@ module OctridevVercel
   module GetDeploymentEventsDirection
     BACKWARD = 'backward'
     FORWARD = 'forward'
-    VALUES = ['backward', 'forward'].freeze
+    VALUES = %w[backward forward].freeze
     def self.from_value(value)
       value
     end
@@ -125,8 +126,7 @@ module OctridevVercel
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[name type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :entrypoint, :name, :path, :ready_state, :service_name, :step, :type
@@ -182,9 +182,25 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :cache_id, :client_ip, :host, :lambda_region, :method, :path, :path_type,
-                :path_type_variant, :referer, :region, :response_byte_size, :scheme, :status_code,
-                :timestamp, :user_agent, :vercel_cache, :vercel_id, :waf_action, :waf_rule_id
+    attr_reader :cache_id,
+                :client_ip,
+                :host,
+                :lambda_region,
+                :method,
+                :path,
+                :path_type,
+                :path_type_variant,
+                :referer,
+                :region,
+                :response_byte_size,
+                :scheme,
+                :status_code,
+                :timestamp,
+                :user_agent,
+                :vercel_cache,
+                :vercel_id,
+                :waf_action,
+                :waf_rule_id
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -228,8 +244,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created, :date, :deployment_id, :id, :info, :proxy, :request_id, :serial,
-                :status_code, :text
+    attr_reader :created,
+                :date,
+                :deployment_id,
+                :id,
+                :info,
+                :proxy,
+                :request_id,
+                :serial,
+                :status_code,
+                :text
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -297,8 +321,7 @@ module OctridevVercel
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[name type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :entrypoint, :name, :path, :ready_state, :service_name, :step, :type
@@ -373,8 +396,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -405,8 +427,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :action, :code, :link, :message
@@ -492,7 +513,7 @@ module OctridevVercel
     PRERENDER = 'PRERENDER'
     REVALIDATED = 'REVALIDATED'
     STALE = 'STALE'
-    VALUES = ['BYPASS', 'HIT', 'MISS', 'PRERENDER', 'REVALIDATED', 'STALE'].freeze
+    VALUES = %w[BYPASS HIT MISS PRERENDER REVALIDATED STALE].freeze
     def self.from_value(value)
       value
     end
@@ -504,7 +525,7 @@ module OctridevVercel
     DENY = 'deny'
     LOG = 'log'
     RATE_LIMIT = 'rate_limit'
-    VALUES = ['bypass', 'challenge', 'deny', 'log', 'rate_limit'].freeze
+    VALUES = %w[bypass challenge deny log rate_limit].freeze
     def self.from_value(value)
       value
     end
@@ -523,9 +544,9 @@ module OctridevVercel
     REPORT = 'report'
     STDERR = 'stderr'
     STDOUT = 'stdout'
-    VALUES = [
-      'command', 'delimiter', 'deployment-state', 'edge-function-invocation', 'exit', 'fatal',
-      'metric', 'middleware', 'middleware-invocation', 'report', 'stderr', 'stdout'
+    VALUES = %w[
+      command delimiter deployment-state edge-function-invocation exit fatal
+      metric middleware middleware-invocation report stderr stdout
     ].freeze
     def self.from_value(value)
       value
@@ -535,7 +556,7 @@ module OctridevVercel
   module GetDeploymentEventsResponseWithIdLevel
     ERROR = 'error'
     WARNING = 'warning'
-    VALUES = ['error', 'warning'].freeze
+    VALUES = %w[error warning].freeze
     def self.from_value(value)
       value
     end
@@ -554,9 +575,9 @@ module OctridevVercel
     REPORT = 'report'
     STDERR = 'stderr'
     STDOUT = 'stdout'
-    VALUES = [
-      'command', 'delimiter', 'deployment-state', 'edge-function-invocation', 'exit', 'fatal',
-      'metric', 'middleware', 'middleware-invocation', 'report', 'stderr', 'stdout'
+    VALUES = %w[
+      command delimiter deployment-state edge-function-invocation exit fatal
+      metric middleware middleware-invocation report stderr stdout
     ].freeze
     def self.from_value(value)
       value
@@ -582,8 +603,7 @@ module OctridevVercel
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[name type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :entrypoint, :name, :path, :ready_state, :service_name, :step, :type
@@ -639,9 +659,25 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :cache_id, :client_ip, :host, :lambda_region, :method, :path, :path_type,
-                :path_type_variant, :referer, :region, :response_byte_size, :scheme, :status_code,
-                :timestamp, :user_agent, :vercel_cache, :vercel_id, :waf_action, :waf_rule_id
+    attr_reader :cache_id,
+                :client_ip,
+                :host,
+                :lambda_region,
+                :method,
+                :path,
+                :path_type,
+                :path_type_variant,
+                :referer,
+                :region,
+                :response_byte_size,
+                :scheme,
+                :status_code,
+                :timestamp,
+                :user_agent,
+                :vercel_cache,
+                :vercel_id,
+                :waf_action,
+                :waf_rule_id
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

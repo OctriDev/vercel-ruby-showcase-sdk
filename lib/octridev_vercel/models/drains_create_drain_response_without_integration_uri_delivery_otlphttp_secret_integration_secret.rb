@@ -147,8 +147,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :compression, :encoding, :endpoint, :file_structure, :object_acl, :region, :role_arn,
-                :server_side_encryption, :type
+    attr_reader :compression,
+                :encoding,
+                :endpoint,
+                :file_structure,
+                :object_acl,
+                :region,
+                :role_arn,
+                :server_side_encryption,
+                :type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -253,8 +260,7 @@ module OctridevVercel
       trace: 'trace'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ai_gateway, :analytics, :audit_log, :connect, :log, :speed_insights, :trace
@@ -333,7 +339,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :external_resource_id, :integration_configuration_id, :integration_id, :kind,
+    attr_reader :external_resource_id,
+                :integration_configuration_id,
+                :integration_id,
+                :kind,
                 :resource_id
 
     def initialize(**attributes)
@@ -431,8 +440,7 @@ module OctridevVercel
       ids: 'ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ids
@@ -607,9 +615,23 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[team_id].freeze
 
-    attr_reader :created_at, :delivery, :disabled_at, :disabled_by, :disabled_reason,
-                :first_error_timestamp, :id, :name, :owner_id, :project_ids, :sampling, :schemas,
-                :source, :status, :team_id, :updated_at, :filter_v2
+    attr_reader :created_at,
+                :delivery,
+                :disabled_at,
+                :disabled_by,
+                :disabled_reason,
+                :first_error_timestamp,
+                :id,
+                :name,
+                :owner_id,
+                :project_ids,
+                :sampling,
+                :schemas,
+                :source,
+                :status,
+                :team_id,
+                :updated_at,
+                :filter_v2
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

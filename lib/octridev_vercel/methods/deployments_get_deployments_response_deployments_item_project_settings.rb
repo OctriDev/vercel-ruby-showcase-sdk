@@ -65,11 +65,22 @@ module OctridevVercel
           output_directory root_directory
         ].freeze
 
-        attr_reader :build_command, :command_for_ignoring_build_step, :created_at,
-                    :customer_support_code_visibility, :dev_command, :framework,
-                    :git_fork_protection, :git_lfs, :install_command, :node_version,
-                    :output_directory, :root_directory, :skip_git_connect_during_link,
-                    :source_files_outside_root_directory, :speed_insights, :web_analytics
+        attr_reader :build_command,
+                    :command_for_ignoring_build_step,
+                    :created_at,
+                    :customer_support_code_visibility,
+                    :dev_command,
+                    :framework,
+                    :git_fork_protection,
+                    :git_lfs,
+                    :install_command,
+                    :node_version,
+                    :output_directory,
+                    :root_directory,
+                    :skip_git_connect_during_link,
+                    :source_files_outside_root_directory,
+                    :speed_insights,
+                    :web_analytics
         # @return [GetDeploymentsResponseDeploymentsItemProjectSettingsGitComments]
         #   Since June '23
         attr_reader :git_comments
@@ -390,6 +401,7 @@ module OctridevVercel
 
       class GetDeploymentsResponse
         include ::Enumerable
+
         FIELDS = {
           deployments: 'deployments',
           pagination: 'pagination'
@@ -476,7 +488,7 @@ module OctridevVercel
       module CancelDeploymentResponseImagesContentDispositionType
         ATTACHMENT = 'attachment'
         INLINE = 'inline'
-        VALUES = ['attachment', 'inline'].freeze
+        VALUES = %w[attachment inline].freeze
         def self.from_value(value)
           value
         end
@@ -499,8 +511,8 @@ module OctridevVercel
         INITIALIZING = 'INITIALIZING'
         QUEUED = 'QUEUED'
         READY = 'READY'
-        VALUES = [
-          'BLOCKED', 'BUILDING', 'CANCELED', 'ERROR', 'INITIALIZING', 'QUEUED', 'READY'
+        VALUES = %w[
+          BLOCKED BUILDING CANCELED ERROR INITIALIZING QUEUED READY
         ].freeze
         def self.from_value(value)
           value
@@ -544,8 +556,8 @@ module OctridevVercel
         INITIALIZING = 'INITIALIZING'
         QUEUED = 'QUEUED'
         READY = 'READY'
-        VALUES = [
-          'BLOCKED', 'BUILDING', 'CANCELED', 'DELETED', 'ERROR', 'INITIALIZING', 'QUEUED', 'READY'
+        VALUES = %w[
+          BLOCKED BUILDING CANCELED DELETED ERROR INITIALIZING QUEUED READY
         ].freeze
         def self.from_value(value)
           value
@@ -564,7 +576,7 @@ module OctridevVercel
         BITBUCKET = 'bitbucket'
         GITHUB = 'github'
         GITLAB = 'gitlab'
-        VALUES = ['bitbucket', 'github', 'gitlab'].freeze
+        VALUES = %w[bitbucket github gitlab].freeze
         def self.from_value(value)
           value
         end

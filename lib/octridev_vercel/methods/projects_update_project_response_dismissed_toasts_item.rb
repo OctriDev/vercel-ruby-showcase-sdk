@@ -129,9 +129,23 @@ module OctridevVercel
           internal_content_hint updated_by
         ].freeze
 
-        attr_reader :comment, :configuration_id, :content_hint, :created_at, :created_by,
-                    :custom_environment_ids, :decrypted, :edge_config_id, :edge_config_token_id,
-                    :git_branch, :id, :key, :target, :type, :updated_at, :updated_by, :value,
+        attr_reader :comment,
+                    :configuration_id,
+                    :content_hint,
+                    :created_at,
+                    :created_by,
+                    :custom_environment_ids,
+                    :decrypted,
+                    :edge_config_id,
+                    :edge_config_token_id,
+                    :git_branch,
+                    :id,
+                    :key,
+                    :target,
+                    :type,
+                    :updated_at,
+                    :updated_by,
+                    :value,
                     :vsm_value
         # @return [UpdateProjectResponseEnvItemInternalContentHint] Similar to
         #   `contentHints`, but should not be exposed to the user.
@@ -400,8 +414,7 @@ module OctridevVercel
           targets: 'targets'
         }.freeze
         REQUIRED_FIELDS = %i[targets].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :targets
@@ -429,8 +442,7 @@ module OctridevVercel
           targets: 'targets'
         }.freeze
         REQUIRED_FIELDS = %i[targets].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :targets
@@ -458,8 +470,7 @@ module OctridevVercel
           targets: 'targets'
         }.freeze
         REQUIRED_FIELDS = %i[targets].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :targets
@@ -487,8 +498,7 @@ module OctridevVercel
           targets: 'targets'
         }.freeze
         REQUIRED_FIELDS = %i[targets].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :targets

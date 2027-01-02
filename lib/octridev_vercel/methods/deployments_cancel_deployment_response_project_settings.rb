@@ -38,8 +38,14 @@ module OctridevVercel
           output_directory
         ].freeze
 
-        attr_reader :build_command, :command_for_ignoring_build_step, :dev_command, :framework,
-                    :install_command, :node_version, :output_directory, :speed_insights,
+        attr_reader :build_command,
+                    :command_for_ignoring_build_step,
+                    :dev_command,
+                    :framework,
+                    :install_command,
+                    :node_version,
+                    :output_directory,
+                    :speed_insights,
                     :web_analytics
 
         def initialize(**attributes)
@@ -235,8 +241,7 @@ module OctridevVercel
           slug: 'slug'
         }.freeze
         REQUIRED_FIELDS = %i[id name slug].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :avatar, :id, :name, :slug

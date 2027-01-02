@@ -47,9 +47,22 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :blocking, :completed_at, :conclusion, :created_at, :deployment_id, :details_url,
-                    :external_id, :id, :integration_id, :name, :output, :path, :rerequestable,
-                    :started_at, :status, :updated_at
+        attr_reader :blocking,
+                    :completed_at,
+                    :conclusion,
+                    :created_at,
+                    :deployment_id,
+                    :details_url,
+                    :external_id,
+                    :id,
+                    :integration_id,
+                    :name,
+                    :output,
+                    :path,
+                    :rerequestable,
+                    :started_at,
+                    :status,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -73,7 +86,7 @@ module OctridevVercel
         COMPLETED = 'completed'
         REGISTERED = 'registered'
         RUNNING = 'running'
-        VALUES = ['completed', 'registered', 'running'].freeze
+        VALUES = %w[completed registered running].freeze
         def self.from_value(value)
           value
         end
@@ -85,7 +98,7 @@ module OctridevVercel
         NEUTRAL = 'neutral'
         SUCCEEDED = 'succeeded'
         SKIPPED = 'skipped'
-        VALUES = ['canceled', 'failed', 'neutral', 'succeeded', 'skipped'].freeze
+        VALUES = %w[canceled failed neutral succeeded skipped].freeze
         def self.from_value(value)
           value
         end
@@ -115,7 +128,7 @@ module OctridevVercel
         SKIPPED = 'skipped'
         STALE = 'stale'
         SUCCEEDED = 'succeeded'
-        VALUES = ['canceled', 'failed', 'neutral', 'skipped', 'stale', 'succeeded'].freeze
+        VALUES = %w[canceled failed neutral skipped stale succeeded].freeze
         def self.from_value(value)
           value
         end
@@ -245,7 +258,7 @@ module OctridevVercel
         SKIPPED = 'skipped'
         STALE = 'stale'
         SUCCEEDED = 'succeeded'
-        VALUES = ['canceled', 'failed', 'neutral', 'skipped', 'stale', 'succeeded'].freeze
+        VALUES = %w[canceled failed neutral skipped stale succeeded].freeze
         def self.from_value(value)
           value
         end
@@ -263,7 +276,7 @@ module OctridevVercel
         COMPLETED = 'completed'
         REGISTERED = 'registered'
         RUNNING = 'running'
-        VALUES = ['completed', 'registered', 'running'].freeze
+        VALUES = %w[completed registered running].freeze
         def self.from_value(value)
           value
         end
@@ -330,7 +343,7 @@ module OctridevVercel
         COMPLETED = 'completed'
         REGISTERED = 'registered'
         RUNNING = 'running'
-        VALUES = ['completed', 'registered', 'running'].freeze
+        VALUES = %w[completed registered running].freeze
         def self.from_value(value)
           value
         end
@@ -352,7 +365,7 @@ module OctridevVercel
         SKIPPED = 'skipped'
         STALE = 'stale'
         SUCCEEDED = 'succeeded'
-        VALUES = ['canceled', 'failed', 'neutral', 'skipped', 'stale', 'succeeded'].freeze
+        VALUES = %w[canceled failed neutral skipped stale succeeded].freeze
         def self.from_value(value)
           value
         end
@@ -385,7 +398,7 @@ module OctridevVercel
       module UpdateCheckStatus
         RUNNING = 'running'
         COMPLETED = 'completed'
-        VALUES = ['running', 'completed'].freeze
+        VALUES = %w[running completed].freeze
         def self.from_value(value)
           value
         end
@@ -411,7 +424,7 @@ module OctridevVercel
         COMPLETED = 'completed'
         REGISTERED = 'registered'
         RUNNING = 'running'
-        VALUES = ['completed', 'registered', 'running'].freeze
+        VALUES = %w[completed registered running].freeze
         def self.from_value(value)
           value
         end
@@ -448,7 +461,7 @@ module OctridevVercel
         SKIPPED = 'skipped'
         STALE = 'stale'
         SUCCEEDED = 'succeeded'
-        VALUES = ['canceled', 'failed', 'neutral', 'skipped', 'stale', 'succeeded'].freeze
+        VALUES = %w[canceled failed neutral skipped stale succeeded].freeze
         def self.from_value(value)
           value
         end

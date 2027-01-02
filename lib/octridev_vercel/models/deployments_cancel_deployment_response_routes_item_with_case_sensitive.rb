@@ -59,9 +59,25 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :case_sensitive, :check, :continue, :dest, :destination, :env, :has, :headers,
-                :important, :locale, :methods, :missing, :mitigate, :override,
-                :respect_origin_cache_control, :src, :status, :status_code, :transforms
+    attr_reader :case_sensitive,
+                :check,
+                :continue,
+                :dest,
+                :destination,
+                :env,
+                :has,
+                :headers,
+                :important,
+                :locale,
+                :methods,
+                :missing,
+                :mitigate,
+                :override,
+                :respect_origin_cache_control,
+                :src,
+                :status,
+                :status_code,
+                :transforms
     # @return [Float] A middleware index in the `middleware` key under the build
     #   result
     attr_reader :middleware
@@ -229,7 +245,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -256,7 +272,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -265,7 +281,7 @@ module OctridevVercel
   module CancelDeploymentResponseRoutesItemWithCaseSensitiveMitigateAction
     CHALLENGE = 'challenge'
     DENY = 'deny'
-    VALUES = ['challenge', 'deny'].freeze
+    VALUES = %w[challenge deny].freeze
     def self.from_value(value)
       value
     end
@@ -293,7 +309,7 @@ module OctridevVercel
     APPEND = 'append'
     DELETE = 'delete'
     SET = 'set'
-    VALUES = ['append', 'delete', 'set'].freeze
+    VALUES = %w[append delete set].freeze
     def self.from_value(value)
       value
     end
@@ -332,7 +348,7 @@ module OctridevVercel
     MISS = 'miss'
     RESOURCE = 'resource'
     REWRITE = 'rewrite'
-    VALUES = ['error', 'filesystem', 'hit', 'miss', 'resource', 'rewrite'].freeze
+    VALUES = %w[error filesystem hit miss resource rewrite].freeze
     def self.from_value(value)
       value
     end
@@ -500,9 +516,19 @@ module OctridevVercel
       monorepo_manager output_directory root_directory
     ].freeze
 
-    attr_reader :auto_expose_system_envs, :build_command, :command_for_ignoring_build_step,
-                :created_at, :dev_command, :directory_listing, :framework, :git_fork_protection,
-                :install_command, :monorepo_manager, :node_version, :output_directory, :root_directory,
+    attr_reader :auto_expose_system_envs,
+                :build_command,
+                :command_for_ignoring_build_step,
+                :created_at,
+                :dev_command,
+                :directory_listing,
+                :framework,
+                :git_fork_protection,
+                :install_command,
+                :monorepo_manager,
+                :node_version,
+                :output_directory,
+                :root_directory,
                 :source_files_outside_root_directory
 
     def initialize(**attributes)
@@ -530,8 +556,7 @@ module OctridevVercel
       source_file: 'sourceFile'
     }.freeze
     REQUIRED_FIELDS = %i[entrypoint schedule_names source_file].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Runtime-specific entrypoint locator from `vercel.json`.

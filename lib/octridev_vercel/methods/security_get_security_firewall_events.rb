@@ -45,7 +45,7 @@ module OctridevVercel
       )
         Validation.if_given(limit) { Validation.validate_range('limit', limit, min: 1, max: 5000) }
 
-        Validation.if_given(hosts) { Validation.validate_length('hosts', hosts, max: 10000) }
+        Validation.if_given(hosts) { Validation.validate_length('hosts', hosts, max: 10_000) }
 
         Validation.if_given(ip) { Validation.validate_items('ip', ip, max: 100) }
 
@@ -145,9 +145,11 @@ module OctridevVercel
             )
             items = SdkClient.page_value(page, :actions) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :pagination, :next_)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -195,10 +197,12 @@ module OctridevVercel
             )
             items = SdkClient.page_value(page, :actions) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :pagination, :next_)
             has_more = !next_cursor.nil?
             y << GetSecurityFirewallEventsPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end
@@ -232,7 +236,7 @@ module OctridevVercel
         slug: nil,
         request_options: nil
       )
-        Validation.if_given(hosts) { Validation.validate_length('hosts', hosts, max: 10000) }
+        Validation.if_given(hosts) { Validation.validate_length('hosts', hosts, max: 10_000) }
 
         Validation.if_given(ip) { Validation.validate_items('ip', ip, max: 100) }
 

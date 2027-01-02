@@ -9,8 +9,7 @@ module OctridevVercel
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = %i[email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email
@@ -39,8 +38,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -109,8 +107,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[email username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email, :username
@@ -182,12 +179,20 @@ module OctridevVercel
       target: 'target'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[edge_config_id edge_config_token_id].freeze
 
-    attr_reader :custom_environment_slugs, :edge_config_id, :edge_config_token_id, :git_branch, :id,
-                :ip_address, :key, :project_id, :project_name, :source, :target
+    attr_reader :custom_environment_slugs,
+                :edge_config_id,
+                :edge_config_token_id,
+                :git_branch,
+                :id,
+                :ip_address,
+                :key,
+                :project_id,
+                :project_name,
+                :source,
+                :target
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -245,8 +250,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :changed_comment, :changed_git_branch, :key, :new_custom_environment_ids, :new_key,
-                :new_target, :new_type, :old_custom_environment_ids, :old_target, :old_type
+    attr_reader :changed_comment,
+                :changed_git_branch,
+                :key,
+                :new_custom_environment_ids,
+                :new_key,
+                :new_target,
+                :new_type,
+                :old_custom_environment_ids,
+                :old_target,
+                :old_type
     # @return
     #   [UserEventPayloadWithUpdateDiffAndCustomEnvironmentSlugsUpdateDiffChangedValue]
     #   Indicates a value was submitted, not whether its plaintext changed.
@@ -293,8 +306,18 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[edge_config_id edge_config_token_id].freeze
 
-    attr_reader :custom_environment_slugs, :edge_config_id, :edge_config_token_id, :git_branch, :id,
-                :ip_address, :key, :project_id, :project_name, :source, :target, :update_diff
+    attr_reader :custom_environment_slugs,
+                :edge_config_id,
+                :edge_config_token_id,
+                :git_branch,
+                :id,
+                :ip_address,
+                :key,
+                :project_id,
+                :project_name,
+                :source,
+                :target,
+                :update_diff
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -331,12 +354,21 @@ module OctridevVercel
       deployment_url: 'deploymentUrl'
     }.freeze
     REQUIRED_FIELDS = %i[deployment_id deployment_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[edge_config_id edge_config_token_id].freeze
 
-    attr_reader :custom_environment_slugs, :edge_config_id, :edge_config_token_id, :git_branch, :id,
-                :ip_address, :key, :project_id, :project_name, :source, :target, :deployment_id,
+    attr_reader :custom_environment_slugs,
+                :edge_config_id,
+                :edge_config_token_id,
+                :git_branch,
+                :id,
+                :ip_address,
+                :key,
+                :project_id,
+                :project_name,
+                :source,
+                :target,
+                :deployment_id,
                 :deployment_url
 
     def initialize(**attributes)

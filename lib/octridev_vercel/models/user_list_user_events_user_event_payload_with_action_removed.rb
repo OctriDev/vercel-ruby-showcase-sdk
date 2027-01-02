@@ -45,8 +45,7 @@ module OctridevVercel
       deployment_url: 'deploymentUrl'
     }.freeze
     REQUIRED_FIELDS = %i[alias_ deployment_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :alias_, :deployment_url
@@ -76,8 +75,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :alias_, :user_id, :username
@@ -108,8 +106,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :alias_, :alias_id, :user_id, :username
@@ -176,8 +173,7 @@ module OctridevVercel
       app_name: 'appName'
     }.freeze
     REQUIRED_FIELDS = %i[app_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :app_id, :app_name

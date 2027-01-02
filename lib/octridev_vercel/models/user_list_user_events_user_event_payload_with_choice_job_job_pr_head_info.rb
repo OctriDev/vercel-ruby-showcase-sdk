@@ -14,8 +14,7 @@ module OctridevVercel
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = %i[org ref repo repo_id sha].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :org, :ref, :repo, :repo_id, :sha
@@ -164,10 +163,31 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_env_id target].freeze
 
-    attr_reader :authorized, :authorized_by, :before_sha, :created_at, :custom_env_id, :custom_host,
-                :default_branch, :deploy_hook, :deployment_id, :eventful, :force_new,
-                :github_deployment_id, :installation_id, :is_private, :linked_project_id, :org, :pr_id,
-                :project_id, :provider, :repo, :repo_id, :target, :type, :url, :with_cache
+    attr_reader :authorized,
+                :authorized_by,
+                :before_sha,
+                :created_at,
+                :custom_env_id,
+                :custom_host,
+                :default_branch,
+                :deploy_hook,
+                :deployment_id,
+                :eventful,
+                :force_new,
+                :github_deployment_id,
+                :installation_id,
+                :is_private,
+                :linked_project_id,
+                :org,
+                :pr_id,
+                :project_id,
+                :provider,
+                :repo,
+                :repo_id,
+                :target,
+                :type,
+                :url,
+                :with_cache
     # @return [Float] Remote account id of the committer details (github id etc,
     #   not vercel). Note that the committer name/email are user input verbatim and
     #   not verified. Github does appear to resolve the given email to the username
@@ -251,8 +271,7 @@ module OctridevVercel
       total: 'total'
     }.freeze
     REQUIRED_FIELDS = %i[total].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :earliest_sha, :total
@@ -283,8 +302,7 @@ module OctridevVercel
       ref: 'ref'
     }.freeze
     REQUIRED_FIELDS = %i[created_at id name ref].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref
@@ -355,8 +373,7 @@ module OctridevVercel
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = %i[org ref repo repo_id sha].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :org, :ref, :repo, :repo_id, :sha
@@ -516,11 +533,34 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_env_id pr_id repo_pushed_at target].freeze
 
-    attr_reader :authorized, :authorized_by, :before_sha, :commit_info, :created_at, :custom_env_id,
-                :custom_host, :default_branch, :deploy_hook, :deployment_id, :eventful, :forced,
-                :force_new, :github_deployment_id, :installation_id, :is_private, :linked_project_id,
-                :org, :pr_id, :project_id, :provider, :repo, :repo_id, :repo_pushed_at, :target, :type,
-                :url, :with_cache
+    attr_reader :authorized,
+                :authorized_by,
+                :before_sha,
+                :commit_info,
+                :created_at,
+                :custom_env_id,
+                :custom_host,
+                :default_branch,
+                :deploy_hook,
+                :deployment_id,
+                :eventful,
+                :forced,
+                :force_new,
+                :github_deployment_id,
+                :installation_id,
+                :is_private,
+                :linked_project_id,
+                :org,
+                :pr_id,
+                :project_id,
+                :provider,
+                :repo,
+                :repo_id,
+                :repo_pushed_at,
+                :target,
+                :type,
+                :url,
+                :with_cache
     # @return [Float] Remote account id of the committer details (github id etc,
     #   not vercel). Note that the committer name/email are user input verbatim and
     #   not verified. Github does appear to resolve the given email to the username
@@ -644,8 +684,7 @@ module OctridevVercel
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = %i[org ref repo repo_id sha].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :org, :ref, :repo, :repo_id, :sha

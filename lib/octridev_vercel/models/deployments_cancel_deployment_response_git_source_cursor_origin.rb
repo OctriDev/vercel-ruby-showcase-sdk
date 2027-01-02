@@ -273,8 +273,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[date email name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :email, :name
@@ -304,8 +303,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[date email name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :email, :name

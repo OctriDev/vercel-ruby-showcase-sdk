@@ -11,8 +11,7 @@ module OctridevVercel
           message: 'message'
         }.freeze
         REQUIRED_FIELDS = %i[message].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Base64-encoded message to be signed.
@@ -44,8 +43,7 @@ module OctridevVercel
           signature: 'signature'
         }.freeze
         REQUIRED_FIELDS = %i[algorithm fingerprint key_id signature].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Algorithm of the signing key.
@@ -86,8 +84,7 @@ module OctridevVercel
           ttl: 'ttl'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[ttl].freeze
 
         # @return [Hash] The claims to include in the token.
@@ -124,8 +121,7 @@ module OctridevVercel
           token: 'token'
         }.freeze
         REQUIRED_FIELDS = %i[algorithm fingerprint key_id token].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Algorithm of the signing key.
@@ -169,8 +165,7 @@ module OctridevVercel
           x5t_s256: 'x5t#S256'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :alg, :key_ops, :kid, :kty, :use
@@ -230,8 +225,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :activate_at, :algorithm, :created_at, :issuer_id, :public_key,
-                    :public_key_fingerprint, :revoke_at, :status, :updated_at
+        attr_reader :activate_at,
+                    :algorithm,
+                    :created_at,
+                    :issuer_id,
+                    :public_key,
+                    :public_key_fingerprint,
+                    :revoke_at,
+                    :status,
+                    :updated_at
         # @return [String] When the key became the active signer. Present for active
         #   and revoking keys (and absent for pending keys and rows predating this
         #   field).
@@ -305,8 +307,17 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :algorithm, :claims_schema, :created_at, :id, :managed_by, :name, :origin,
-                    :owner_id, :policies, :signing_keys, :updated_at
+        attr_reader :algorithm,
+                    :claims_schema,
+                    :created_at,
+                    :id,
+                    :managed_by,
+                    :name,
+                    :origin,
+                    :owner_id,
+                    :policies,
+                    :signing_keys,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -332,8 +343,7 @@ module OctridevVercel
           next_: 'next'
         }.freeze
         REQUIRED_FIELDS = %i[count next_].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[next_].freeze
 
         attr_reader :count, :next_
@@ -358,6 +368,7 @@ module OctridevVercel
 
       class ListKmsIssuersResponse
         include ::Enumerable
+
         FIELDS = {
           issuers: 'issuers',
           pagination: 'pagination'
@@ -463,8 +474,7 @@ module OctridevVercel
           x5t_s256: 'x5t#S256'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :alg, :key_ops, :kid, :kty, :use
@@ -524,8 +534,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :activate_at, :algorithm, :created_at, :issuer_id, :public_key,
-                    :public_key_fingerprint, :revoke_at, :status, :updated_at
+        attr_reader :activate_at,
+                    :algorithm,
+                    :created_at,
+                    :issuer_id,
+                    :public_key,
+                    :public_key_fingerprint,
+                    :revoke_at,
+                    :status,
+                    :updated_at
         # @return [String] When the key became the active signer. Present for active
         #   and revoking keys (and absent for pending keys and rows predating this
         #   field).

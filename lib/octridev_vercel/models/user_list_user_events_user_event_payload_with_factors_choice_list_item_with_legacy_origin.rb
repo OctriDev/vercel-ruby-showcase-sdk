@@ -19,9 +19,9 @@ module OctridevVercel
     OTP_LINK = 'otp-link'
     SAML = 'saml'
     WEBAUTHN = 'webauthn'
-    VALUES = [
-      'apple', 'bitbucket', 'chatgpt', 'email', 'emu-recovery', 'github', 'gitlab', 'google', 'invite',
-      'magic-link', 'otp', 'otp-link', 'saml', 'webauthn'
+    VALUES = %w[
+      apple bitbucket chatgpt email emu-recovery github gitlab google invite
+      magic-link otp otp-link saml webauthn
     ].freeze
     def self.from_value(value)
       value
@@ -32,7 +32,7 @@ module OctridevVercel
     RECOVERY_CODE = 'recovery-code'
     TOTP = 'totp'
     WEBAUTHN = 'webauthn'
-    VALUES = ['recovery-code', 'totp', 'webauthn'].freeze
+    VALUES = %w[recovery-code totp webauthn].freeze
     def self.from_value(value)
       value
     end
@@ -321,7 +321,7 @@ module OctridevVercel
     MONTHLY = 'monthly'
     NONE = 'none'
     WEEKLY = 'weekly'
-    VALUES = ['daily', 'monthly', 'none', 'weekly'].freeze
+    VALUES = %w[daily monthly none weekly].freeze
     def self.from_value(value)
       value
     end
@@ -362,9 +362,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -380,9 +380,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -426,9 +426,9 @@ module OctridevVercel
     TEAM_PARTICIPATION_UPDATED = 'team_participation_updated'
     TEAM_REMOVED = 'team_removed'
     TOGGLE = 'toggle'
-    VALUES = [
-      'directory_sync_updated', 'domain_deleted', 'domain_verified', 'organization_deleted',
-      'saml_updated', 'team_attached', 'team_participation_updated', 'team_removed', 'toggle'
+    VALUES = %w[
+      directory_sync_updated domain_deleted domain_verified organization_deleted
+      saml_updated team_attached team_participation_updated team_removed toggle
     ].freeze
     def self.from_value(value)
       value
@@ -447,7 +447,7 @@ module OctridevVercel
   module UserEventPayloadWithBillingPlanBillingPlan
     ENTERPRISE = 'enterprise'
     PLATFORM = 'platform'
-    VALUES = ['enterprise', 'platform'].freeze
+    VALUES = %w[enterprise platform].freeze
     def self.from_value(value)
       value
     end
@@ -474,7 +474,7 @@ module OctridevVercel
   module UserEventPayloadWithModeOrganizationMode
     ORGANIZATION = 'organization'
     TEAM = 'team'
-    VALUES = ['organization', 'team'].freeze
+    VALUES = %w[organization team].freeze
     def self.from_value(value)
       value
     end
@@ -483,7 +483,7 @@ module OctridevVercel
   module UserEventPayloadWithModeOrganizationPreviousMode
     ORGANIZATION = 'organization'
     TEAM = 'team'
-    VALUES = ['organization', 'team'].freeze
+    VALUES = %w[organization team].freeze
     def self.from_value(value)
       value
     end
@@ -519,7 +519,7 @@ module OctridevVercel
   module UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextEnforcementScope
     ALL = 'all'
     PREVIEW = 'preview'
-    VALUES = ['all', 'preview'].freeze
+    VALUES = %w[all preview].freeze
     def self.from_value(value)
       value
     end
@@ -528,7 +528,7 @@ module OctridevVercel
   module UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsNextNewResourceBlockingPolicy
     ALLOW = 'allow'
     BLOCK = 'block'
-    VALUES = ['allow', 'block'].freeze
+    VALUES = %w[allow block].freeze
     def self.from_value(value)
       value
     end
@@ -573,7 +573,7 @@ module OctridevVercel
   module UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousEnforcementScope
     ALL = 'all'
     PREVIEW = 'preview'
-    VALUES = ['all', 'preview'].freeze
+    VALUES = %w[all preview].freeze
     def self.from_value(value)
       value
     end
@@ -582,7 +582,7 @@ module OctridevVercel
   module UserEventPayloadWithNextAllowUnsafeScriptSrcKeywordsPreviousNewResourceBlockingPolicy
     ALLOW = 'allow'
     BLOCK = 'block'
-    VALUES = ['allow', 'block'].freeze
+    VALUES = %w[allow block].freeze
     def self.from_value(value)
       value
     end
@@ -602,7 +602,7 @@ module OctridevVercel
     MONTHLY = 'monthly'
     NONE = 'none'
     WEEKLY = 'weekly'
-    VALUES = ['daily', 'monthly', 'none', 'weekly'].freeze
+    VALUES = %w[daily monthly none weekly].freeze
     def self.from_value(value)
       value
     end
@@ -613,7 +613,7 @@ module OctridevVercel
     ENABLE = 'enable'
     REMOVE = 'remove'
     SET = 'set'
-    VALUES = ['disable', 'enable', 'remove', 'set'].freeze
+    VALUES = %w[disable enable remove set].freeze
     def self.from_value(value)
       value
     end
@@ -631,7 +631,7 @@ module OctridevVercel
   module UserEventPayloadWithApprovalScopeApprovalScope
     ALL = 'all'
     PREVIEW = 'preview'
-    VALUES = ['all', 'preview'].freeze
+    VALUES = %w[all preview].freeze
     def self.from_value(value)
       value
     end

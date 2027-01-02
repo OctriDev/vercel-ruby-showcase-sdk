@@ -48,8 +48,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[check_id check_name project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :check_id, :check_name, :project_id, :project_name
@@ -147,8 +146,19 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[deployment target].freeze
 
-    attr_reader :alias_, :deployment, :deployment_id, :forced, :git_credential_source, :name, :plan,
-                :project, :project_id, :regions, :target, :type, :url
+    attr_reader :alias_,
+                :deployment,
+                :deployment_id,
+                :forced,
+                :git_credential_source,
+                :name,
+                :plan,
+                :project,
+                :project_id,
+                :regions,
+                :target,
+                :type,
+                :url
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -176,8 +186,7 @@ module OctridevVercel
       ref: 'ref'
     }.freeze
     REQUIRED_FIELDS = %i[created_at id name ref].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref
@@ -247,8 +256,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[owner ref repo_uuid sha slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :owner, :ref, :repo_uuid, :sha, :slug
@@ -397,10 +405,32 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_env_id repo_pushed_at target].freeze
 
-    attr_reader :authorized, :authorized_by, :created_at, :custom_env_id, :deploy_hook, :deployment_id,
-                :eventful, :force_new, :head_info, :linked_project_id, :name, :owner, :pr_id,
-                :project_id, :provider, :ref, :repo_pushed_at, :repo_uuid, :sha, :silent, :slug,
-                :target, :type, :url, :with_cache, :workspace_uuid
+    attr_reader :authorized,
+                :authorized_by,
+                :created_at,
+                :custom_env_id,
+                :deploy_hook,
+                :deployment_id,
+                :eventful,
+                :force_new,
+                :head_info,
+                :linked_project_id,
+                :name,
+                :owner,
+                :pr_id,
+                :project_id,
+                :provider,
+                :ref,
+                :repo_pushed_at,
+                :repo_uuid,
+                :sha,
+                :silent,
+                :slug,
+                :target,
+                :type,
+                :url,
+                :with_cache,
+                :workspace_uuid
     # @return [UserEventPayloadWithChoiceJobJobBitbucketPushCommitVerification]
     #   Since 6 Nov 2025 The verification status of the commit. - 'verified' if the
     #   commit is verified - 'unverified' if the commit is not verified - 'unknown'
@@ -505,8 +535,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[owner ref repo_uuid sha slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :owner, :ref, :repo_uuid, :sha, :slug
@@ -574,8 +603,22 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_env_id].freeze
 
-    attr_reader :created_at, :custom_env_id, :eventful, :git_comments, :head_info, :linked_project_id,
-                :name, :owner, :pr_id, :project_id, :provider, :ref, :repo_uuid, :sha, :slug, :type,
+    attr_reader :created_at,
+                :custom_env_id,
+                :eventful,
+                :git_comments,
+                :head_info,
+                :linked_project_id,
+                :name,
+                :owner,
+                :pr_id,
+                :project_id,
+                :provider,
+                :ref,
+                :repo_uuid,
+                :sha,
+                :slug,
+                :type,
                 :workspace_uuid
 
     def initialize(**attributes)
@@ -604,8 +647,7 @@ module OctridevVercel
       ref: 'ref'
     }.freeze
     REQUIRED_FIELDS = %i[created_at id name ref].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref

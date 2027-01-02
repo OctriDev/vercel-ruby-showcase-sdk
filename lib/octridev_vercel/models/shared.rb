@@ -10,7 +10,7 @@ module OctridevVercel
     LIST = 'list'
     READ = 'read'
     UPDATE = 'update'
-    VALUES = ['create', 'delete', 'list', 'read', 'update'].freeze
+    VALUES = %w[create delete list read update].freeze
     def self.from_value(value)
       value
     end
@@ -23,6 +23,7 @@ module OctridevVercel
       return GlobalConfigItemValuePreset.from_value(hash) if [true, false].include?(hash)
       return hash.map { |item| GlobalConfigItemValue.from_hash(item) } if hash.is_a?(::Array)
       return hash if hash.is_a?(::Hash)
+
       raise SdkValidationError.new(
         'GlobalConfigItemValue',
         'variant',
@@ -50,8 +51,7 @@ module OctridevVercel
       prev: 'prev'
     }.freeze
     REQUIRED_FIELDS = %i[count next_ prev].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[next_ prev].freeze
 
     # @return [Float] Amount of items in the current page.

@@ -267,8 +267,7 @@ module OctridevVercel
           next_: 'next'
         }.freeze
         REQUIRED_FIELDS = %i[count next_].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[next_].freeze
 
         attr_reader :count, :next_
@@ -293,6 +292,7 @@ module OctridevVercel
 
       class ListAccessGroupMembersResponse
         include ::Enumerable
+
         FIELDS = {
           members: 'members',
           pagination: 'pagination'
@@ -478,8 +478,7 @@ module OctridevVercel
           next_: 'next'
         }.freeze
         REQUIRED_FIELDS = %i[count next_].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[next_].freeze
 
         attr_reader :count, :next_
@@ -509,8 +508,7 @@ module OctridevVercel
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[framework].freeze
 
         attr_reader :framework, :latest_deployment_id, :name

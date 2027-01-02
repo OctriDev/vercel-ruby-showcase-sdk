@@ -10,9 +10,9 @@ module OctridevVercel
     NAMESPACE_PRUNED = 'NAMESPACE_PRUNED'
     UNAFFECTED_PROJECT = 'UNAFFECTED_PROJECT'
     UNVERIFIED_COMMIT = 'UNVERIFIED_COMMIT'
-    VALUES = [
-      'EARLY_IGNORE_STEP', 'IGNORE_STEP', 'NAMESPACE_PRUNED', 'UNAFFECTED_PROJECT',
-      'UNVERIFIED_COMMIT'
+    VALUES = %w[
+      EARLY_IGNORE_STEP IGNORE_STEP NAMESPACE_PRUNED UNAFFECTED_PROJECT
+      UNVERIFIED_COMMIT
     ].freeze
     def self.from_value(value)
       value
@@ -39,7 +39,7 @@ module OctridevVercel
   module UserEventPayloadWithAccountRequestIdProvider
     CHATGPT = 'chatgpt'
     STRIPE = 'stripe'
-    VALUES = ['chatgpt', 'stripe'].freeze
+    VALUES = %w[chatgpt stripe].freeze
     def self.from_value(value)
       value
     end
@@ -58,7 +58,7 @@ module OctridevVercel
     UNKNOWN = 'unknown'
     UNVERIFIED = 'unverified'
     VERIFIED = 'verified'
-    VALUES = ['unknown', 'unverified', 'verified'].freeze
+    VALUES = %w[unknown unverified verified].freeze
     def self.from_value(value)
       value
     end
@@ -146,7 +146,7 @@ module OctridevVercel
   module UserEventPayloadWithChoiceJobJobBitbucketPushNsnbSideEffectAction
     AUTO_APPROVED_MEMBER = 'auto-approved-member'
     AUTO_APPROVED_PENDING_INVITE = 'auto-approved-pending-invite'
-    VALUES = ['auto-approved-member', 'auto-approved-pending-invite'].freeze
+    VALUES = %w[auto-approved-member auto-approved-pending-invite].freeze
     def self.from_value(value)
       value
     end
@@ -254,7 +254,7 @@ module OctridevVercel
     UNKNOWN = 'unknown'
     UNVERIFIED = 'unverified'
     VERIFIED = 'verified'
-    VALUES = ['unknown', 'unverified', 'verified'].freeze
+    VALUES = %w[unknown unverified verified].freeze
     def self.from_value(value)
       value
     end
@@ -351,7 +351,7 @@ module OctridevVercel
   module UserEventPayloadWithChoiceJobJobPrNsnbSideEffectAction
     AUTO_APPROVED_MEMBER = 'auto-approved-member'
     AUTO_APPROVED_PENDING_INVITE = 'auto-approved-pending-invite'
-    VALUES = ['auto-approved-member', 'auto-approved-pending-invite'].freeze
+    VALUES = %w[auto-approved-member auto-approved-pending-invite].freeze
     def self.from_value(value)
       value
     end
@@ -361,7 +361,7 @@ module OctridevVercel
     GITHUB = 'github'
     GITHUB_CUSTOM_HOST = 'github-custom-host'
     GITHUB_LIMITED = 'github-limited'
-    VALUES = ['github', 'github-custom-host', 'github-limited'].freeze
+    VALUES = %w[github github-custom-host github-limited].freeze
     def self.from_value(value)
       value
     end
@@ -403,7 +403,7 @@ module OctridevVercel
     UNKNOWN = 'unknown'
     UNVERIFIED = 'unverified'
     VERIFIED = 'verified'
-    VALUES = ['unknown', 'unverified', 'verified'].freeze
+    VALUES = %w[unknown unverified verified].freeze
     def self.from_value(value)
       value
     end
@@ -509,7 +509,7 @@ module OctridevVercel
   module UserEventPayloadWithChoiceJobJobPushNsnbSideEffectAction
     AUTO_APPROVED_MEMBER = 'auto-approved-member'
     AUTO_APPROVED_PENDING_INVITE = 'auto-approved-pending-invite'
-    VALUES = ['auto-approved-member', 'auto-approved-pending-invite'].freeze
+    VALUES = %w[auto-approved-member auto-approved-pending-invite].freeze
     def self.from_value(value)
       value
     end
@@ -519,7 +519,7 @@ module OctridevVercel
     GITHUB = 'github'
     GITHUB_CUSTOM_HOST = 'github-custom-host'
     GITHUB_LIMITED = 'github-limited'
-    VALUES = ['github', 'github-custom-host', 'github-limited'].freeze
+    VALUES = %w[github github-custom-host github-limited].freeze
     def self.from_value(value)
       value
     end
@@ -588,7 +588,7 @@ module OctridevVercel
     GITHUB = 'github'
     GITHUB_CUSTOM_HOST = 'github-custom-host'
     GITHUB_LIMITED = 'github-limited'
-    VALUES = ['github', 'github-custom-host', 'github-limited'].freeze
+    VALUES = %w[github github-custom-host github-limited].freeze
     def self.from_value(value)
       value
     end
@@ -621,7 +621,7 @@ module OctridevVercel
     UNKNOWN = 'unknown'
     UNVERIFIED = 'unverified'
     VERIFIED = 'verified'
-    VALUES = ['unknown', 'unverified', 'verified'].freeze
+    VALUES = %w[unknown unverified verified].freeze
     def self.from_value(value)
       value
     end

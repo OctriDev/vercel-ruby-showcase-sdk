@@ -15,6 +15,7 @@ module OctridevVercel
     include UpdateDomainNameserversPermissionDeniedError
     include GetDomainContactVerificationPermissionDeniedError
     include GetOrderPermissionDeniedError
+
     FIELDS = {
       status: 'status',
       code: 'code',

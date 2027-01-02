@@ -24,12 +24,12 @@ module OctridevVercel
     V0_CHATTER = 'V0Chatter'
     V0_VIEWER = 'V0Viewer'
     WORKFLOW_DECRYPTOR = 'WorkflowDecryptor'
-    VALUES = [
-      'AiGatewayBudgetManager', 'AiGatewayCredits', 'AiGatewaySettings', 'AiGatewayTranscriptsManager',
-      'AiGatewayTranscriptsViewer', 'AiGatewayUser', 'ConnectorManager', 'CreateProject',
-      'EnvVariableManager', 'EnvironmentManager', 'FullProductionDeployment', 'IntegrationManager',
-      'OrgAdmin', 'OrgViewer', 'UsageViewer', 'V0Builder', 'V0Chatter', 'V0Viewer',
-      'WorkflowDecryptor'
+    VALUES = %w[
+      AiGatewayBudgetManager AiGatewayCredits AiGatewaySettings AiGatewayTranscriptsManager
+      AiGatewayTranscriptsViewer AiGatewayUser ConnectorManager CreateProject
+      EnvVariableManager EnvironmentManager FullProductionDeployment IntegrationManager
+      OrgAdmin OrgViewer UsageViewer V0Builder V0Chatter V0Viewer
+      WorkflowDecryptor
     ].freeze
     def self.from_value(value)
       value
@@ -45,9 +45,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -63,9 +63,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -83,7 +83,7 @@ module OctridevVercel
   module UserEventPayloadWithSamplingSamplingItemEnv
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -108,7 +108,7 @@ module OctridevVercel
   module UserEventPayloadWithRecoveryCodesActorType
     ADMIN = 'admin'
     USER = 'user'
-    VALUES = ['admin', 'user'].freeze
+    VALUES = %w[admin user].freeze
     def self.from_value(value)
       value
     end
@@ -186,7 +186,7 @@ module OctridevVercel
     RECOVERY_CODE = 'recovery-code'
     TOTP = 'totp'
     WEBAUTHN = 'webauthn'
-    VALUES = ['email-otp', 'recovery-code', 'totp', 'webauthn'].freeze
+    VALUES = %w[email-otp recovery-code totp webauthn].freeze
     def self.from_value(value)
       value
     end
@@ -196,7 +196,7 @@ module OctridevVercel
     RECOVERY_CODE = 'recovery-code'
     TOTP = 'totp'
     WEBAUTHN = 'webauthn'
-    VALUES = ['recovery-code', 'totp', 'webauthn'].freeze
+    VALUES = %w[recovery-code totp webauthn].freeze
     def self.from_value(value)
       value
     end
@@ -210,9 +210,9 @@ module OctridevVercel
     ENABLE = 'enable'
     REGENERATE_RECOVERY_CODES = 'regenerate-recovery-codes'
     REMOVE_PASSKEY = 'remove-passkey'
-    VALUES = [
-      'add-passkey', 'add-totp', 'admin-remove', 'disable', 'enable', 'regenerate-recovery-codes',
-      'remove-passkey'
+    VALUES = %w[
+      add-passkey add-totp admin-remove disable enable regenerate-recovery-codes
+      remove-passkey
     ].freeze
     def self.from_value(value)
       value
@@ -224,7 +224,7 @@ module OctridevVercel
     SELF_SERVE_RECOVERY = 'self_serve_recovery'
     TOTP = 'totp'
     USER_DISABLED = 'user_disabled'
-    VALUES = ['passkey', 'self_serve_recovery', 'totp', 'user_disabled'].freeze
+    VALUES = %w[passkey self_serve_recovery totp user_disabled].freeze
     def self.from_value(value)
       value
     end
@@ -269,7 +269,7 @@ module OctridevVercel
   module UserEventPayloadWithRemainingContext
     LOGIN = 'login'
     SUDO = 'sudo'
-    VALUES = ['login', 'sudo'].freeze
+    VALUES = %w[login sudo].freeze
     def self.from_value(value)
       value
     end
@@ -307,7 +307,7 @@ module OctridevVercel
     PROJECT_DEVELOPER = 'PROJECT_DEVELOPER'
     PROJECT_GUEST = 'PROJECT_GUEST'
     PROJECT_VIEWER = 'PROJECT_VIEWER'
-    VALUES = ['ADMIN', 'PROJECT_DEVELOPER', 'PROJECT_GUEST', 'PROJECT_VIEWER'].freeze
+    VALUES = %w[ADMIN PROJECT_DEVELOPER PROJECT_GUEST PROJECT_VIEWER].freeze
     def self.from_value(value)
       value
     end
@@ -318,7 +318,7 @@ module OctridevVercel
     PROJECT_DEVELOPER = 'PROJECT_DEVELOPER'
     PROJECT_GUEST = 'PROJECT_GUEST'
     PROJECT_VIEWER = 'PROJECT_VIEWER'
-    VALUES = ['ADMIN', 'PROJECT_DEVELOPER', 'PROJECT_GUEST', 'PROJECT_VIEWER'].freeze
+    VALUES = %w[ADMIN PROJECT_DEVELOPER PROJECT_GUEST PROJECT_VIEWER].freeze
     def self.from_value(value)
       value
     end
@@ -391,7 +391,7 @@ module OctridevVercel
     GMAIL = 'gmail'
     NONE = 'none'
     WORKSPACE_MX = 'workspace-mx'
-    VALUES = ['gmail', 'none', 'workspace-mx'].freeze
+    VALUES = %w[gmail none workspace-mx].freeze
     def self.from_value(value)
       value
     end
@@ -420,7 +420,7 @@ module OctridevVercel
     LOOKUP_ERROR = 'lookup-error'
     NON_GOOGLE = 'non-google'
     NOT_CHECKED = 'not-checked'
-    VALUES = ['google', 'lookup-error', 'non-google', 'not-checked'].freeze
+    VALUES = %w[google lookup-error non-google not-checked].freeze
     def self.from_value(value)
       value
     end
@@ -429,7 +429,7 @@ module OctridevVercel
   module UserEventPayloadGoogleOutcome
     ACCOUNT_MATCHED = 'account-matched'
     LINKING_REQUIRED = 'linking-required'
-    VALUES = ['account-matched', 'linking-required'].freeze
+    VALUES = %w[account-matched linking-required].freeze
     def self.from_value(value)
       value
     end
@@ -489,7 +489,7 @@ module OctridevVercel
   module UserEventPayloadWithTierTier
     PLUS = 'plus'
     PRO = 'pro'
-    VALUES = ['plus', 'pro'].freeze
+    VALUES = %w[plus pro].freeze
     def self.from_value(value)
       value
     end
@@ -502,9 +502,9 @@ module OctridevVercel
     NONE = 'none'
     OIDC_TOKEN = 'oidc_token'
     PRIVATE_KEY_JWT = 'private_key_jwt'
-    VALUES = [
-      'client_secret_basic', 'client_secret_jwt', 'client_secret_post', 'none', 'oidc_token',
-      'private_key_jwt'
+    VALUES = %w[
+      client_secret_basic client_secret_jwt client_secret_post none oidc_token
+      private_key_jwt
     ].freeze
     def self.from_value(value)
       value
@@ -529,9 +529,9 @@ module OctridevVercel
     SAML = 'saml'
     SMS = 'sms'
     TOKEN_EXCHANGE_OIDC = 'token-exchange-oidc'
-    VALUES = [
-      'app', 'apple', 'bitbucket', 'chatgpt', 'email', 'emu', 'github', 'github-webhook', 'gitlab',
-      'google', 'invite', 'manual', 'otp', 'passkey', 'saml', 'sms', 'token-exchange-oidc'
+    VALUES = %w[
+      app apple bitbucket chatgpt email emu github github-webhook gitlab
+      google invite manual otp passkey saml sms token-exchange-oidc
     ].freeze
     def self.from_value(value)
       value
@@ -630,9 +630,9 @@ module OctridevVercel
     SAML = 'saml'
     SMS = 'sms'
     TOKEN_EXCHANGE_OIDC = 'token-exchange-oidc'
-    VALUES = [
-      'app', 'apple', 'bitbucket', 'chatgpt', 'email', 'emu', 'github', 'github-webhook', 'gitlab',
-      'google', 'invite', 'manual', 'otp', 'passkey', 'saml', 'sms', 'token-exchange-oidc'
+    VALUES = %w[
+      app apple bitbucket chatgpt email emu github github-webhook gitlab
+      google invite manual otp passkey saml sms token-exchange-oidc
     ].freeze
     def self.from_value(value)
       value

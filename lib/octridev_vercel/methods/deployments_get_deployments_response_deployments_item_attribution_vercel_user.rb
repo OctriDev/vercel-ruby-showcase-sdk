@@ -14,8 +14,7 @@ module OctridevVercel
           username: 'username'
         }.freeze
         REQUIRED_FIELDS = %i[id username].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Vercel user ID
@@ -224,8 +223,7 @@ module OctridevVercel
           slug: 'slug'
         }.freeze
         REQUIRED_FIELDS = %i[id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :id, :slug
@@ -292,8 +290,7 @@ module OctridevVercel
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] URL of the platform user's avatar image.
@@ -363,8 +360,7 @@ module OctridevVercel
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Display name of the platform.

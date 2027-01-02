@@ -101,7 +101,7 @@ module OctridevVercel
   module DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
     BITBUCKET = 'bitbucket'
     GITHUB = 'github'
-    VALUES = ['bitbucket', 'github'].freeze
+    VALUES = %w[bitbucket github].freeze
     def self.from_value(value)
       value
     end
@@ -121,8 +121,7 @@ module OctridevVercel
       previous_value: 'previousValue'
     }.freeze
     REQUIRED_FIELDS = %i[current_value previous_value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :current_value, :previous_value
@@ -150,7 +149,8 @@ module OctridevVercel
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Numeric)
       return DeleteProjectAvatarResponseDismissedToastsItemValuePreset.from_value(hash) if [true, false].include?(hash)
-      return DeleteProjectAvatarResponseDismissedToastsItemValueObject.from_hash(hash)
+
+      DeleteProjectAvatarResponseDismissedToastsItemValueObject.from_hash(hash)
     end
   end
 

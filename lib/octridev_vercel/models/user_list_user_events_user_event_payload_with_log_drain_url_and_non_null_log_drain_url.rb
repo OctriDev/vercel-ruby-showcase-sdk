@@ -10,8 +10,7 @@ module OctridevVercel
       log_drain_url: 'logDrainUrl'
     }.freeze
     REQUIRED_FIELDS = %i[log_drain_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :integration_name, :log_drain_url
@@ -214,8 +213,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en
@@ -275,8 +273,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en
@@ -336,8 +333,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en
@@ -484,8 +480,20 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[geolocation].freeze
 
-    attr_reader :env, :factors, :geolocation, :os, :sso_type, :user_agent, :username, :via_apple,
-                :via_bitbucket, :via_github, :via_gitlab, :via_google, :via_otp, :via_passkey,
+    attr_reader :env,
+                :factors,
+                :geolocation,
+                :os,
+                :sso_type,
+                :user_agent,
+                :username,
+                :via_apple,
+                :via_bitbucket,
+                :via_github,
+                :via_gitlab,
+                :via_google,
+                :via_otp,
+                :via_passkey,
                 :via_saml_sso
     # @return [String] Browser login correlation ID. This is not an authentication
     #   credential.
@@ -516,8 +524,7 @@ module OctridevVercel
       to_deployment_id: 'toDeploymentId'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name to_deployment_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name, :to_deployment_id
@@ -580,8 +587,7 @@ module OctridevVercel
       start_date: 'startDate'
     }.freeze
     REQUIRED_FIELDS = %i[end_date percent period_number start_date].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :end_date, :percent, :period_number, :start_date
@@ -651,7 +657,9 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :allowed_integration_count, :allowed_integration_ids, :enabled,
+    attr_reader :allowed_integration_count,
+                :allowed_integration_ids,
+                :enabled,
                 :resource_only_integration_count
 
     def initialize(**attributes)

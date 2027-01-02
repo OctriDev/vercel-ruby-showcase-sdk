@@ -20,6 +20,7 @@ module OctridevVercel
     include BuyDomainsBadRequestError
     include TransferInDomainBadRequestError
     include RenewDomainBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',

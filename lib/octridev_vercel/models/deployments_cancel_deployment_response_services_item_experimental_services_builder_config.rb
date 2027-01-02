@@ -65,10 +65,27 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[framework].freeze
 
-    attr_reader :build_command, :bundle, :bun_version, :debug, :dev_command, :exclude_files,
-                :framework, :functions, :helpers, :import, :include_files, :install_command, :ldsflags,
-                :max_lambda_size, :middleware, :middleware_matcher, :node_version, :output_directory,
-                :project_settings, :rust, :zero_config
+    attr_reader :build_command,
+                :bundle,
+                :bun_version,
+                :debug,
+                :dev_command,
+                :exclude_files,
+                :framework,
+                :functions,
+                :helpers,
+                :import,
+                :include_files,
+                :install_command,
+                :ldsflags,
+                :max_lambda_size,
+                :middleware,
+                :middleware_matcher,
+                :node_version,
+                :output_directory,
+                :project_settings,
+                :rust,
+                :zero_config
     # @return [String] Buildpack runtime slug (e.g. "ruby").
     attr_reader :buildpack
     # @return
@@ -146,8 +163,7 @@ module OctridevVercel
       topic: 'topic'
     }.freeze
     REQUIRED_FIELDS = %i[topic].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :initial_delay_seconds, :retry_after_seconds, :topic
@@ -213,9 +229,26 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :build_command, :builder, :entrypoint, :env, :framework, :group, :handler_function,
-                :install_command, :name, :pre_deploy_command, :route_prefix, :route_prefix_source,
-                :runtime, :schedule, :schema, :subdomain, :topics, :trigger, :type, :workspace
+    attr_reader :build_command,
+                :builder,
+                :entrypoint,
+                :env,
+                :framework,
+                :group,
+                :handler_function,
+                :install_command,
+                :name,
+                :pre_deploy_command,
+                :route_prefix,
+                :route_prefix_source,
+                :runtime,
+                :schedule,
+                :schema,
+                :subdomain,
+                :topics,
+                :trigger,
+                :type,
+                :workspace
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -431,9 +464,19 @@ module OctridevVercel
       monorepo_manager output_directory root_directory
     ].freeze
 
-    attr_reader :auto_expose_system_envs, :build_command, :command_for_ignoring_build_step,
-                :created_at, :dev_command, :directory_listing, :framework, :git_fork_protection,
-                :install_command, :monorepo_manager, :node_version, :output_directory, :root_directory,
+    attr_reader :auto_expose_system_envs,
+                :build_command,
+                :command_for_ignoring_build_step,
+                :created_at,
+                :dev_command,
+                :directory_listing,
+                :framework,
+                :git_fork_protection,
+                :install_command,
+                :monorepo_manager,
+                :node_version,
+                :output_directory,
+                :root_directory,
                 :source_files_outside_root_directory
 
     def initialize(**attributes)
@@ -461,8 +504,7 @@ module OctridevVercel
       source_file: 'sourceFile'
     }.freeze
     REQUIRED_FIELDS = %i[entrypoint schedule_names source_file].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Runtime-specific entrypoint locator from `vercel.json`.
@@ -590,10 +632,27 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[framework].freeze
 
-    attr_reader :build_command, :bundle, :bun_version, :debug, :dev_command, :exclude_files,
-                :framework, :functions, :helpers, :import, :include_files, :install_command, :ldsflags,
-                :max_lambda_size, :middleware, :middleware_matcher, :node_version, :output_directory,
-                :project_settings, :rust, :zero_config
+    attr_reader :build_command,
+                :bundle,
+                :bun_version,
+                :debug,
+                :dev_command,
+                :exclude_files,
+                :framework,
+                :functions,
+                :helpers,
+                :import,
+                :include_files,
+                :install_command,
+                :ldsflags,
+                :max_lambda_size,
+                :middleware,
+                :middleware_matcher,
+                :node_version,
+                :output_directory,
+                :project_settings,
+                :rust,
+                :zero_config
     # @return [String] Buildpack runtime slug (e.g. "ruby").
     attr_reader :buildpack
     # @return

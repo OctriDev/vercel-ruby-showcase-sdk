@@ -164,8 +164,8 @@ module OctridevVercel
     CREDITED_PAYMENT_PENDING = 'credited-payment-pending'
     REFUNDED_PAID = 'refunded-paid'
     REFUNDED_PAYMENT_PENDING = 'refunded-payment-pending'
-    VALUES = [
-      'credited-paid', 'credited-payment-pending', 'refunded-paid', 'refunded-payment-pending'
+    VALUES = %w[
+      credited-paid credited-payment-pending refunded-paid refunded-payment-pending
     ].freeze
     def self.from_value(value)
       value
@@ -179,7 +179,7 @@ module OctridevVercel
     NAME = 'name'
     PURCHASE_ORDER = 'purchaseOrder'
     TAX = 'tax'
-    VALUES = ['address', 'email', 'language', 'name', 'purchaseOrder', 'tax'].freeze
+    VALUES = %w[address email language name purchaseOrder tax].freeze
     def self.from_value(value)
       value
     end
@@ -196,7 +196,7 @@ module OctridevVercel
   module UserEventPayloadCancelPlanDataPlanSlug
     V0_BUSINESS = 'v0_business'
     V0_TEAMS = 'v0_teams'
-    VALUES = ['v0_business', 'v0_teams'].freeze
+    VALUES = %w[v0_business v0_teams].freeze
     def self.from_value(value)
       value
     end
@@ -221,7 +221,7 @@ module OctridevVercel
   module UserEventPayloadResumePlanDataPlanSlug
     V0_BUSINESS = 'v0_business'
     V0_TEAMS = 'v0_teams'
-    VALUES = ['v0_business', 'v0_teams'].freeze
+    VALUES = %w[v0_business v0_teams].freeze
     def self.from_value(value)
       value
     end
@@ -470,6 +470,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 

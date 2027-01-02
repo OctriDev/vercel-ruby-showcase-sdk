@@ -260,7 +260,13 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[validation_errors].freeze
 
-    attr_reader :action, :active, :condition_group, :description, :id, :name, :valid,
+    attr_reader :action,
+                :active,
+                :condition_group,
+                :description,
+                :id,
+                :name,
+                :valid,
                 :validation_errors
 
     def initialize(**attributes)
@@ -537,7 +543,13 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :action, :active, :condition_group, :description, :id, :name, :valid,
+    attr_reader :action,
+                :active,
+                :condition_group,
+                :description,
+                :id,
+                :name,
+                :valid,
                 :validation_errors
 
     def initialize(**attributes)
@@ -578,7 +590,7 @@ module OctridevVercel
     LOG = 'log'
     RATE_LIMIT = 'rate_limit'
     REDIRECT = 'redirect'
-    VALUES = ['allow', 'bypass', 'challenge', 'deny', 'log', 'rate_limit', 'redirect'].freeze
+    VALUES = %w[allow bypass challenge deny log rate_limit redirect].freeze
     def self.from_value(value)
       value
     end
@@ -606,7 +618,7 @@ module OctridevVercel
     DENY = 'deny'
     LOG = 'log'
     RATE_LIMIT = 'rate_limit'
-    VALUES = ['challenge', 'deny', 'log', 'rate_limit'].freeze
+    VALUES = %w[challenge deny log rate_limit].freeze
     def self.from_value(value)
       value
     end
@@ -615,7 +627,7 @@ module OctridevVercel
   module GetSecurityFirewallConfigResponseActiveRulesItemWithValidTrueActionMitigateRateLimitAlgo
     FIXED_WINDOW = 'fixed_window'
     TOKEN_BUCKET = 'token_bucket'
-    VALUES = ['fixed_window', 'token_bucket'].freeze
+    VALUES = %w[fixed_window token_bucket].freeze
     def self.from_value(value)
       value
     end
@@ -664,9 +676,9 @@ module OctridevVercel
     RE = 're'
     SUB = 'sub'
     SUF = 'suf'
-    VALUES = [
-      'eq', 'ex', 'gt', 'gte', 'inc', 'list', 'lt', 'lte', 'neq', 'nex', 'ninc', 'pre', 're', 'sub',
-      'suf'
+    VALUES = %w[
+      eq ex gt gte inc list lt lte neq nex ninc pre re sub
+      suf
     ].freeze
     def self.from_value(value)
       value

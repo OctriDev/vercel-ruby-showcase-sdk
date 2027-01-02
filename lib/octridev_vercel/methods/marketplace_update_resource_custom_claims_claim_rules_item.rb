@@ -101,8 +101,7 @@ module OctridevVercel
           production: 'production'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Value used for development environment.
@@ -182,8 +181,7 @@ module OctridevVercel
           production: 'production'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Value used for development environment.
@@ -322,7 +320,13 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :ownership, :name, :status, :metadata, :billing_plan, :notification, :extras,
+        attr_reader :ownership,
+                    :name,
+                    :status,
+                    :metadata,
+                    :billing_plan,
+                    :notification,
+                    :extras,
                     :secrets
         # @return [UpdateResourceCustomClaims] Custom claims embedded in the resource
         #   tokens Vercel mints for this resource.
@@ -351,8 +355,7 @@ module OctridevVercel
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :name

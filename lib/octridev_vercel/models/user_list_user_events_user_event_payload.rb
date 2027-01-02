@@ -533,7 +533,7 @@ module OctridevVercel
   module UserEventPayloadWithVisibilityPrivateVisibility
     PRIVATE = 'private'
     TEAM = 'team'
-    VALUES = ['private', 'team'].freeze
+    VALUES = %w[private team].freeze
     def self.from_value(value)
       value
     end
@@ -542,7 +542,7 @@ module OctridevVercel
   module UserEventPayloadWithAcceptedTokenCountSubjectType
     APP = 'app'
     USER = 'user'
-    VALUES = ['app', 'user'].freeze
+    VALUES = %w[app user].freeze
     def self.from_value(value)
       value
     end
@@ -553,8 +553,8 @@ module OctridevVercel
     ALL_EXCEPT_CUSTOM_DOMAINS = 'all_except_custom_domains'
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
     ].freeze
     def self.from_value(value)
       value
@@ -575,8 +575,8 @@ module OctridevVercel
     ALL_EXCEPT_CUSTOM_DOMAINS = 'all_except_custom_domains'
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
     ].freeze
     def self.from_value(value)
       value
@@ -596,8 +596,8 @@ module OctridevVercel
     ALL_EXCEPT_CUSTOM_DOMAINS = 'all_except_custom_domains'
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
     ].freeze
     def self.from_value(value)
       value
@@ -609,8 +609,8 @@ module OctridevVercel
     ALL_EXCEPT_CUSTOM_DOMAINS = 'all_except_custom_domains'
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
     ].freeze
     def self.from_value(value)
       value
@@ -622,8 +622,8 @@ module OctridevVercel
     ALL_EXCEPT_CUSTOM_DOMAINS = 'all_except_custom_domains'
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
     ].freeze
     def self.from_value(value)
       value
@@ -633,7 +633,7 @@ module OctridevVercel
   module UserEventPayloadWithObjectOldSsoProtectionScope
     ORGANIZATION = 'organization'
     TEAM = 'team'
-    VALUES = ['organization', 'team'].freeze
+    VALUES = %w[organization team].freeze
     def self.from_value(value)
       value
     end
@@ -644,8 +644,8 @@ module OctridevVercel
     ALL_EXCEPT_CUSTOM_DOMAINS = 'all_except_custom_domains'
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
     ].freeze
     def self.from_value(value)
       value
@@ -657,8 +657,8 @@ module OctridevVercel
     ALL_EXCEPT_CUSTOM_DOMAINS = 'all_except_custom_domains'
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
     ].freeze
     def self.from_value(value)
       value
@@ -670,8 +670,8 @@ module OctridevVercel
     ALL_EXCEPT_CUSTOM_DOMAINS = 'all_except_custom_domains'
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
     ].freeze
     def self.from_value(value)
       value

@@ -7,7 +7,7 @@ module OctridevVercel
   module UserEventPayloadWithApprovalScopeKind
     CONNECT_SRC = 'connectSrc'
     SCRIPT = 'script'
-    VALUES = ['connectSrc', 'script'].freeze
+    VALUES = %w[connectSrc script].freeze
     def self.from_value(value)
       value
     end
@@ -40,7 +40,7 @@ module OctridevVercel
   module UserEventPayloadWithOptionalHeaderNameKind
     CONNECT_SRC = 'connectSrc'
     SCRIPT = 'script'
-    VALUES = ['connectSrc', 'script'].freeze
+    VALUES = %w[connectSrc script].freeze
     def self.from_value(value)
       value
     end
@@ -61,7 +61,7 @@ module OctridevVercel
     ENABLE = 'enable'
     ENABLE_COMMITMENT = 'enable-commitment'
     UPDATE = 'update'
-    VALUES = ['disable', 'disable-commitment', 'enable', 'enable-commitment', 'update'].freeze
+    VALUES = %w[disable disable-commitment enable enable-commitment update].freeze
     def self.from_value(value)
       value
     end
@@ -72,8 +72,8 @@ module OctridevVercel
     ALL_EXCEPT_CUSTOM_DOMAINS = 'all_except_custom_domains'
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
     ].freeze
     def self.from_value(value)
       value
@@ -85,8 +85,8 @@ module OctridevVercel
     ALL_EXCEPT_CUSTOM_DOMAINS = 'all_except_custom_domains'
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
     ].freeze
     def self.from_value(value)
       value
@@ -98,8 +98,8 @@ module OctridevVercel
     ALL_EXCEPT_CUSTOM_DOMAINS = 'all_except_custom_domains'
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
     ].freeze
     def self.from_value(value)
       value
@@ -111,8 +111,8 @@ module OctridevVercel
     ALL_EXCEPT_CUSTOM_DOMAINS = 'all_except_custom_domains'
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
     ].freeze
     def self.from_value(value)
       value
@@ -184,11 +184,11 @@ module OctridevVercel
     ORGANIZATION_TEAMS = 'organization-teams'
     SAML = 'saml'
     TEAMS = 'teams'
-    VALUES = [
-      'account-update', 'bitbucket', 'dsync', 'feedback', 'github', 'gitlab', 'import', 'link', 'mail',
-      'nsnb-auto-approve', 'nsnb-hobby-upgrade', 'nsnb-invite', 'nsnb-redeploy',
-      'nsnb-redeploy-attribution-card', 'nsnb-request-access', 'nsnb-viewer-upgrade',
-      'organization-teams', 'saml', 'teams'
+    VALUES = %w[
+      account-update bitbucket dsync feedback github gitlab import link mail
+      nsnb-auto-approve nsnb-hobby-upgrade nsnb-invite nsnb-redeploy
+      nsnb-redeploy-attribution-card nsnb-request-access nsnb-viewer-upgrade
+      organization-teams saml teams
     ].freeze
     def self.from_value(value)
       value
@@ -204,9 +204,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -286,11 +286,11 @@ module OctridevVercel
     ORGANIZATION_TEAMS = 'organization-teams'
     SAML = 'saml'
     TEAMS = 'teams'
-    VALUES = [
-      'account-update', 'bitbucket', 'dsync', 'feedback', 'github', 'gitlab', 'import', 'link', 'mail',
-      'nsnb-auto-approve', 'nsnb-hobby-upgrade', 'nsnb-invite', 'nsnb-redeploy',
-      'nsnb-redeploy-attribution-card', 'nsnb-request-access', 'nsnb-viewer-upgrade',
-      'organization-teams', 'saml', 'teams'
+    VALUES = %w[
+      account-update bitbucket dsync feedback github gitlab import link mail
+      nsnb-auto-approve nsnb-hobby-upgrade nsnb-invite nsnb-redeploy
+      nsnb-redeploy-attribution-card nsnb-request-access nsnb-viewer-upgrade
+      organization-teams saml teams
     ].freeze
     def self.from_value(value)
       value
@@ -306,9 +306,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -361,7 +361,7 @@ module OctridevVercel
     MONTHLY = 'monthly'
     NONE = 'none'
     WEEKLY = 'weekly'
-    VALUES = ['daily', 'monthly', 'none', 'weekly'].freeze
+    VALUES = %w[daily monthly none weekly].freeze
     def self.from_value(value)
       value
     end
@@ -372,7 +372,7 @@ module OctridevVercel
     ENABLE = 'enable'
     REMOVE = 'remove'
     SET = 'set'
-    VALUES = ['disable', 'enable', 'remove', 'set'].freeze
+    VALUES = %w[disable enable remove set].freeze
     def self.from_value(value)
       value
     end
@@ -383,7 +383,7 @@ module OctridevVercel
     PROJECT = 'project'
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['api-key', 'project', 'team', 'user'].freeze
+    VALUES = %w[api-key project team user].freeze
     def self.from_value(value)
       value
     end
@@ -427,7 +427,7 @@ module OctridevVercel
     ENABLED = 'enabled'
     REGENERATED = 'regenerated'
     UPDATED = 'updated'
-    VALUES = ['disabled', 'enabled', 'regenerated', 'updated'].freeze
+    VALUES = %w[disabled enabled regenerated updated].freeze
     def self.from_value(value)
       value
     end
@@ -447,7 +447,7 @@ module OctridevVercel
     MONTHLY = 'monthly'
     NONE = 'none'
     WEEKLY = 'weekly'
-    VALUES = ['daily', 'monthly', 'none', 'weekly'].freeze
+    VALUES = %w[daily monthly none weekly].freeze
     def self.from_value(value)
       value
     end
@@ -458,7 +458,7 @@ module OctridevVercel
     ENABLE = 'enable'
     REMOVE = 'remove'
     SET = 'set'
-    VALUES = ['disable', 'enable', 'remove', 'set'].freeze
+    VALUES = %w[disable enable remove set].freeze
     def self.from_value(value)
       value
     end
@@ -468,7 +468,7 @@ module OctridevVercel
     PROJECT = 'project'
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['project', 'team', 'user'].freeze
+    VALUES = %w[project team user].freeze
     def self.from_value(value)
       value
     end
@@ -536,11 +536,11 @@ module OctridevVercel
     SPEED_INSIGHTS_CLS = 'speed-insights-cls'
     SPEED_INSIGHTS_LCP = 'speed-insights-lcp'
     SPEED_INSIGHTS_RES = 'speed-insights-res'
-    VALUES = [
-      'alert', 'analytics-online', 'analytics-page-views', 'analytics-visitors', 'firewall-allowed',
-      'firewall-denied', 'observability-alert', 'observability-edge-requests',
-      'observability-error-rate', 'observability-function-invocations', 'online', 'res', 'shortcut',
-      'speed-insights-cls', 'speed-insights-lcp', 'speed-insights-res'
+    VALUES = %w[
+      alert analytics-online analytics-page-views analytics-visitors firewall-allowed
+      firewall-denied observability-alert observability-edge-requests
+      observability-error-rate observability-function-invocations online res shortcut
+      speed-insights-cls speed-insights-lcp speed-insights-res
     ].freeze
     def self.from_value(value)
       value
@@ -595,7 +595,7 @@ module OctridevVercel
   module UserEventPayloadWithActionDisabledWithoutIsEnvVarAction
     DISABLED = 'disabled'
     ENABLED = 'enabled'
-    VALUES = ['disabled', 'enabled'].freeze
+    VALUES = %w[disabled enabled].freeze
     def self.from_value(value)
       value
     end
@@ -604,7 +604,7 @@ module OctridevVercel
   module UserEventPayloadWithElasticConcurrencyEnabledBuildQueueConfiguration
     SKIP_NAMESPACE_QUEUE = 'SKIP_NAMESPACE_QUEUE'
     WAIT_FOR_NAMESPACE_QUEUE = 'WAIT_FOR_NAMESPACE_QUEUE'
-    VALUES = ['SKIP_NAMESPACE_QUEUE', 'WAIT_FOR_NAMESPACE_QUEUE'].freeze
+    VALUES = %w[SKIP_NAMESPACE_QUEUE WAIT_FOR_NAMESPACE_QUEUE].freeze
     def self.from_value(value)
       value
     end
@@ -622,7 +622,7 @@ module OctridevVercel
   module UserEventPayloadWithElasticConcurrencyEnabledOldBuildQueueConfiguration
     SKIP_NAMESPACE_QUEUE = 'SKIP_NAMESPACE_QUEUE'
     WAIT_FOR_NAMESPACE_QUEUE = 'WAIT_FOR_NAMESPACE_QUEUE'
-    VALUES = ['SKIP_NAMESPACE_QUEUE', 'WAIT_FOR_NAMESPACE_QUEUE'].freeze
+    VALUES = %w[SKIP_NAMESPACE_QUEUE WAIT_FOR_NAMESPACE_QUEUE].freeze
     def self.from_value(value)
       value
     end

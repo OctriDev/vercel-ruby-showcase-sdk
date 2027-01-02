@@ -233,8 +233,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[date email name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :email, :name
@@ -264,8 +263,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[date email name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :email, :name
@@ -410,8 +408,7 @@ module OctridevVercel
       path: 'path'
     }.freeze
     REQUIRED_FIELDS = %i[function_name path].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :function_name, :path
@@ -534,12 +531,22 @@ module OctridevVercel
       sub: 'sub'
     }.freeze
     REQUIRED_FIELDS = %i[aud environment iss owner owner_id project project_id scope sub].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :aud, :custom_environment_id, :deployment_id, :environment, :iss, :mfe_group_ids,
-                :owner, :owner_id, :plan, :project, :project_id, :scope, :sub
+    attr_reader :aud,
+                :custom_environment_id,
+                :deployment_id,
+                :environment,
+                :iss,
+                :mfe_group_ids,
+                :owner,
+                :owner_id,
+                :plan,
+                :project,
+                :project_id,
+                :scope,
+                :sub
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -567,8 +574,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[framework].freeze
 
     attr_reader :framework, :id, :name
@@ -600,8 +606,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[id name slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :avatar, :id, :name, :slug

@@ -19,8 +19,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -91,8 +90,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -167,7 +165,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -188,8 +186,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -260,8 +257,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -339,7 +335,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -359,8 +355,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :suf
@@ -388,8 +383,7 @@ module OctridevVercel
       key: 'key'
     }.freeze
     REQUIRED_FIELDS = %i[key].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :key
@@ -505,7 +499,7 @@ module OctridevVercel
     APPEND = 'append'
     DELETE = 'delete'
     SET = 'set'
-    VALUES = ['append', 'delete', 'set'].freeze
+    VALUES = %w[append delete set].freeze
     def self.from_value(value)
       value
     end
@@ -541,6 +535,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if [true, false].include?(hash)
       return GetRoutesDiffOnly.from_value(hash) if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'GetRoutesDiff',
         'variant',
@@ -562,7 +557,7 @@ module OctridevVercel
     REDIRECT = 'redirect'
     SET_STATUS = 'set_status'
     TRANSFORM = 'transform'
-    VALUES = ['rewrite', 'redirect', 'set_status', 'transform'].freeze
+    VALUES = %w[rewrite redirect set_status transform].freeze
     def self.from_value(value)
       value
     end

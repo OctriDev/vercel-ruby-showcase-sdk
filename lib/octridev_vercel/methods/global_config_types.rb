@@ -12,8 +12,7 @@ module OctridevVercel
           items: 'items'
         }.freeze
         REQUIRED_FIELDS = %i[slug].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :slug, :items
@@ -52,8 +51,7 @@ module OctridevVercel
         REQUIRED_FIELDS = %i[
           created_at digest id item_count owner_id size_in_bytes slug updated_at
         ].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :created_at, :digest, :id, :item_count, :owner_id, :size_in_bytes, :updated_at
@@ -99,8 +97,7 @@ module OctridevVercel
         REQUIRED_FIELDS = %i[
           created_at digest id item_count owner_id size_in_bytes slug updated_at
         ].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :created_at, :digest, :id, :item_count, :owner_id, :size_in_bytes, :updated_at
@@ -135,8 +132,7 @@ module OctridevVercel
           slug: 'slug'
         }.freeze
         REQUIRED_FIELDS = %i[slug].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :slug
@@ -175,8 +171,7 @@ module OctridevVercel
         REQUIRED_FIELDS = %i[
           created_at digest id item_count owner_id size_in_bytes slug updated_at
         ].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :created_at, :digest, :id, :item_count, :owner_id, :size_in_bytes, :updated_at
@@ -243,8 +238,7 @@ module OctridevVercel
           status: 'status'
         }.freeze
         REQUIRED_FIELDS = %i[status].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :status
@@ -272,8 +266,7 @@ module OctridevVercel
           definition: 'definition'
         }.freeze
         REQUIRED_FIELDS = %i[definition].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[definition].freeze
 
         attr_reader :definition
@@ -302,8 +295,7 @@ module OctridevVercel
           ids: 'ids'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :tokens, :ids
@@ -331,8 +323,7 @@ module OctridevVercel
           label: 'label'
         }.freeze
         REQUIRED_FIELDS = %i[label].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label
@@ -361,8 +352,7 @@ module OctridevVercel
           token: 'token'
         }.freeze
         REQUIRED_FIELDS = %i[id token].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :id, :token
@@ -428,8 +418,7 @@ module OctridevVercel
           updated_by: 'updatedBy'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :items_bytes, :items_count, :updated_at, :updated_by
@@ -521,6 +510,7 @@ module OctridevVercel
 
       class GetEdgeConfigBackupsResponse
         include ::Enumerable
+
         FIELDS = {
           backups: 'backups',
           pagination: 'pagination'

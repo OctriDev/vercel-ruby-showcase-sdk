@@ -30,8 +30,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[custom_environment_id git_branch redirect redirect_status_code].freeze
 
-        attr_reader :apex_name, :created_at, :custom_environment_id, :git_branch, :name, :project_id,
-                    :redirect, :redirect_status_code, :updated_at
+        attr_reader :apex_name,
+                    :created_at,
+                    :custom_environment_id,
+                    :git_branch,
+                    :name,
+                    :project_id,
+                    :redirect,
+                    :redirect_status_code,
+                    :updated_at
         # @return [VerifyProjectDomainResponseVerified] `true` if the domain is
         #   verified for use with the project. If `false` it will not be used as an
         #   alias on this project until the challenge in `verification` is completed.

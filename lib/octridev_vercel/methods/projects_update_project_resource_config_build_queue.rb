@@ -110,11 +110,18 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[build_machine_type].freeze
 
-        attr_reader :build_machine_type, :build_machine_selection, :build_queue, :fluid,
-                    :function_default_timeout, :function_default_memory_type,
-                    :elastic_concurrency_enabled, :build_machine_elastic_last_updated,
-                    :build_machine_elastic_reason, :build_machine_elastic_transition,
-                    :is_nsnb_disabled, :enable_functions_beta
+        attr_reader :build_machine_type,
+                    :build_machine_selection,
+                    :build_queue,
+                    :fluid,
+                    :function_default_timeout,
+                    :function_default_memory_type,
+                    :elastic_concurrency_enabled,
+                    :build_machine_elastic_last_updated,
+                    :build_machine_elastic_reason,
+                    :build_machine_elastic_transition,
+                    :is_nsnb_disabled,
+                    :enable_functions_beta
         # @return [Array_of_String] The regions to deploy Vercel Functions to for this
         #   project
         attr_reader :function_default_regions
@@ -147,8 +154,7 @@ module OctridevVercel
           enabled: 'enabled'
         }.freeze
         REQUIRED_FIELDS = %i[enabled].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Opt-in to Static IPs for this project
@@ -465,8 +471,7 @@ module OctridevVercel
           note: 'note'
         }.freeze
         REQUIRED_FIELDS = %i[value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The IP addresses that are allowlisted. Supports IPv4
@@ -544,8 +549,7 @@ module OctridevVercel
           oidc_providers: 'oidcProviders'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :projects, :oidc_providers

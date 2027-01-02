@@ -92,6 +92,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['kind']]&.call
       return type.from_hash(hash) if type
 
@@ -225,6 +226,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['kind']]&.call
       return type.from_hash(hash) if type
 
@@ -352,6 +354,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['kind']]&.call
       return type.from_hash(hash) if type
 
@@ -394,7 +397,7 @@ module OctridevVercel
   module DeleteKmsIssuerPolicyKind
     PROJECT_GRANT = 'project-grant'
     CONNEX_GRANT = 'connex-grant'
-    VALUES = ['project-grant', 'connex-grant'].freeze
+    VALUES = %w[project-grant connex-grant].freeze
     def self.from_value(value)
       value
     end
@@ -488,6 +491,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['kind']]&.call
       return type.from_hash(hash) if type
 
@@ -615,6 +619,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['kind']]&.call
       return type.from_hash(hash) if type
 

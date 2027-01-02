@@ -54,6 +54,7 @@ module OctridevVercel
 
       class ListAliasesForDeploymentResponse
         include ::Enumerable
+
         FIELDS = {
           aliases: 'aliases'
         }.freeze
@@ -100,8 +101,7 @@ module OctridevVercel
           redirect: 'redirect'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[redirect].freeze
 
         # @return [String] The alias we want to assign to the deployment defined in
@@ -180,8 +180,7 @@ module OctridevVercel
           username: 'username'
         }.freeze
         REQUIRED_FIELDS = %i[uid].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Email of the user who created the alias
@@ -217,8 +216,7 @@ module OctridevVercel
           url: 'url'
         }.freeze
         REQUIRED_FIELDS = %i[id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The deployment unique identifier
@@ -253,8 +251,7 @@ module OctridevVercel
           project_id: 'projectId'
         }.freeze
         REQUIRED_FIELDS = %i[fallback_host project_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] This is always set. In production it is used as a pointer
@@ -290,8 +287,7 @@ module OctridevVercel
           project_id: 'projectId'
         }.freeze
         REQUIRED_FIELDS = %i[branch_alias fallback_host project_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Could point to a branch without a deployment if the project
@@ -333,8 +329,7 @@ module OctridevVercel
           project_id: 'projectId'
         }.freeze
         REQUIRED_FIELDS = %i[project_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :branch_alias
@@ -384,8 +379,7 @@ module OctridevVercel
           project_id: 'projectId'
         }.freeze
         REQUIRED_FIELDS = %i[project_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :project_id

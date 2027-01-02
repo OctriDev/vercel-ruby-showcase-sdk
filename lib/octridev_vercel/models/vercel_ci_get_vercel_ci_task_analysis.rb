@@ -42,8 +42,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -106,8 +105,7 @@ module OctridevVercel
       limit: 'limit'
     }.freeze
     REQUIRED_FIELDS = %i[code name message limit].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :name, :message, :limit
@@ -168,8 +166,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -229,7 +226,7 @@ module OctridevVercel
     CACHED = 'cached'
     FAILED = 'failed'
     SKIPPED = 'skipped'
-    VALUES = ['succeeded', 'cached', 'failed', 'skipped'].freeze
+    VALUES = %w[succeeded cached failed skipped].freeze
     def self.from_value(value)
       value
     end
@@ -241,8 +238,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -306,7 +302,7 @@ module OctridevVercel
     ERROR = 'error'
     SYSTEM_ERROR = 'systemError'
     FATAL = 'fatal'
-    VALUES = ['trace', 'debug', 'command', 'info', 'warn', 'error', 'systemError', 'fatal'].freeze
+    VALUES = %w[trace debug command info warn error systemError fatal].freeze
     def self.from_value(value)
       value
     end
@@ -318,8 +314,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -382,8 +377,7 @@ module OctridevVercel
       limit: 'limit'
     }.freeze
     REQUIRED_FIELDS = %i[code name message limit].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :name, :message, :limit
@@ -578,6 +572,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['result']]&.call
       return type.from_hash(hash) if type
 
@@ -651,8 +646,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message

@@ -9,6 +9,7 @@ module OctridevVercel
       # Successful response.
       class ListUserEventsResponse
         include ::Enumerable
+
         FIELDS = {
           events: 'events'
         }.freeze
@@ -86,8 +87,7 @@ module OctridevVercel
           description: 'description'
         }.freeze
         REQUIRED_FIELDS = %i[slug description].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Idenitifier slug of the reason why the User account is
@@ -156,8 +156,7 @@ module OctridevVercel
           message: 'message'
         }.freeze
         REQUIRED_FIELDS = %i[email id message].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Email address of the User who has initiated deletion.

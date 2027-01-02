@@ -10,8 +10,7 @@ module OctridevVercel
       integration_id: 'integrationId'
     }.freeze
     REQUIRED_FIELDS = %i[configuration_id integration_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :configuration_id, :integration_id
@@ -112,6 +111,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -284,6 +284,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -298,7 +299,7 @@ module OctridevVercel
   module UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -409,6 +410,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -423,7 +425,7 @@ module OctridevVercel
   module UpdateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -540,7 +542,7 @@ module OctridevVercel
   module UpdateProjectResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
     BITBUCKET = 'bitbucket'
     GITHUB = 'github'
-    VALUES = ['bitbucket', 'github'].freeze
+    VALUES = %w[bitbucket github].freeze
     def self.from_value(value)
       value
     end
@@ -560,8 +562,7 @@ module OctridevVercel
       previous_value: 'previousValue'
     }.freeze
     REQUIRED_FIELDS = %i[current_value previous_value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :current_value, :previous_value
@@ -589,7 +590,8 @@ module OctridevVercel
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Numeric)
       return UpdateProjectResponseDismissedToastsItemValuePreset.from_value(hash) if [true, false].include?(hash)
-      return UpdateProjectResponseDismissedToastsItemValueObject.from_hash(hash)
+
+      UpdateProjectResponseDismissedToastsItemValueObject.from_hash(hash)
     end
   end
 

@@ -11,8 +11,7 @@ module OctridevVercel
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = %i[id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] ID of the team.
@@ -42,8 +41,7 @@ module OctridevVercel
           roles: 'roles'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Require that members of the team use SAML Single Sign-On.
@@ -75,8 +73,7 @@ module OctridevVercel
           enabled: 'enabled'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Enable or disable remote caching for the team.
@@ -329,8 +326,7 @@ module OctridevVercel
           enabled: 'enabled'
         }.freeze
         REQUIRED_FIELDS = %i[enabled].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Enable or disable strict deployment protection settings.
@@ -360,8 +356,7 @@ module OctridevVercel
           enabled: 'enabled'
         }.freeze
         REQUIRED_FIELDS = %i[enabled].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Enable or disable requiring Owner role to create shareable
@@ -393,8 +388,7 @@ module OctridevVercel
           enabled: 'enabled'
         }.freeze
         REQUIRED_FIELDS = %i[enabled].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Enable or disable requiring Owner role to change project
@@ -425,8 +419,7 @@ module OctridevVercel
           enabled: 'enabled'
         }.freeze
         REQUIRED_FIELDS = %i[enabled].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Enable or disable requiring Owner role to manage

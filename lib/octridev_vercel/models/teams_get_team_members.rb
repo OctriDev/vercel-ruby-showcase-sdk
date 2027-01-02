@@ -13,9 +13,9 @@ module OctridevVercel
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
     CONTRIBUTOR = 'CONTRIBUTOR'
-    VALUES = [
-      'OWNER', 'MEMBER', 'DEVELOPER', 'SECURITY', 'BILLING', 'VIEWER', 'VIEWER_FOR_PLUS',
-      'CONTRIBUTOR'
+    VALUES = %w[
+      OWNER MEMBER DEVELOPER SECURITY BILLING VIEWER VIEWER_FOR_PLUS
+      CONTRIBUTOR
     ].freeze
     def self.from_value(value)
       value
@@ -87,9 +87,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -116,12 +116,12 @@ module OctridevVercel
     V0_CHATTER = 'V0Chatter'
     V0_VIEWER = 'V0Viewer'
     WORKFLOW_DECRYPTOR = 'WorkflowDecryptor'
-    VALUES = [
-      'AiGatewayBudgetManager', 'AiGatewayCredits', 'AiGatewaySettings', 'AiGatewayTranscriptsManager',
-      'AiGatewayTranscriptsViewer', 'AiGatewayUser', 'ConnectorManager', 'CreateProject',
-      'EnvVariableManager', 'EnvironmentManager', 'FullProductionDeployment', 'IntegrationManager',
-      'OrgAdmin', 'OrgViewer', 'UsageViewer', 'V0Builder', 'V0Chatter', 'V0Viewer',
-      'WorkflowDecryptor'
+    VALUES = %w[
+      AiGatewayBudgetManager AiGatewayCredits AiGatewaySettings AiGatewayTranscriptsManager
+      AiGatewayTranscriptsViewer AiGatewayUser ConnectorManager CreateProject
+      EnvVariableManager EnvironmentManager FullProductionDeployment IntegrationManager
+      OrgAdmin OrgViewer UsageViewer V0Builder V0Chatter V0Viewer
+      WorkflowDecryptor
     ].freeze
     def self.from_value(value)
       value
@@ -137,9 +137,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -149,6 +149,7 @@ module OctridevVercel
   module ListTeamsResponseTeamsItem
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'false' => Team, 'true' => TeamLimited }
       type = mapping[hash['limited']&.to_s]
       return type.from_hash(hash) if type
@@ -233,8 +234,7 @@ module OctridevVercel
       deployment_type: 'deploymentType'
     }.freeze
     REQUIRED_FIELDS = %i[deployment_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :deployment_type
@@ -262,8 +262,7 @@ module OctridevVercel
       deployment_type: 'deploymentType'
     }.freeze
     REQUIRED_FIELDS = %i[deployment_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :deployment_type
@@ -334,8 +333,7 @@ module OctridevVercel
       expiration_days_production: 'expirationDaysProduction'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] Minimum number of production deployments to keep for this
@@ -417,8 +415,7 @@ module OctridevVercel
       targets: 'targets'
     }.freeze
     REQUIRED_FIELDS = %i[targets].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Default job configuration applied to new projects
@@ -449,8 +446,7 @@ module OctridevVercel
       targets: 'targets'
     }.freeze
     REQUIRED_FIELDS = %i[targets].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Default job configuration applied to new projects
@@ -481,8 +477,7 @@ module OctridevVercel
       targets: 'targets'
     }.freeze
     REQUIRED_FIELDS = %i[targets].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Default job configuration applied to new projects
@@ -513,8 +508,7 @@ module OctridevVercel
       targets: 'targets'
     }.freeze
     REQUIRED_FIELDS = %i[targets].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Default job configuration applied to new projects

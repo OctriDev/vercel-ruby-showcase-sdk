@@ -51,7 +51,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomainUiHiddenPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -60,7 +60,7 @@ module OctridevVercel
       module CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiOptionsItemWithoutLabelHiddenPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -78,7 +78,7 @@ module OctridevVercel
       module CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiOptionsItemWithLabelDisabledPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -96,7 +96,7 @@ module OctridevVercel
       module CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelDisabledPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -105,7 +105,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiOptionsItemWithLabelHiddenPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -140,7 +140,7 @@ module OctridevVercel
       module CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiReadOnlyPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -170,9 +170,9 @@ module OctridevVercel
         FEATURE_NOT_AVAILABLE = 'feature-not-available'
         ORIGINAL_OWNER_LEFT_THE_TEAM = 'original-owner-left-the-team'
         ORIGINAL_OWNER_ROLE_DOWNGRADED = 'original-owner-role-downgraded'
-        VALUES = [
-          'account-plan-downgrade', 'disabled-by-admin', 'disabled-by-owner',
-          'feature-not-available', 'original-owner-left-the-team', 'original-owner-role-downgraded'
+        VALUES = %w[
+          account-plan-downgrade disabled-by-admin disabled-by-owner
+          feature-not-available original-owner-left-the-team original-owner-role-downgraded
         ].freeze
         def self.from_value(value)
           value
@@ -182,7 +182,7 @@ module OctridevVercel
       module CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDisabledPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -226,7 +226,7 @@ module OctridevVercel
       module CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiOptionsItemDisabledPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -243,7 +243,7 @@ module OctridevVercel
       module CreateIntegrationStoreDirectResponseStoreProductLogDrainStatus
         DISABLED = 'disabled'
         ENABLED = 'enabled'
-        VALUES = ['disabled', 'enabled'].freeze
+        VALUES = %w[disabled enabled].freeze
         def self.from_value(value)
           value
         end
@@ -260,7 +260,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemHiddenPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -269,7 +269,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiHiddenPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -286,9 +286,9 @@ module OctridevVercel
         ORGANIZATION = 'organization'
         RESOURCE_CLAIMS = 'resource-claims'
         V0 = 'v0'
-        VALUES = [
-          'backoffice', 'cli', 'deploy-button', 'external', 'import-recommended-integrations',
-          'marketplace', 'oauth', 'organization', 'resource-claims', 'v0'
+        VALUES = %w[
+          backoffice cli deploy-button external import-recommended-integrations
+          marketplace oauth organization resource-claims v0
         ].freeze
         def self.from_value(value)
           value
@@ -298,7 +298,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiOptionsItemWithLabelDisabledPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -342,7 +342,7 @@ module OctridevVercel
       module CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiDisabledPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -351,7 +351,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProvidersUiReadOnlyPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -360,7 +360,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiOptionsItemWithLabelHiddenPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -424,17 +424,17 @@ module OctridevVercel
         VECTOR = 'vector'
         VIDEO = 'video'
         WORKFLOW = 'workflow'
-        VALUES = [
-          'ai', 'authentication', 'blob', 'checks', 'drains', 'edge-config', 'experimentation', 'kv',
-          'libsql', 'logDrain', 'mcp', 'messaging', 'mysql', 'observability', 'other', 'postgres',
-          'rds', 'redis', 'sqlite', 'storage', 'tag_agents', 'tag_ai', 'tag_analytics',
-          'tag_authentication', 'tag_checks', 'tag_cms', 'tag_code_repository', 'tag_code_review',
-          'tag_code_security', 'tag_code_testing', 'tag_commerce', 'tag_databases', 'tag_dev_tools',
-          'tag_experimentation', 'tag_flags', 'tag_logDrain', 'tag_logging', 'tag_messaging',
-          'tag_monitoring', 'tag_observability', 'tag_other', 'tag_payments', 'tag_performance',
-          'tag_productivity', 'tag_searching', 'tag_security', 'tag_storage', 'tag_support_agent',
-          'tag_testing', 'tag_traceDrain', 'tag_video', 'tag_web_automation', 'tag_workflow',
-          'traceDrain', 'vector', 'video', 'workflow'
+        VALUES = %w[
+          ai authentication blob checks drains edge-config experimentation kv
+          libsql logDrain mcp messaging mysql observability other postgres
+          rds redis sqlite storage tag_agents tag_ai tag_analytics
+          tag_authentication tag_checks tag_cms tag_code_repository tag_code_review
+          tag_code_security tag_code_testing tag_commerce tag_databases tag_dev_tools
+          tag_experimentation tag_flags tag_logDrain tag_logging tag_messaging
+          tag_monitoring tag_observability tag_other tag_payments tag_performance
+          tag_productivity tag_searching tag_security tag_storage tag_support_agent
+          tag_testing tag_traceDrain tag_video tag_web_automation tag_workflow
+          traceDrain vector video workflow
         ].freeze
         def self.from_value(value)
           value
@@ -458,8 +458,8 @@ module OctridevVercel
         RESUMED = 'resumed'
         SUSPENDED = 'suspended'
         UNINSTALLED = 'uninstalled'
-        VALUES = [
-          'error', 'onboarding', 'pending', 'ready', 'resumed', 'suspended', 'uninstalled'
+        VALUES = %w[
+          error onboarding pending ready resumed suspended uninstalled
         ].freeze
         def self.from_value(value)
           value
@@ -478,7 +478,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelectUiReadOnlyPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -504,7 +504,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProvidersUiHiddenPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end

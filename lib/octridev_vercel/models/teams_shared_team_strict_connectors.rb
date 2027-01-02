@@ -146,6 +146,7 @@ module OctridevVercel
   # Data representing a Team.
   class Team
     include ListTeamsResponseTeamsItem
+
     FIELDS = {
       api_keys_invalidated_at: 'apiKeysInvalidatedAt',
       app_tokens_invalidated_at: 'appTokensInvalidatedAt',
@@ -468,7 +469,7 @@ module OctridevVercel
     ENTERPRISE = 'enterprise'
     HOBBY = 'hobby'
     PRO = 'pro'
-    VALUES = ['enterprise', 'hobby', 'pro'].freeze
+    VALUES = %w[enterprise hobby pro].freeze
     def self.from_value(value)
       value
     end
@@ -486,7 +487,7 @@ module OctridevVercel
   module TeamDefaultContinuousUsageKind
     METERED = 'metered'
     UNMETERED = 'unmetered'
-    VALUES = ['metered', 'unmetered'].freeze
+    VALUES = %w[metered unmetered].freeze
     def self.from_value(value)
       value
     end
@@ -497,8 +498,8 @@ module OctridevVercel
     ALL_EXCEPT_CUSTOM_DOMAINS = 'all_except_custom_domains'
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
     ].freeze
     def self.from_value(value)
       value
@@ -525,12 +526,12 @@ module OctridevVercel
     V0_CHATTER = 'V0Chatter'
     V0_VIEWER = 'V0Viewer'
     WORKFLOW_DECRYPTOR = 'WorkflowDecryptor'
-    VALUES = [
-      'AiGatewayBudgetManager', 'AiGatewayCredits', 'AiGatewaySettings', 'AiGatewayTranscriptsManager',
-      'AiGatewayTranscriptsViewer', 'AiGatewayUser', 'ConnectorManager', 'CreateProject',
-      'EnvVariableManager', 'EnvironmentManager', 'FullProductionDeployment', 'IntegrationManager',
-      'OrgAdmin', 'OrgViewer', 'UsageViewer', 'V0Builder', 'V0Chatter', 'V0Viewer',
-      'WorkflowDecryptor'
+    VALUES = %w[
+      AiGatewayBudgetManager AiGatewayCredits AiGatewaySettings AiGatewayTranscriptsManager
+      AiGatewayTranscriptsViewer AiGatewayUser ConnectorManager CreateProject
+      EnvVariableManager EnvironmentManager FullProductionDeployment IntegrationManager
+      OrgAdmin OrgViewer UsageViewer V0Builder V0Chatter V0Viewer
+      WorkflowDecryptor
     ].freeze
     def self.from_value(value)
       value
@@ -546,9 +547,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -571,7 +572,7 @@ module OctridevVercel
     INTEGRATION = 'integration'
     REST_API = 'rest-api'
     V0 = 'v0'
-    VALUES = ['cli', 'deploy-hook', 'git', 'integration', 'rest-api', 'v0'].freeze
+    VALUES = %w[cli deploy-hook git integration rest-api v0].freeze
     def self.from_value(value)
       value
     end
@@ -594,8 +595,8 @@ module OctridevVercel
     MEDIUM = 'medium'
     MEDIUM_PLUS = 'medium_plus'
     METERED_OPT_IN = 'metered_opt_in'
-    VALUES = [
-      'already_metered', 'extreme', 'high', 'low', 'medium', 'medium_plus', 'metered_opt_in'
+    VALUES = %w[
+      already_metered extreme high low medium medium_plus metered_opt_in
     ].freeze
     def self.from_value(value)
       value
@@ -606,7 +607,7 @@ module OctridevVercel
     LOW_SCHEDULED = 'low_scheduled'
     MEDIUM_SCHEDULED = 'medium_scheduled'
     RETENTION_OPT_OUT = 'retention_opt_out'
-    VALUES = ['low_scheduled', 'medium_scheduled', 'retention_opt_out'].freeze
+    VALUES = %w[low_scheduled medium_scheduled retention_opt_out].freeze
     def self.from_value(value)
       value
     end
@@ -634,7 +635,7 @@ module OctridevVercel
     DEFAULT = 'default'
     OFF = 'off'
     ON = 'on'
-    VALUES = ['default', 'off', 'on'].freeze
+    VALUES = %w[default off on].freeze
     def self.from_value(value)
       value
     end
@@ -644,7 +645,7 @@ module OctridevVercel
     ALL = 'all'
     EMAIL_DOMAIN = 'email-domain'
     NONE = 'none'
-    VALUES = ['all', 'email-domain', 'none'].freeze
+    VALUES = %w[all email-domain none].freeze
     def self.from_value(value)
       value
     end
@@ -657,7 +658,7 @@ module OctridevVercel
     OFF_FORCE = 'off-force'
     ON = 'on'
     ON_FORCE = 'on-force'
-    VALUES = ['default', 'default-force', 'off', 'off-force', 'on', 'on-force'].freeze
+    VALUES = %w[default default-force off off-force on on-force].freeze
     def self.from_value(value)
       value
     end
@@ -670,7 +671,7 @@ module OctridevVercel
     OFF_FORCE = 'off-force'
     ON = 'on'
     ON_FORCE = 'on-force'
-    VALUES = ['default', 'default-force', 'off', 'off-force', 'on', 'on-force'].freeze
+    VALUES = %w[default default-force off off-force on on-force].freeze
     def self.from_value(value)
       value
     end

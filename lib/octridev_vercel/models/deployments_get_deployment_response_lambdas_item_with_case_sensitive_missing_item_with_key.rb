@@ -84,8 +84,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :suf
@@ -113,8 +112,7 @@ module OctridevVercel
       key: 'key'
     }.freeze
     REQUIRED_FIELDS = %i[key].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :key
@@ -272,9 +270,25 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :case_sensitive, :check, :continue, :dest, :destination, :env, :has, :headers,
-                :important, :locale, :methods, :missing, :mitigate, :override,
-                :respect_origin_cache_control, :src, :status, :status_code, :transforms
+    attr_reader :case_sensitive,
+                :check,
+                :continue,
+                :dest,
+                :destination,
+                :env,
+                :has,
+                :headers,
+                :important,
+                :locale,
+                :methods,
+                :missing,
+                :mitigate,
+                :override,
+                :respect_origin_cache_control,
+                :src,
+                :status,
+                :status_code,
+                :transforms
     # @return [Float] A middleware index in the `middleware` key under the build
     #   result
     attr_reader :middleware
@@ -582,9 +596,19 @@ module OctridevVercel
       monorepo_manager output_directory root_directory
     ].freeze
 
-    attr_reader :auto_expose_system_envs, :build_command, :command_for_ignoring_build_step,
-                :created_at, :dev_command, :directory_listing, :framework, :git_fork_protection,
-                :install_command, :monorepo_manager, :node_version, :output_directory, :root_directory,
+    attr_reader :auto_expose_system_envs,
+                :build_command,
+                :command_for_ignoring_build_step,
+                :created_at,
+                :dev_command,
+                :directory_listing,
+                :framework,
+                :git_fork_protection,
+                :install_command,
+                :monorepo_manager,
+                :node_version,
+                :output_directory,
+                :root_directory,
                 :source_files_outside_root_directory
 
     def initialize(**attributes)
@@ -612,8 +636,7 @@ module OctridevVercel
       source_file: 'sourceFile'
     }.freeze
     REQUIRED_FIELDS = %i[entrypoint schedule_names source_file].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Runtime-specific entrypoint locator from `vercel.json`.

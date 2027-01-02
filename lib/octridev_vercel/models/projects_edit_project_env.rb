@@ -517,7 +517,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :integration_configuration_id, :integration_id, :integration_product_id, :store_id,
+    attr_reader :integration_configuration_id,
+                :integration_id,
+                :integration_product_id,
+                :store_id,
                 :type
 
     def initialize(**attributes)
@@ -594,6 +597,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 

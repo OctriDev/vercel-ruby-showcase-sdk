@@ -78,8 +78,7 @@ module OctridevVercel
           src_images: 'srcImages'
         }.freeze
         REQUIRED_FIELDS = %i[src_images].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :src_images
@@ -108,8 +107,7 @@ module OctridevVercel
           src_images: 'srcImages'
         }.freeze
         REQUIRED_FIELDS = %i[src_images].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :revalidation_deadline_seconds, :src_images
@@ -135,7 +133,7 @@ module OctridevVercel
       module DangerouslyDeleteByTagsTarget
         PRODUCTION = 'production'
         PREVIEW = 'preview'
-        VALUES = ['production', 'preview'].freeze
+        VALUES = %w[production preview].freeze
         def self.from_value(value)
           value
         end
@@ -144,7 +142,7 @@ module OctridevVercel
       module InvalidateByTagsTarget
         PRODUCTION = 'production'
         PREVIEW = 'preview'
-        VALUES = ['production', 'preview'].freeze
+        VALUES = %w[production preview].freeze
         def self.from_value(value)
           value
         end
@@ -217,7 +215,12 @@ module OctridevVercel
         request_options: nil
       )
         Validation.if_given(revalidation_deadline_seconds) do
-          Validation.validate_range('revalidationDeadlineSeconds', revalidation_deadline_seconds, min: 0, max: 31536000)
+          Validation.validate_range(
+            'revalidationDeadlineSeconds',
+            revalidation_deadline_seconds,
+            min: 0,
+            max: 31_536_000
+          )
         end
 
         SdkClient.request(
@@ -308,7 +311,12 @@ module OctridevVercel
         Validation.validate_items('srcImages', src_images, min: 1, max: 8)
 
         Validation.if_given(revalidation_deadline_seconds) do
-          Validation.validate_range('revalidationDeadlineSeconds', revalidation_deadline_seconds, min: 0, max: 31536000)
+          Validation.validate_range(
+            'revalidationDeadlineSeconds',
+            revalidation_deadline_seconds,
+            min: 0,
+            max: 31_536_000
+          )
         end
 
         SdkClient.request(

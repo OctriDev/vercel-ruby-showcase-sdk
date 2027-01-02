@@ -50,7 +50,7 @@ module OctridevVercel
   module UserEventPayloadWithChoiceJobJobGitlabPushNsnbSideEffectAction
     AUTO_APPROVED_MEMBER = 'auto-approved-member'
     AUTO_APPROVED_PENDING_INVITE = 'auto-approved-pending-invite'
-    VALUES = ['auto-approved-member', 'auto-approved-pending-invite'].freeze
+    VALUES = %w[auto-approved-member auto-approved-pending-invite].freeze
     def self.from_value(value)
       value
     end
@@ -158,7 +158,7 @@ module OctridevVercel
     UNKNOWN = 'unknown'
     UNVERIFIED = 'unverified'
     VERIFIED = 'verified'
-    VALUES = ['unknown', 'unverified', 'verified'].freeze
+    VALUES = %w[unknown unverified verified].freeze
     def self.from_value(value)
       value
     end
@@ -228,7 +228,7 @@ module OctridevVercel
   module UserEventPayloadWithChoiceJobJobVercelPushNsnbSideEffectAction
     AUTO_APPROVED_MEMBER = 'auto-approved-member'
     AUTO_APPROVED_PENDING_INVITE = 'auto-approved-pending-invite'
-    VALUES = ['auto-approved-member', 'auto-approved-pending-invite'].freeze
+    VALUES = %w[auto-approved-member auto-approved-pending-invite].freeze
     def self.from_value(value)
       value
     end
@@ -269,7 +269,7 @@ module OctridevVercel
     UNKNOWN = 'unknown'
     UNVERIFIED = 'unverified'
     VERIFIED = 'verified'
-    VALUES = ['unknown', 'unverified', 'verified'].freeze
+    VALUES = %w[unknown unverified verified].freeze
     def self.from_value(value)
       value
     end
@@ -366,7 +366,7 @@ module OctridevVercel
   module UserEventPayloadWithChoiceJobJobCursorOriginPushNsnbSideEffectAction
     AUTO_APPROVED_MEMBER = 'auto-approved-member'
     AUTO_APPROVED_PENDING_INVITE = 'auto-approved-pending-invite'
-    VALUES = ['auto-approved-member', 'auto-approved-pending-invite'].freeze
+    VALUES = %w[auto-approved-member auto-approved-pending-invite].freeze
     def self.from_value(value)
       value
     end
@@ -454,7 +454,7 @@ module OctridevVercel
   module UserEventPayloadWithRuleProvenanceRuleName
     DEPLOYMENT_SOURCES = 'deploymentSources'
     GIT_SOURCES = 'gitSources'
-    VALUES = ['deploymentSources', 'gitSources'].freeze
+    VALUES = %w[deploymentSources gitSources].freeze
     def self.from_value(value)
       value
     end
@@ -464,7 +464,7 @@ module OctridevVercel
     DEFAULT = 'default'
     PROJECT = 'project'
     TEAM = 'team'
-    VALUES = ['default', 'project', 'team'].freeze
+    VALUES = %w[default project team].freeze
     def self.from_value(value)
       value
     end
@@ -498,7 +498,7 @@ module OctridevVercel
     ALL = 'all'
     EMAIL_DOMAIN = 'email-domain'
     NONE = 'none'
-    VALUES = ['all', 'email-domain', 'none'].freeze
+    VALUES = %w[all email-domain none].freeze
     def self.from_value(value)
       value
     end
@@ -508,7 +508,7 @@ module OctridevVercel
     ALL = 'all'
     EMAIL_DOMAIN = 'email-domain'
     NONE = 'none'
-    VALUES = ['all', 'email-domain', 'none'].freeze
+    VALUES = %w[all email-domain none].freeze
     def self.from_value(value)
       value
     end
@@ -517,7 +517,7 @@ module OctridevVercel
   module UserEventPayloadWithOnlyTeamIdAndProviderAndProviderAccountAndStripeAccountAndStripeOrganisationProvider
     CHATGPT = 'chatgpt'
     STRIPE = 'stripe'
-    VALUES = ['chatgpt', 'stripe'].freeze
+    VALUES = %w[chatgpt stripe].freeze
     def self.from_value(value)
       value
     end
@@ -527,7 +527,7 @@ module OctridevVercel
     ADD = 'add'
     DELETE = 'delete'
     UPDATE = 'update'
-    VALUES = ['add', 'delete', 'update'].freeze
+    VALUES = %w[add delete update].freeze
     def self.from_value(value)
       value
     end
@@ -536,7 +536,7 @@ module OctridevVercel
   module UserEventPayloadWithPreviousValueInitiator
     SYSTEM = 'system'
     USER = 'user'
-    VALUES = ['system', 'user'].freeze
+    VALUES = %w[system user].freeze
     def self.from_value(value)
       value
     end
@@ -563,7 +563,7 @@ module OctridevVercel
   module UserEventPayloadWithTeamSlugAndProviderProvider
     CHATGPT = 'chatgpt'
     STRIPE = 'stripe'
-    VALUES = ['chatgpt', 'stripe'].freeze
+    VALUES = %w[chatgpt stripe].freeze
     def self.from_value(value)
       value
     end
@@ -573,7 +573,7 @@ module OctridevVercel
     AUTO = 'auto'
     DISABLED = 'disabled'
     ENABLED = 'enabled'
-    VALUES = ['auto', 'disabled', 'enabled'].freeze
+    VALUES = %w[auto disabled enabled].freeze
     def self.from_value(value)
       value
     end
@@ -583,7 +583,7 @@ module OctridevVercel
     AUTO = 'auto'
     DISABLED = 'disabled'
     ENABLED = 'enabled'
-    VALUES = ['auto', 'disabled', 'enabled'].freeze
+    VALUES = %w[auto disabled enabled].freeze
     def self.from_value(value)
       value
     end
@@ -601,7 +601,7 @@ module OctridevVercel
   module UserEventPayloadWithPreviousZoneInitiator
     SYSTEM = 'system'
     USER = 'user'
-    VALUES = ['system', 'user'].freeze
+    VALUES = %w[system user].freeze
     def self.from_value(value)
       value
     end
@@ -637,7 +637,7 @@ module OctridevVercel
   module UserEventPayloadWithBlockCodeProvider
     CHATGPT = 'chatgpt'
     STRIPE = 'stripe'
-    VALUES = ['chatgpt', 'stripe'].freeze
+    VALUES = %w[chatgpt stripe].freeze
     def self.from_value(value)
       value
     end
@@ -646,7 +646,7 @@ module OctridevVercel
   module UserEventPayloadWithResourceIdAndProjectNameProvider
     CHATGPT = 'chatgpt'
     STRIPE = 'stripe'
-    VALUES = ['chatgpt', 'stripe'].freeze
+    VALUES = %w[chatgpt stripe].freeze
     def self.from_value(value)
       value
     end
@@ -655,7 +655,7 @@ module OctridevVercel
   module UserEventPayloadWithEdgeConfigFromAccountType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end

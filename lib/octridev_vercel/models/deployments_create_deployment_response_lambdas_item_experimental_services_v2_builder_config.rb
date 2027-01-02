@@ -65,10 +65,27 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[framework].freeze
 
-    attr_reader :build_command, :bundle, :bun_version, :debug, :dev_command, :exclude_files,
-                :framework, :functions, :helpers, :import, :include_files, :install_command, :ldsflags,
-                :max_lambda_size, :middleware, :middleware_matcher, :node_version, :output_directory,
-                :project_settings, :rust, :zero_config
+    attr_reader :build_command,
+                :bundle,
+                :bun_version,
+                :debug,
+                :dev_command,
+                :exclude_files,
+                :framework,
+                :functions,
+                :helpers,
+                :import,
+                :include_files,
+                :install_command,
+                :ldsflags,
+                :max_lambda_size,
+                :middleware,
+                :middleware_matcher,
+                :node_version,
+                :output_directory,
+                :project_settings,
+                :rust,
+                :zero_config
     # @return [String] Buildpack runtime slug (e.g. "ruby").
     attr_reader :buildpack
     # @return
@@ -155,8 +172,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -227,8 +243,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -291,8 +306,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[key value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :key, :value
@@ -330,8 +344,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -402,8 +415,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -512,8 +524,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -584,8 +595,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -657,8 +667,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf

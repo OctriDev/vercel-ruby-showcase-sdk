@@ -407,8 +407,7 @@ module OctridevVercel
       webhook_url: 'webhookUrl'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name, :webhook_url

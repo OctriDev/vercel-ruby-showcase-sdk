@@ -21,7 +21,7 @@ module OctridevVercel
   module CreateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy
     DRAIN = 'drain'
     INTEGRATION = 'integration'
-    VALUES = ['drain', 'integration'].freeze
+    VALUES = %w[drain integration].freeze
     def self.from_value(value)
       value
     end
@@ -30,7 +30,7 @@ module OctridevVercel
   module CreateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -84,7 +84,7 @@ module OctridevVercel
     DISABLED = 'disabled'
     ENABLED = 'enabled'
     ERRORED = 'errored'
-    VALUES = ['disabled', 'enabled', 'errored'].freeze
+    VALUES = %w[disabled enabled errored].freeze
     def self.from_value(value)
       value
     end
@@ -170,8 +170,7 @@ module OctridevVercel
       traces: 'traces'
     }.freeze
     REQUIRED_FIELDS = %i[traces].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :traces
@@ -337,8 +336,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :compression, :encoding, :endpoint, :file_structure, :object_acl, :region, :role_arn,
-                :server_side_encryption, :type
+    attr_reader :compression,
+                :encoding,
+                :endpoint,
+                :file_structure,
+                :object_acl,
+                :region,
+                :role_arn,
+                :server_side_encryption,
+                :type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -443,8 +449,7 @@ module OctridevVercel
       trace: 'trace'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ai_gateway, :analytics, :audit_log, :connect, :log, :speed_insights, :trace
@@ -523,7 +528,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :external_resource_id, :integration_configuration_id, :integration_id, :kind,
+    attr_reader :external_resource_id,
+                :integration_configuration_id,
+                :integration_id,
+                :kind,
                 :resource_id
 
     def initialize(**attributes)
@@ -621,8 +629,7 @@ module OctridevVercel
       ids: 'ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ids

@@ -14,8 +14,7 @@ module OctridevVercel
           region: 'region'
         }.freeze
         REQUIRED_FIELDS = %i[cidr name region].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :aws_availability_zone_ids
@@ -49,8 +48,7 @@ module OctridevVercel
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the Secure Compute network
@@ -83,8 +81,7 @@ module OctridevVercel
           enable_private_dns: 'enablePrivateDns'
         }.freeze
         REQUIRED_FIELDS = %i[project_id name vercel_region aws_service_name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The project ID to create the PrivateLink endpoint for.
@@ -130,8 +127,7 @@ module OctridevVercel
           enable_private_dns: 'enablePrivateDns'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] A new name for the PrivateLink endpoint. When omitted, the
@@ -167,8 +163,7 @@ module OctridevVercel
           regions: 'regions'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :regions
@@ -214,7 +209,7 @@ module OctridevVercel
       module UpdateStaticIpsResponseItemEnvIdPreset
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['preview', 'production'].freeze
+        VALUES = %w[preview production].freeze
         def self.from_value(value)
           value
         end

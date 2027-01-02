@@ -46,6 +46,7 @@ module OctridevVercel
   class LanguageCodeRequired
     include BuySingleDomainBadRequestError
     include BuyDomainsBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -147,7 +148,8 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Numeric)
-      return PropertyKeySymbol.from_hash(hash)
+
+      PropertyKeySymbol.from_hash(hash)
     end
   end
 

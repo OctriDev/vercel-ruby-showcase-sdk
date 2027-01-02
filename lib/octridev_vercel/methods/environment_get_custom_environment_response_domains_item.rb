@@ -37,8 +37,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[custom_environment_id git_branch redirect redirect_status_code].freeze
 
-        attr_reader :apex_name, :created_at, :custom_environment_id, :git_branch, :name, :project_id,
-                    :redirect, :redirect_status_code, :updated_at
+        attr_reader :apex_name,
+                    :created_at,
+                    :custom_environment_id,
+                    :git_branch,
+                    :name,
+                    :project_id,
+                    :redirect,
+                    :redirect_status_code,
+                    :updated_at
         # @return [Array_of_GetCustomEnvironmentResponseDomainsItemVerificationItem] A
         #   list of verification challenges, one of which must be completed to verify
         #   the domain for use on the project. After the challenge is complete `POST
@@ -270,8 +277,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[domain reason type value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :domain, :reason, :type, :value
@@ -325,8 +331,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[custom_environment_id git_branch redirect redirect_status_code].freeze
 
-        attr_reader :apex_name, :created_at, :custom_environment_id, :git_branch, :name, :project_id,
-                    :redirect, :redirect_status_code, :updated_at
+        attr_reader :apex_name,
+                    :created_at,
+                    :custom_environment_id,
+                    :git_branch,
+                    :name,
+                    :project_id,
+                    :redirect,
+                    :redirect_status_code,
+                    :updated_at
         # @return
         #   [Array_of_UpdateCustomEnvironmentResponseDomainsItemVerificationItem] A list
         #   of verification challenges, one of which must be completed to verify the
@@ -434,8 +447,7 @@ module OctridevVercel
           delete_unassigned_environment_variables: 'deleteUnassignedEnvironmentVariables'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Delete Environment Variables that are not assigned to any
@@ -511,8 +523,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[domain reason type value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :domain, :reason, :type, :value

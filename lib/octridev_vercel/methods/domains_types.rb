@@ -11,8 +11,7 @@ module OctridevVercel
           record_ids: 'recordIds'
         }.freeze
         REQUIRED_FIELDS = %i[record_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :record_ids
@@ -59,7 +58,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[created_at].freeze
 
-        attr_reader :comment, :created_at, :creator, :domain, :id, :name, :record_type, :ttl, :type,
+        attr_reader :comment,
+                    :created_at,
+                    :creator,
+                    :domain,
+                    :id,
+                    :name,
+                    :record_type,
+                    :ttl,
+                    :type,
                     :value
 
         def initialize(**attributes)
@@ -87,8 +94,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[rank value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :rank, :value
@@ -119,8 +125,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[rank value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :rank, :value
@@ -224,8 +229,7 @@ module OctridevVercel
           verification_domain: 'verificationDomain'
         }.freeze
         REQUIRED_FIELDS = %i[txt_record verification_domain].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :txt_record, :verification_domain
@@ -442,8 +446,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[domain reason type value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :domain, :reason, :type, :value
@@ -496,8 +499,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[custom_environment_id git_branch redirect redirect_status_code].freeze
 
-        attr_reader :apex_name, :created_at, :custom_environment_id, :git_branch, :name, :project_id,
-                    :redirect, :redirect_status_code, :updated_at
+        attr_reader :apex_name,
+                    :created_at,
+                    :custom_environment_id,
+                    :git_branch,
+                    :name,
+                    :project_id,
+                    :redirect,
+                    :redirect_status_code,
+                    :updated_at
         # @return
         #   [Array_of_GetDomainProjectDomainsResponseProjectDomainsItemVerificationItem]
         #   A list of verification challenges, one of which must be completed to verify
@@ -532,6 +542,7 @@ module OctridevVercel
 
       class GetDomainProjectDomainsResponse
         include ::Enumerable
+
         FIELDS = {
           pagination: 'pagination',
           project_domains: 'projectDomains'

@@ -57,8 +57,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[domain reason type value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :domain, :reason, :type, :value
@@ -112,8 +111,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[custom_environment_id git_branch redirect redirect_status_code].freeze
 
-        attr_reader :apex_name, :created_at, :custom_environment_id, :git_branch, :name, :project_id,
-                    :redirect, :redirect_status_code, :updated_at
+        attr_reader :apex_name,
+                    :created_at,
+                    :custom_environment_id,
+                    :git_branch,
+                    :name,
+                    :project_id,
+                    :redirect,
+                    :redirect_status_code,
+                    :updated_at
         # @return
         #   [Array_of_CreateCustomEnvironmentResponseDomainsItemVerificationItem] A list
         #   of verification challenges, one of which must be completed to verify the
@@ -223,8 +229,7 @@ module OctridevVercel
           total: 'total'
         }.freeze
         REQUIRED_FIELDS = %i[total].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :total
@@ -298,8 +303,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[domain reason type value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :domain, :reason, :type, :value
@@ -353,8 +357,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[custom_environment_id git_branch redirect redirect_status_code].freeze
 
-        attr_reader :apex_name, :created_at, :custom_environment_id, :git_branch, :name, :project_id,
-                    :redirect, :redirect_status_code, :updated_at
+        attr_reader :apex_name,
+                    :created_at,
+                    :custom_environment_id,
+                    :git_branch,
+                    :name,
+                    :project_id,
+                    :redirect,
+                    :redirect_status_code,
+                    :updated_at
         # @return
         #   [Array_of_ListEnvironmentCustomResponseEnvironmentsItemDomainsItemVerificationItem]
         #   A list of verification challenges, one of which must be completed to verify
@@ -458,6 +469,7 @@ module OctridevVercel
 
       class ListEnvironmentCustomResponse
         include ::Enumerable
+
         FIELDS = {
           account_limit: 'accountLimit',
           environments: 'environments'
@@ -555,8 +567,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[domain reason type value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :domain, :reason, :type, :value

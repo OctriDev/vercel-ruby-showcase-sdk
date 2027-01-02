@@ -154,8 +154,19 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :created_at, :created_by, :data, :description, :hint, :id, :label, :project_id,
-                    :slug, :type_name, :updated_at, :used_by_flags, :used_by_segments
+        attr_reader :created_at,
+                    :created_by,
+                    :data,
+                    :description,
+                    :hint,
+                    :id,
+                    :label,
+                    :project_id,
+                    :slug,
+                    :type_name,
+                    :updated_at,
+                    :used_by_flags,
+                    :used_by_segments
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -177,6 +188,7 @@ module OctridevVercel
 
       class ListFlagSegmentsResponse
         include ::Enumerable
+
         FIELDS = {
           data: 'data'
         }.freeze
@@ -218,8 +230,7 @@ module OctridevVercel
           ignore_case: 'ignoreCase'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :ignore_case
@@ -368,8 +379,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :note, :value
@@ -486,8 +496,7 @@ module OctridevVercel
           response_status: 'responseStatus'
         }.freeze
         REQUIRED_FIELDS = %i[created_at deployment_id flag_count project_id response_status].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :created_at, :deployment_id, :project_id
@@ -517,6 +526,7 @@ module OctridevVercel
 
       class GetDeploymentFeatureFlagsResponse
         include ::Enumerable
+
         FIELDS = {
           flags: 'flags',
           status: 'status'

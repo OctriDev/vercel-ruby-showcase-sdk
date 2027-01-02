@@ -241,8 +241,7 @@ module OctridevVercel
       provider_slug: 'providerSlug'
     }.freeze
     REQUIRED_FIELDS = %i[id name provider_slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name, :provider_slug
@@ -304,8 +303,7 @@ module OctridevVercel
       provider_slug: 'providerSlug'
     }.freeze
     REQUIRED_FIELDS = %i[id name provider_slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name, :provider_slug
@@ -401,8 +399,7 @@ module OctridevVercel
       purchase_intent_id: 'purchaseIntentId'
     }.freeze
     REQUIRED_FIELDS = %i[amount purchase_intent_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :amount, :purchase_intent_id
@@ -431,8 +428,7 @@ module OctridevVercel
       removed: 'removed'
     }.freeze
     REQUIRED_FIELDS = %i[added removed].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :added, :removed
@@ -461,8 +457,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[provider_slug slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :provider_slug, :slug
@@ -522,8 +517,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :slug
@@ -583,8 +577,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :slug

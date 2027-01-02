@@ -29,6 +29,7 @@ module OctridevVercel
   module BuyDomainsPermissionDeniedError
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'forbidden' => Forbidden, 'not_authorized_for_scope' => NotAuthorizedForScope }
       type = mapping[hash['code']]
       return type.from_hash(hash) if type
@@ -66,6 +67,7 @@ module OctridevVercel
   module BuySingleDomainPermissionDeniedError
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'forbidden' => Forbidden, 'not_authorized_for_scope' => NotAuthorizedForScope }
       type = mapping[hash['code']]
       return type.from_hash(hash) if type

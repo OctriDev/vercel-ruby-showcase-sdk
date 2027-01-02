@@ -45,8 +45,7 @@ module OctridevVercel
           signal: 'signal'
         }.freeze
         REQUIRED_FIELDS = %i[signal].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Float] The POSIX signal number to send to the process. Common
@@ -113,8 +112,7 @@ module OctridevVercel
           close: 'close'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Base64-encoded bytes to write to the command stdin. The
@@ -189,8 +187,7 @@ module OctridevVercel
           duration: 'duration'
         }.freeze
         REQUIRED_FIELDS = %i[duration].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Float] The amount of time in milliseconds to add to the current
@@ -291,8 +288,7 @@ module OctridevVercel
           path: 'path'
         }.freeze
         REQUIRED_FIELDS = %i[path].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The base directory for resolving relative paths. If not
@@ -327,8 +323,7 @@ module OctridevVercel
           recursive: 'recursive'
         }.freeze
         REQUIRED_FIELDS = %i[path].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The base directory for resolving relative paths. If not
@@ -364,8 +359,7 @@ module OctridevVercel
           expiration: 'expiration'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[expiration].freeze
 
         # @return [Integer] The number of milliseconds after which the snapshot will
@@ -440,8 +434,7 @@ module OctridevVercel
           memory: 'memory'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The number of virtual CPUs to allocate to the sandbox.
@@ -478,8 +471,7 @@ module OctridevVercel
           delete_evicted: 'deleteEvicted'
         }.freeze
         REQUIRED_FIELDS = %i[count].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[expiration].freeze
 
         # @return [Integer] Number of most recent snapshots to keep.

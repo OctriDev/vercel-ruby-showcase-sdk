@@ -287,9 +287,21 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :bot_id_enabled, :changes, :conditions, :crs, :firewall_enabled, :id, :ips,
-                    :log_headers, :managed_rules, :owner_id, :project_key, :rules, :rulesets,
-                    :updated_at, :version
+        attr_reader :bot_id_enabled,
+                    :changes,
+                    :conditions,
+                    :crs,
+                    :firewall_enabled,
+                    :id,
+                    :ips,
+                    :log_headers,
+                    :managed_rules,
+                    :owner_id,
+                    :project_key,
+                    :rules,
+                    :rulesets,
+                    :updated_at,
+                    :version
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -315,8 +327,7 @@ module OctridevVercel
           owner_id: 'OwnerId'
         }.freeze
         REQUIRED_FIELDS = %i[id owner_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :id, :owner_id
@@ -367,8 +378,20 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[expires_at].freeze
 
-        attr_reader :action, :actor_id, :created_at, :deleted_at, :domain, :expires_at, :id, :ip,
-                    :is_project_rule, :note, :owner_id, :project_id, :updated_at, :updated_at_hour
+        attr_reader :action,
+                    :actor_id,
+                    :created_at,
+                    :deleted_at,
+                    :domain,
+                    :expires_at,
+                    :id,
+                    :ip,
+                    :is_project_rule,
+                    :note,
+                    :owner_id,
+                    :project_id,
+                    :updated_at,
+                    :updated_at_hour
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -390,6 +413,7 @@ module OctridevVercel
 
       class GetBypassIpResponse
         include ::Enumerable
+
         FIELDS = {
           pagination: 'pagination',
           result: 'result'
@@ -440,8 +464,7 @@ module OctridevVercel
           note: 'note'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :domain, :source_ip, :all_sources, :note
@@ -478,8 +501,7 @@ module OctridevVercel
           note: 'note'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :domain, :project_scope, :source_ip, :all_sources, :note

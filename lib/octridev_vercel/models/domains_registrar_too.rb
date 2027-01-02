@@ -7,6 +7,7 @@ module OctridevVercel
   # The number of domains in the order is too high.
   class TooManyDomains
     include BuyDomainsBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -65,8 +66,7 @@ module OctridevVercel
       str: 'str'
     }.freeze
     REQUIRED_FIELDS = %i[value str].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :value, :str
@@ -96,8 +96,7 @@ module OctridevVercel
       reset: 'reset'
     }.freeze
     REQUIRED_FIELDS = %i[total remaining reset].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :total, :remaining, :reset

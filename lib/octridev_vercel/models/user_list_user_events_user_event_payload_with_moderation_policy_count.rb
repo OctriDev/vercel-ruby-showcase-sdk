@@ -22,7 +22,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :moderation_policy_count, :pii_redaction, :policies_added, :policies_modified,
+    attr_reader :moderation_policy_count,
+                :pii_redaction,
+                :policies_added,
+                :policies_modified,
                 :policies_removed
 
     def initialize(**attributes)
@@ -48,8 +51,7 @@ module OctridevVercel
       regions: 'regions'
     }.freeze
     REQUIRED_FIELDS = %i[regions].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :regions
@@ -150,8 +152,7 @@ module OctridevVercel
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[id type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :model, :rewrite_model, :type
@@ -213,8 +214,7 @@ module OctridevVercel
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[id type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :model, :type
@@ -276,8 +276,7 @@ module OctridevVercel
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[id type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :model, :type
@@ -343,8 +342,7 @@ module OctridevVercel
       model_slug: 'modelSlug'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :display_name, :id, :model_slug
@@ -406,8 +404,7 @@ module OctridevVercel
       model_slug: 'modelSlug'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :display_name, :id, :model_slug
@@ -474,8 +471,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -539,8 +535,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -602,8 +597,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -632,8 +626,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name

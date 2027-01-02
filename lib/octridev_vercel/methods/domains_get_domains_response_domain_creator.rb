@@ -340,6 +340,7 @@ module OctridevVercel
 
       class ListDomainsResponse
         include ::Enumerable
+
         FIELDS = {
           domains: 'domains',
           pagination: 'pagination'

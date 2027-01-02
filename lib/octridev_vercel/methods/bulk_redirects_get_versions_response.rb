@@ -8,6 +8,7 @@ module OctridevVercel
     module BulkRedirects
       class GetVersionsResponse
         include ::Enumerable
+
         FIELDS = {
           versions: 'versions'
         }.freeze
@@ -357,7 +358,7 @@ module OctridevVercel
         PROMOTE = 'promote'
         RESTORE = 'restore'
         DISCARD = 'discard'
-        VALUES = ['promote', 'restore', 'discard'].freeze
+        VALUES = %w[promote restore discard].freeze
         def self.from_value(value)
           value
         end

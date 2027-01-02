@@ -165,7 +165,11 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[added_addresses old_trusted_ips removed_addresses trusted_ips].freeze
 
-    attr_reader :added_addresses, :old_trusted_ips, :project_id, :project_name, :removed_addresses,
+    attr_reader :added_addresses,
+                :old_trusted_ips,
+                :project_id,
+                :project_name,
+                :removed_addresses,
                 :trusted_ips
 
     def initialize(**attributes)
@@ -192,8 +196,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -222,8 +225,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -272,8 +274,13 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :added_projects, :added_providers, :enable_vercel_ci_same_repository, :project_id,
-                :project_name, :removed_projects, :removed_providers
+    attr_reader :added_projects,
+                :added_providers,
+                :enable_vercel_ci_same_repository,
+                :project_id,
+                :project_name,
+                :removed_projects,
+                :removed_providers
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -447,8 +454,7 @@ module OctridevVercel
       git_scope: 'gitScope'
     }.freeze
     REQUIRED_FIELDS = %i[git_provider git_provider_group_descriptor git_scope].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :git_provider, :git_provider_group_descriptor, :git_scope
@@ -477,8 +483,7 @@ module OctridevVercel
       connection_type: 'connectionType'
     }.freeze
     REQUIRED_FIELDS = %i[connection_id connection_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :connection_id, :connection_type
@@ -656,8 +661,7 @@ module OctridevVercel
       sandbox_name: 'sandboxName'
     }.freeze
     REQUIRED_FIELDS = %i[alias_ sandbox_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :alias_, :project_id, :sandbox_id, :sandbox_name

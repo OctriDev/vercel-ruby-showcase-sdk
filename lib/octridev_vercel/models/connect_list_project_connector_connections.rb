@@ -10,8 +10,7 @@ module OctridevVercel
       next_: 'next'
     }.freeze
     REQUIRED_FIELDS = %i[next_].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[next_].freeze
 
     # @return [String] Opaque value to pass as `cursor` on the next request.
@@ -39,7 +38,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -53,8 +52,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[id slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Stable custom environment ID.
@@ -181,6 +179,7 @@ module OctridevVercel
   # Page of connectors connected to a project.
   class ConnectProjectConnectorConnectionList
     include ::Enumerable
+
     FIELDS = {
       connectors: 'connectors',
       pagination: 'pagination'
@@ -351,7 +350,7 @@ module OctridevVercel
   module ConnectServiceSyncStatus
     DONE = 'done'
     REQUIRED = 'required'
-    VALUES = ['done', 'required'].freeze
+    VALUES = %w[done required].freeze
     def self.from_value(value)
       value
     end
@@ -365,8 +364,7 @@ module OctridevVercel
       vendor: 'vendor'
     }.freeze
     REQUIRED_FIELDS = %i[message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Connector fields that caused the synchronization
@@ -451,8 +449,7 @@ module OctridevVercel
       project_id: 'projectId'
     }.freeze
     REQUIRED_FIELDS = %i[project_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Git branch used to select a preview deployment.
@@ -490,8 +487,7 @@ module OctridevVercel
       path: 'path'
     }.freeze
     REQUIRED_FIELDS = %i[project_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Project that receives matching trigger requests.
@@ -525,8 +521,7 @@ module OctridevVercel
       path: 'path'
     }.freeze
     REQUIRED_FIELDS = %i[project_id branch].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Project that receives matching trigger requests.
@@ -562,8 +557,7 @@ module OctridevVercel
       path: 'path'
     }.freeze
     REQUIRED_FIELDS = %i[project_id custom_environment_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Project that receives matching trigger requests.

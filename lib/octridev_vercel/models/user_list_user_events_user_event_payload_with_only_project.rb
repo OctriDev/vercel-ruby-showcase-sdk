@@ -42,8 +42,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -143,8 +142,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -252,12 +250,15 @@ module OctridevVercel
       transfer_id: 'transferId'
     }.freeze
     REQUIRED_FIELDS = %i[new_project_name origin_account_name previous_project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :new_project_id, :new_project_name, :origin_account_name, :previous_project_id,
-                :previous_project_name, :transfer_id
+    attr_reader :new_project_id,
+                :new_project_name,
+                :origin_account_name,
+                :previous_project_id,
+                :previous_project_name,
+                :transfer_id
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -285,8 +286,7 @@ module OctridevVercel
       transfer_id: 'transferId'
     }.freeze
     REQUIRED_FIELDS = %i[destination_account_name project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[destination_account_name].freeze
 
     attr_reader :destination_account_name, :previous_project_id, :project_name, :transfer_id
@@ -321,12 +321,15 @@ module OctridevVercel
     REQUIRED_FIELDS = %i[
       destination_account_id destination_account_name origin_account_name project_id project_name
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :destination_account_id, :destination_account_name, :origin_account_name, :project_id,
-                :project_name, :transfer_id
+    attr_reader :destination_account_id,
+                :destination_account_name,
+                :origin_account_name,
+                :project_id,
+                :project_name,
+                :transfer_id
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -356,12 +359,15 @@ module OctridevVercel
       transfer_id: 'transferId'
     }.freeze
     REQUIRED_FIELDS = %i[destination_account_name new_project_name previous_project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :destination_account_name, :new_project_id, :new_project_name, :previous_project_id,
-                :previous_project_name, :transfer_id
+    attr_reader :destination_account_name,
+                :new_project_id,
+                :new_project_name,
+                :previous_project_id,
+                :previous_project_name,
+                :transfer_id
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -388,8 +394,7 @@ module OctridevVercel
       source: 'source'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name source].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name, :source
@@ -417,8 +422,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :value
@@ -480,8 +484,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :value
@@ -656,7 +659,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[old_password_protection password_protection].freeze
 
-    attr_reader :old_password_protection, :password_changed, :password_protection, :project_id,
+    attr_reader :old_password_protection,
+                :password_changed,
+                :password_protection,
+                :project_id,
                 :project_name
 
     def initialize(**attributes)

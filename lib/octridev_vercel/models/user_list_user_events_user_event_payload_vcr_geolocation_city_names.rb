@@ -9,8 +9,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en
@@ -70,8 +69,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en
@@ -131,8 +129,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en
@@ -359,8 +356,7 @@ module OctridevVercel
       project_id: 'projectId'
     }.freeze
     REQUIRED_FIELDS = %i[domain project_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :domain, :project_id
@@ -456,8 +452,7 @@ module OctridevVercel
       project_ids: 'projectIds'
     }.freeze
     REQUIRED_FIELDS = %i[project_ids].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_ids
@@ -655,8 +650,7 @@ module OctridevVercel
       project_ids: 'projectIds'
     }.freeze
     REQUIRED_FIELDS = %i[project_ids].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_ids

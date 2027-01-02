@@ -12,8 +12,7 @@ module OctridevVercel
       source: 'source'
     }.freeze
     REQUIRED_FIELDS = %i[cause owner_id source].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[reason].freeze
 
     attr_reader :cause, :owner_id, :reason, :source
@@ -44,8 +43,7 @@ module OctridevVercel
       source: 'source'
     }.freeze
     REQUIRED_FIELDS = %i[cause owner_id source].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :block_reason, :cause, :owner_id, :source
@@ -75,8 +73,7 @@ module OctridevVercel
       source: 'source'
     }.freeze
     REQUIRED_FIELDS = %i[cause owner_id source].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :cause, :owner_id, :source
@@ -139,10 +136,18 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :allow_unsafe_script_src_keywords, :computed_connect_src,
-                :computed_connect_src_preview, :computed_script_src, :computed_script_src_preview,
-                :connect_src_notifications_enabled, :enabled, :enforcement_scope, :enforce_percentage,
-                :mode, :new_resource_blocking_policy, :omit_script_nonce
+    attr_reader :allow_unsafe_script_src_keywords,
+                :computed_connect_src,
+                :computed_connect_src_preview,
+                :computed_script_src,
+                :computed_script_src_preview,
+                :connect_src_notifications_enabled,
+                :enabled,
+                :enforcement_scope,
+                :enforce_percentage,
+                :mode,
+                :new_resource_blocking_policy,
+                :omit_script_nonce
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -202,10 +207,18 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :allow_unsafe_script_src_keywords, :computed_connect_src,
-                :computed_connect_src_preview, :computed_script_src, :computed_script_src_preview,
-                :connect_src_notifications_enabled, :enabled, :enforcement_scope, :enforce_percentage,
-                :mode, :new_resource_blocking_policy, :omit_script_nonce
+    attr_reader :allow_unsafe_script_src_keywords,
+                :computed_connect_src,
+                :computed_connect_src_preview,
+                :computed_script_src,
+                :computed_script_src_preview,
+                :connect_src_notifications_enabled,
+                :enabled,
+                :enforcement_scope,
+                :enforce_percentage,
+                :mode,
+                :new_resource_blocking_policy,
+                :omit_script_nonce
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -270,8 +283,7 @@ module OctridevVercel
       project_id: 'projectId'
     }.freeze
     REQUIRED_FIELDS = %i[header_name justification previous_status project_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :header_name, :justification, :previous_status, :project_id
@@ -302,8 +314,7 @@ module OctridevVercel
       project_id: 'projectId'
     }.freeze
     REQUIRED_FIELDS = %i[header_name justification previous_status project_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[justification].freeze
 
     attr_reader :header_name, :justification, :previous_status, :project_id
@@ -349,9 +360,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :connect_src_count, :connect_src_normalization_rules_cleared,
-                :connect_src_origin_count, :connect_src_user_normalization_rule_count, :deleted_count,
-                :header_count, :project_id, :project_name, :script_count
+    attr_reader :connect_src_count,
+                :connect_src_normalization_rules_cleared,
+                :connect_src_origin_count,
+                :connect_src_user_normalization_rule_count,
+                :deleted_count,
+                :header_count,
+                :project_id,
+                :project_name,
+                :script_count
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -558,8 +575,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[justification pattern project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :justification, :pattern, :project_id, :project_name
@@ -590,8 +606,7 @@ module OctridevVercel
       old_name: 'oldName'
     }.freeze
     REQUIRED_FIELDS = %i[new_name old_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :new_name, :old_name
@@ -640,8 +655,17 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :connector_id, :connector_service, :connector_type, :email_verified, :environment,
-                :external_issuer, :external_subject, :host, :installation_id, :project_id, :session_id,
+    attr_reader :connector_id,
+                :connector_service,
+                :connector_type,
+                :email_verified,
+                :environment,
+                :external_issuer,
+                :external_subject,
+                :host,
+                :installation_id,
+                :project_id,
+                :session_id,
                 :tenant_id
 
     def initialize(**attributes)

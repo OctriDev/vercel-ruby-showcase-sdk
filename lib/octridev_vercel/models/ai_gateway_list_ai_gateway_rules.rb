@@ -41,8 +41,18 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :action, :created_at, :created_by, :deleted, :description, :enabled, :match, :owner_id,
-                :rule_id, :type, :updated_at, :updated_by
+    attr_reader :action,
+                :created_at,
+                :created_by,
+                :deleted,
+                :description,
+                :enabled,
+                :match,
+                :owner_id,
+                :rule_id,
+                :type,
+                :updated_at,
+                :updated_by
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -83,7 +93,7 @@ module OctridevVercel
   module AiGatewayRuleType
     DENY = 'deny'
     REWRITE = 'rewrite'
-    VALUES = ['deny', 'rewrite'].freeze
+    VALUES = %w[deny rewrite].freeze
     def self.from_value(value)
       value
     end
@@ -91,6 +101,7 @@ module OctridevVercel
 
   class AiGatewayRuleList
     include ::Enumerable
+
     FIELDS = {
       next_cursor: 'nextCursor',
       rules: 'rules'
@@ -179,8 +190,7 @@ module OctridevVercel
       byok: 'byok'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :byok
@@ -256,6 +266,7 @@ module OctridevVercel
   # Active and archived router configurations owned by the authenticated team.
   class AiGatewayVirtualModelConfig
     include GetAiGatewayVirtualModelConfigResponse
+
     FIELDS = {
       allow_fallback_from_fast: 'allowFallbackFromFast',
       base_url: 'baseUrl',
@@ -495,7 +506,7 @@ module OctridevVercel
     STRUCTURED_OUTPUT = 'structured-output'
     TOOL_USE = 'tool-use'
     VISION = 'vision'
-    VALUES = ['implicit-caching', 'reasoning', 'structured-output', 'tool-use', 'vision'].freeze
+    VALUES = %w[implicit-caching reasoning structured-output tool-use vision].freeze
     def self.from_value(value)
       value
     end
@@ -514,7 +525,7 @@ module OctridevVercel
     GLOBAL = 'global'
     SPECIFIC = 'specific'
     ZONE = 'zone'
-    VALUES = ['global', 'specific', 'zone'].freeze
+    VALUES = %w[global specific zone].freeze
     def self.from_value(value)
       value
     end
@@ -524,7 +535,7 @@ module OctridevVercel
     GLOBAL = 'global'
     SPECIFIC = 'specific'
     ZONE = 'zone'
-    VALUES = ['global', 'specific', 'zone'].freeze
+    VALUES = %w[global specific zone].freeze
     def self.from_value(value)
       value
     end
@@ -534,7 +545,7 @@ module OctridevVercel
     COST = 'cost'
     TPS = 'tps'
     TTFT = 'ttft'
-    VALUES = ['cost', 'tps', 'ttft'].freeze
+    VALUES = %w[cost tps ttft].freeze
     def self.from_value(value)
       value
     end
@@ -544,7 +555,7 @@ module OctridevVercel
     FAST = 'fast'
     FLEX = 'flex'
     PRIORITY = 'priority'
-    VALUES = ['fast', 'flex', 'priority'].freeze
+    VALUES = %w[fast flex priority].freeze
     def self.from_value(value)
       value
     end
@@ -557,7 +568,7 @@ module OctridevVercel
     THROUGHPUT = 'throughput'
     TPS = 'tps'
     TTFT = 'ttft'
-    VALUES = ['cost', 'latency', 'price', 'throughput', 'tps', 'ttft'].freeze
+    VALUES = %w[cost latency price throughput tps ttft].freeze
     def self.from_value(value)
       value
     end
@@ -583,6 +594,7 @@ module OctridevVercel
   class AiGatewayVirtualModelConfigList
     include GetAiGatewayVirtualModelConfigResponse
     include ::Enumerable
+
     FIELDS = {
       cursor: 'cursor',
       virtual_model_configs: 'virtualModelConfigs'
@@ -630,8 +642,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :slug

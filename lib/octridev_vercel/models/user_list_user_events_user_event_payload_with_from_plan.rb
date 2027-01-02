@@ -66,8 +66,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -128,8 +127,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -191,8 +189,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -291,8 +288,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -420,8 +416,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -482,8 +477,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -600,8 +594,7 @@ module OctridevVercel
       maximum_monthly_spend: 'maximumMonthlySpend'
     }.freeze
     REQUIRED_FIELDS = %i[deferred_invoice_target_balance maximum_monthly_spend].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[maximum_monthly_spend].freeze
 
     attr_reader :deferred_invoice_target_balance, :maximum_monthly_spend
@@ -631,8 +624,7 @@ module OctridevVercel
       target_balance: 'targetBalance'
     }.freeze
     REQUIRED_FIELDS = %i[maximum_monthly_spend minimum_balance target_balance].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[maximum_monthly_spend].freeze
 
     attr_reader :maximum_monthly_spend, :minimum_balance, :target_balance
@@ -662,8 +654,7 @@ module OctridevVercel
       target_balance: 'targetBalance'
     }.freeze
     REQUIRED_FIELDS = %i[maximum_monthly_spend minimum_balance target_balance].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[maximum_monthly_spend].freeze
 
     attr_reader :maximum_monthly_spend, :minimum_balance, :target_balance

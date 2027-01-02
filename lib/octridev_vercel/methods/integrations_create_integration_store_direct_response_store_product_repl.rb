@@ -228,11 +228,25 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :billable, :checks, :connected_import_resource, :connected_provisioning,
-                    :flex_commit_eligible, :import_resource, :max_allowed_teams, :mcp,
-                    :mcp_configuration, :mcp_readonly, :native_import_resource, :provisioning,
-                    :requires_browser_install, :secret_rotation, :sso, :template_clone_only,
-                    :transferable, :update_configuration, :v0_flavors
+        attr_reader :billable,
+                    :checks,
+                    :connected_import_resource,
+                    :connected_provisioning,
+                    :flex_commit_eligible,
+                    :import_resource,
+                    :max_allowed_teams,
+                    :mcp,
+                    :mcp_configuration,
+                    :mcp_readonly,
+                    :native_import_resource,
+                    :provisioning,
+                    :requires_browser_install,
+                    :secret_rotation,
+                    :sso,
+                    :template_clone_only,
+                    :transferable,
+                    :update_configuration,
+                    :v0_flavors
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -273,7 +287,12 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :capabilities, :flags, :icon, :id, :name, :slug,
+        attr_reader :capabilities,
+                    :flags,
+                    :icon,
+                    :id,
+                    :name,
+                    :slug,
                     :supports_installation_billing_plans
 
         def initialize(**attributes)
@@ -372,10 +391,24 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :capabilities, :disable_resource_renaming, :icon_url, :id, :metadata_schema,
-                    :name, :project_connection_scopes, :resource_links, :short_description,
-                    :show_sso_link_on_project_connection, :slug, :tags, :repl, :guides, :integration,
-                    :integration_configuration_id, :log_drain_status, :primary_protocol,
+        attr_reader :capabilities,
+                    :disable_resource_renaming,
+                    :icon_url,
+                    :id,
+                    :metadata_schema,
+                    :name,
+                    :project_connection_scopes,
+                    :resource_links,
+                    :short_description,
+                    :show_sso_link_on_project_connection,
+                    :slug,
+                    :tags,
+                    :repl,
+                    :guides,
+                    :integration,
+                    :integration_configuration_id,
+                    :log_drain_status,
+                    :primary_protocol,
                     :supported_protocols
         # @return [Array_of_String] URLs to skills/guides for how AI agents should use
         #   this product. Providers can specify these to help agents understand how to
@@ -489,8 +522,11 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :edge_config_id, :edge_config_syncing_enabled, :edge_config_token_id,
-                    :global_config_id, :global_config_syncing_enabled
+        attr_reader :edge_config_id,
+                    :edge_config_syncing_enabled,
+                    :edge_config_token_id,
+                    :global_config_id,
+                    :global_config_syncing_enabled
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)

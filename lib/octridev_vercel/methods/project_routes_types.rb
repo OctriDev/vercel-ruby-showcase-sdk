@@ -145,7 +145,14 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :src, :dest, :headers, :case_sensitive, :status, :has, :missing, :transforms,
+        attr_reader :src,
+                    :dest,
+                    :headers,
+                    :case_sensitive,
+                    :status,
+                    :has,
+                    :missing,
+                    :transforms,
                     :respect_origin_cache_control
 
         def initialize(**attributes)
@@ -466,7 +473,14 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :src, :dest, :headers, :case_sensitive, :status, :has, :missing, :transforms,
+        attr_reader :src,
+                    :dest,
+                    :headers,
+                    :case_sensitive,
+                    :status,
+                    :has,
+                    :missing,
+                    :transforms,
                     :respect_origin_cache_control
 
         def initialize(**attributes)

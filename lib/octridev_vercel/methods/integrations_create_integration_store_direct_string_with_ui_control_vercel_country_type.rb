@@ -26,7 +26,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -35,7 +35,7 @@ module OctridevVercel
       module CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiReadOnlyPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -62,7 +62,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiOptionsItemDisabledPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -107,7 +107,7 @@ module OctridevVercel
       module SearchRepoResponseWithGitAccountStringNamespaceIdReposItemOwnerType
         TEAM = 'team'
         USER = 'user'
-        VALUES = ['team', 'user'].freeze
+        VALUES = %w[team user].freeze
         def self.from_value(value)
           value
         end
@@ -156,9 +156,9 @@ module OctridevVercel
         GITHUB_LIMITED = 'github-limited'
         GITLAB = 'gitlab'
         VERCEL = 'vercel'
-        VALUES = [
-          'bitbucket', 'cursor-origin', 'github', 'github-custom-host', 'github-limited', 'gitlab',
-          'vercel'
+        VALUES = %w[
+          bitbucket cursor-origin github github-custom-host github-limited gitlab
+          vercel
         ].freeze
         def self.from_value(value)
           value
@@ -168,7 +168,7 @@ module OctridevVercel
       module CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberUiReadOnlyPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -185,7 +185,7 @@ module OctridevVercel
       module CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlSelectUiOptionsItemHiddenPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -266,17 +266,17 @@ module OctridevVercel
         VUEPRESS = 'vuepress'
         XMCP = 'xmcp'
         ZOLA = 'zola'
-        VALUES = [
-          'actix-web', 'angular', 'ash', 'astro', 'axum', 'blitzjs', 'brunch', 'bun', 'container',
-          'create-react-app', 'django', 'docusaurus', 'docusaurus-2', 'dojo', 'eleventy', 'elysia',
-          'ember', 'eve', 'express', 'factory-eve', 'fastapi', 'fasthtml', 'fastify', 'flask',
-          'gatsby', 'go', 'gridsome', 'h3', 'hexo', 'hono', 'hugo', 'hydrogen', 'ionic-angular',
-          'ionic-react', 'jekyll', 'koa', 'mastra', 'middleman', 'nestjs', 'nextjs', 'nitro', 'node',
-          'nuxtjs', 'parcel', 'polymer', 'preact', 'python', 'react-router', 'redwoodjs', 'remix',
-          'ruby', 'rust', 'saber', 'sanity', 'sanity-v2', 'sapper', 'scully', 'services',
-          'solidstart', 'solidstart-1', 'stencil', 'storybook', 'svelte', 'sveltekit', 'sveltekit-1',
-          'tanstack-start', 'tanstack-start-lovable', 'umijs', 'vite', 'vitepress', 'vue',
-          'vuepress', 'xmcp', 'zola'
+        VALUES = %w[
+          actix-web angular ash astro axum blitzjs brunch bun container
+          create-react-app django docusaurus docusaurus-2 dojo eleventy elysia
+          ember eve express factory-eve fastapi fasthtml fastify flask
+          gatsby go gridsome h3 hexo hono hugo hydrogen ionic-angular
+          ionic-react jekyll koa mastra middleman nestjs nextjs nitro node
+          nuxtjs parcel polymer preact python react-router redwoodjs remix
+          ruby rust saber sanity sanity-v2 sapper scully services
+          solidstart solidstart-1 stencil storybook svelte sveltekit sveltekit-1
+          tanstack-start tanstack-start-lovable umijs vite vitepress vue
+          vuepress xmcp zola
         ].freeze
         def self.from_value(value)
           value
@@ -385,7 +385,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegionUiDisabledPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -403,7 +403,7 @@ module OctridevVercel
       module CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiOptionsItemHiddenPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -412,7 +412,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemProtocolsAiStatus
         DISABLED = 'disabled'
         ENABLED = 'enabled'
-        VALUES = ['disabled', 'enabled'].freeze
+        VALUES = %w[disabled enabled].freeze
         def self.from_value(value)
           value
         end
@@ -421,7 +421,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanUiHiddenPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -447,7 +447,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringUiReadOnlyPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -482,7 +482,7 @@ module OctridevVercel
         ADD_DRAIN = 'add_drain'
         CONFIGURE_PROJECT_CONNECTIONS = 'configure_project_connections'
         CONNECT_TO_PROJECT = 'connect_to_project'
-        VALUES = ['add_drain', 'configure_project_connections', 'connect_to_project'].freeze
+        VALUES = %w[add_drain configure_project_connections connect_to_project].freeze
         def self.from_value(value)
           value
         end
@@ -491,7 +491,7 @@ module OctridevVercel
       module GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiOptionsItemHiddenPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end
@@ -509,7 +509,7 @@ module OctridevVercel
       module CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryUiReadOnlyPresetWithCreate
         CREATE = 'create'
         UPDATE = 'update'
-        VALUES = ['create', 'update'].freeze
+        VALUES = %w[create update].freeze
         def self.from_value(value)
           value
         end

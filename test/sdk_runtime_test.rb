@@ -33,8 +33,13 @@ class SdkRuntimeTest < Minitest::Test
       assert_equal 'GET', request.method
       assert_equal 'https://example.test/probe', request.url
       OctridevVercel::SdkRawResponse.new(
-        status_code: 200, status_text: 'OK', headers: { 'x-request-id' => 'fake-id' },
-        body: '{"ok":true}', request_id: 'fake-id', latency: 0.001, attempt: request.attempt
+        status_code: 200,
+        status_text: 'OK',
+        headers: { 'x-request-id' => 'fake-id' },
+        body: '{"ok":true}',
+        request_id: 'fake-id',
+        latency: 0.001,
+        attempt: request.attempt
       )
     end]
     response = OctridevVercel::SdkClient.request('GET', '/probe', config: config, operation_id: 'probe')

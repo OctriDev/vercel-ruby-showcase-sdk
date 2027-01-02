@@ -67,9 +67,7 @@ class SdkBehaviorTest < Minitest::Test
       request_spec = item['request']
       response_spec = item['response']
       streams = response_spec['kind'] == 'sse' && response_spec['status'] < 400 && !response_spec['errorKind']
-      if streams && request_spec.nil?
-        next assert_stream_events(response_spec['body'], response_spec['events'])
-      end
+      next assert_stream_events(response_spec['body'], response_spec['events']) if streams && request_spec.nil?
 
       seen = nil
       attempts = 0
@@ -174,9 +172,9 @@ class SdkBehaviorTest < Minitest::Test
         end
         assert_equal value, actual, "header #{name}"
       end
-      if !item['expect']['bodyText'].nil? && request_spec['bodyKind'] == 'json'
-        assert_equal JSON.parse(item['expect']['bodyText']), JSON.parse(seen.body)
-      end
+      return unless !item['expect']['bodyText'].nil? && request_spec['bodyKind'] == 'json'
+
+      assert_equal JSON.parse(item['expect']['bodyText']), JSON.parse(seen.body)
     end
   end
 end

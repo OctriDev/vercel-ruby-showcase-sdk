@@ -8,6 +8,7 @@ module OctridevVercel
     module Aliases
       class ListAliasesResponse
         include ::Enumerable
+
         FIELDS = {
           aliases: 'aliases',
           pagination: 'pagination'
@@ -60,8 +61,7 @@ module OctridevVercel
           username: 'username'
         }.freeze
         REQUIRED_FIELDS = %i[uid].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Email of the user who created the alias
@@ -97,8 +97,7 @@ module OctridevVercel
           url: 'url'
         }.freeze
         REQUIRED_FIELDS = %i[id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The deployment unique identifier
@@ -133,8 +132,7 @@ module OctridevVercel
           project_id: 'projectId'
         }.freeze
         REQUIRED_FIELDS = %i[fallback_host project_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] This is always set. In production it is used as a pointer
@@ -170,8 +168,7 @@ module OctridevVercel
           project_id: 'projectId'
         }.freeze
         REQUIRED_FIELDS = %i[branch_alias fallback_host project_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Could point to a branch without a deployment if the project
@@ -213,8 +210,7 @@ module OctridevVercel
           project_id: 'projectId'
         }.freeze
         REQUIRED_FIELDS = %i[project_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :branch_alias
@@ -264,8 +260,7 @@ module OctridevVercel
           project_id: 'projectId'
         }.freeze
         REQUIRED_FIELDS = %i[project_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :project_id
@@ -478,7 +473,7 @@ module OctridevVercel
       module ListAliasesForDeploymentResponseAliasesItemProtectionBypassValueUserAccess
         GRANTED = 'granted'
         REQUESTED = 'requested'
-        VALUES = ['granted', 'requested'].freeze
+        VALUES = %w[granted requested].freeze
         def self.from_value(value)
           value
         end
@@ -487,7 +482,7 @@ module OctridevVercel
       module ListAliasesResponseAliasesItemProtectionBypassValueUserAccess
         GRANTED = 'granted'
         REQUESTED = 'requested'
-        VALUES = ['granted', 'requested'].freeze
+        VALUES = %w[granted requested].freeze
         def self.from_value(value)
           value
         end
@@ -510,7 +505,7 @@ module OctridevVercel
       module GetAliasResponseProtectionBypassValueUserAccess
         GRANTED = 'granted'
         REQUESTED = 'requested'
-        VALUES = ['granted', 'requested'].freeze
+        VALUES = %w[granted requested].freeze
         def self.from_value(value)
           value
         end
@@ -533,7 +528,7 @@ module OctridevVercel
       module PatchUrlProtectionBypassWithScopeScopeAccess
         DENIED = 'denied'
         GRANTED = 'granted'
-        VALUES = ['denied', 'granted'].freeze
+        VALUES = %w[denied granted].freeze
         def self.from_value(value)
           value
         end

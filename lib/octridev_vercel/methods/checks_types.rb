@@ -16,8 +16,7 @@ module OctridevVercel
           rerequestable: 'rerequestable'
         }.freeze
         REQUIRED_FIELDS = %i[name blocking].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the check being created
@@ -344,9 +343,22 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :blocking, :completed_at, :conclusion, :created_at, :deployment_id, :details_url,
-                    :external_id, :id, :integration_id, :name, :output, :path, :rerequestable,
-                    :started_at, :status, :updated_at
+        attr_reader :blocking,
+                    :completed_at,
+                    :conclusion,
+                    :created_at,
+                    :deployment_id,
+                    :details_url,
+                    :external_id,
+                    :id,
+                    :integration_id,
+                    :name,
+                    :output,
+                    :path,
+                    :rerequestable,
+                    :started_at,
+                    :status,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)

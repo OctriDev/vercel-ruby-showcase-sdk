@@ -192,8 +192,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[policy_id project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :policy_id, :project_id, :project_name
@@ -222,8 +221,7 @@ module OctridevVercel
       operation_id: 'operationId'
     }.freeze
     REQUIRED_FIELDS = %i[board_id operation_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :board_id, :operation_id
@@ -253,8 +251,7 @@ module OctridevVercel
       space_id: 'spaceId'
     }.freeze
     REQUIRED_FIELDS = %i[board_id operation_id space_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :board_id, :operation_id, :space_id
@@ -285,8 +282,7 @@ module OctridevVercel
       space_id: 'spaceId'
     }.freeze
     REQUIRED_FIELDS = %i[board_id fields operation_id space_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :board_id, :fields, :operation_id, :space_id
@@ -349,8 +345,7 @@ module OctridevVercel
       schema_id: 'schemaId'
     }.freeze
     REQUIRED_FIELDS = %i[operation_id schema_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :operation_id, :schema_id

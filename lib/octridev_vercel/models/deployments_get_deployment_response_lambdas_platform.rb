@@ -65,8 +65,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[framework].freeze
 
     attr_reader :framework, :id, :name
@@ -201,8 +200,15 @@ module OctridevVercel
       output_directory
     ].freeze
 
-    attr_reader :build_command, :command_for_ignoring_build_step, :dev_command, :framework,
-                :install_command, :node_version, :output_directory, :speed_insights, :web_analytics
+    attr_reader :build_command,
+                :command_for_ignoring_build_step,
+                :dev_command,
+                :framework,
+                :install_command,
+                :node_version,
+                :output_directory,
+                :speed_insights,
+                :web_analytics
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -390,8 +396,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -462,8 +467,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -526,8 +530,7 @@ module OctridevVercel
       redirect: 'redirect'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :cookie, :redirect
@@ -565,8 +568,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -637,8 +639,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf

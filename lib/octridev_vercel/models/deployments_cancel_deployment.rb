@@ -139,7 +139,7 @@ module OctridevVercel
     COMMIT = 'commit'
     IDENTITY = 'identity'
     SYNC = 'sync'
-    VALUES = ['account', 'commit', 'identity', 'sync'].freeze
+    VALUES = %w[account commit identity sync].freeze
     def self.from_value(value)
       value
     end
@@ -197,8 +197,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[domain reason type value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :domain, :reason, :type, :value
@@ -252,8 +251,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_environment_id git_branch redirect redirect_status_code].freeze
 
-    attr_reader :apex_name, :created_at, :custom_environment_id, :git_branch, :name, :project_id,
-                :redirect, :redirect_status_code, :updated_at
+    attr_reader :apex_name,
+                :created_at,
+                :custom_environment_id,
+                :git_branch,
+                :name,
+                :project_id,
+                :redirect,
+                :redirect_status_code,
+                :updated_at
     # @return
     #   [Array_of_CancelDeploymentResponseCustomEnvironmentWithCreatedAtDomainsItemVerificationItem]
     #   A list of verification challenges, one of which must be completed to verify
@@ -363,8 +369,7 @@ module OctridevVercel
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id
@@ -400,7 +405,7 @@ module OctridevVercel
     ENDS_WITH = 'endsWith'
     EQUALS = 'equals'
     STARTS_WITH = 'startsWith'
-    VALUES = ['endsWith', 'equals', 'startsWith'].freeze
+    VALUES = %w[endsWith equals startsWith].freeze
     def self.from_value(value)
       value
     end
@@ -430,7 +435,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -464,7 +469,14 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :default_branch, :name, :namespace, :owner_type, :path, :private, :project_id, :type,
+    attr_reader :default_branch,
+                :name,
+                :namespace,
+                :owner_type,
+                :path,
+                :private,
+                :project_id,
+                :type,
                 :url
 
     def initialize(**attributes)
@@ -514,8 +526,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :default_branch, :name, :org, :owner_type, :path, :private, :repo, :repo_id,
-                :repo_owner_id, :type
+    attr_reader :default_branch,
+                :name,
+                :org,
+                :owner_type,
+                :path,
+                :private,
+                :repo,
+                :repo_id,
+                :repo_owner_id,
+                :type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -564,7 +584,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :default_branch, :name, :owner, :owner_type, :path, :private, :repo_uuid, :slug, :type,
+    attr_reader :default_branch,
+                :name,
+                :owner,
+                :owner_type,
+                :path,
+                :private,
+                :repo_uuid,
+                :slug,
+                :type,
                 :workspace_uuid
 
     def initialize(**attributes)

@@ -12,8 +12,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[label].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label, :value
@@ -42,8 +41,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[label].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label, :value
@@ -96,8 +94,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :id, :type, :name, :description, :payment_method_required, :cost, :details,
-                    :highlighted_details, :effective_date
+        attr_reader :id,
+                    :type,
+                    :name,
+                    :description,
+                    :payment_method_required,
+                    :cost,
+                    :details,
+                    :highlighted_details,
+                    :effective_date
         # @return [Hash{String => Object}] Keys the schema admits beside the declared fields.
         attr_reader :additional_properties
 
@@ -171,8 +176,7 @@ module OctridevVercel
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[email].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :email, :name
@@ -281,8 +285,7 @@ module OctridevVercel
           client_id: 'client_id'
         }.freeze
         REQUIRED_FIELDS = %i[client_secret].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :client_secret, :client_id
@@ -347,8 +350,7 @@ module OctridevVercel
           client_id: 'client_id'
         }.freeze
         REQUIRED_FIELDS = %i[token client_secret].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :token, :client_secret, :client_id

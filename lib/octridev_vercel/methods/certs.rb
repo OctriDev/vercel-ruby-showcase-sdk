@@ -80,6 +80,7 @@ module OctridevVercel
 
       class GetCertsResponse
         include ::Enumerable
+
         FIELDS = {
           certs: 'certs',
           pagination: 'pagination'
@@ -129,8 +130,7 @@ module OctridevVercel
           cns: 'cns'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The common names the cert should be issued for
@@ -198,8 +198,7 @@ module OctridevVercel
           skip_validation: 'skipValidation'
         }.freeze
         REQUIRED_FIELDS = %i[ca key cert].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The certificate authority

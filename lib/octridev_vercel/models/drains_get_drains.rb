@@ -56,9 +56,9 @@ module OctridevVercel
     DISABLED_BY_OWNER = 'disabled-by-owner'
     FEATURE_NOT_AVAILABLE = 'feature-not-available'
     LIMITS_EXCEEDED = 'limits-exceeded'
-    VALUES = [
-      'account-plan-downgrade', 'disabled-by-admin', 'disabled-by-owner', 'feature-not-available',
-      'limits-exceeded'
+    VALUES = %w[
+      account-plan-downgrade disabled-by-admin disabled-by-owner feature-not-available
+      limits-exceeded
     ].freeze
     def self.from_value(value)
       value
@@ -68,7 +68,7 @@ module OctridevVercel
   module GetDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -91,7 +91,7 @@ module OctridevVercel
     LAMBDA = 'lambda'
     REDIRECT = 'redirect'
     STATIC = 'static'
-    VALUES = ['build', 'edge', 'external', 'firewall', 'lambda', 'redirect', 'static'].freeze
+    VALUES = %w[build edge external firewall lambda redirect static].freeze
     def self.from_value(value)
       value
     end
@@ -150,7 +150,7 @@ module OctridevVercel
   module GetDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy
     DRAIN = 'drain'
     INTEGRATION = 'integration'
-    VALUES = ['drain', 'integration'].freeze
+    VALUES = %w[drain integration].freeze
     def self.from_value(value)
       value
     end
@@ -173,7 +173,7 @@ module OctridevVercel
   module GetDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy
     DRAIN = 'drain'
     INTEGRATION = 'integration'
-    VALUES = ['drain', 'integration'].freeze
+    VALUES = %w[drain integration].freeze
     def self.from_value(value)
       value
     end
@@ -182,7 +182,7 @@ module OctridevVercel
   module GetDrainResponseWithIntegrationConfigurationUriSamplingItemEnv
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -236,7 +236,7 @@ module OctridevVercel
     DISABLED = 'disabled'
     ENABLED = 'enabled'
     ERRORED = 'errored'
-    VALUES = ['disabled', 'enabled', 'errored'].freeze
+    VALUES = %w[disabled enabled errored].freeze
     def self.from_value(value)
       value
     end
@@ -322,8 +322,7 @@ module OctridevVercel
       traces: 'traces'
     }.freeze
     REQUIRED_FIELDS = %i[traces].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :traces
@@ -489,8 +488,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :compression, :encoding, :endpoint, :file_structure, :object_acl, :region, :role_arn,
-                :server_side_encryption, :type
+    attr_reader :compression,
+                :encoding,
+                :endpoint,
+                :file_structure,
+                :object_acl,
+                :region,
+                :role_arn,
+                :server_side_encryption,
+                :type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -557,6 +563,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -571,7 +578,7 @@ module OctridevVercel
   module GetDrainsResponseDrainsItemDeliveryHttpCompression
     GZIP = 'gzip'
     NONE = 'none'
-    VALUES = ['gzip', 'none'].freeze
+    VALUES = %w[gzip none].freeze
     def self.from_value(value)
       value
     end
@@ -580,7 +587,7 @@ module OctridevVercel
   module GetDrainsResponseDrainsItemDeliveryHttpEncoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -611,7 +618,7 @@ module OctridevVercel
   module GetDrainsResponseDrainsItemDeliveryOtlphttpEncoding
     JSON = 'json'
     PROTO = 'proto'
-    VALUES = ['json', 'proto'].freeze
+    VALUES = %w[json proto].freeze
     def self.from_value(value)
       value
     end
@@ -664,7 +671,7 @@ module OctridevVercel
   module GetDrainsResponseDrainsItemDeliveryS3Encoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -686,9 +693,9 @@ module OctridevVercel
     PRIVATE = 'private'
     PUBLIC_READ = 'public-read'
     PUBLIC_READ_WRITE = 'public-read-write'
-    VALUES = [
-      'authenticated-read', 'aws-exec-read', 'bucket-owner-full-control', 'bucket-owner-read',
-      'private', 'public-read', 'public-read-write'
+    VALUES = %w[
+      authenticated-read aws-exec-read bucket-owner-full-control bucket-owner-read
+      private public-read public-read-write
     ].freeze
     def self.from_value(value)
       value

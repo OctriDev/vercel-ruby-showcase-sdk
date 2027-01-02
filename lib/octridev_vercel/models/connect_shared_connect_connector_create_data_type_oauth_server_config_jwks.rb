@@ -211,8 +211,7 @@ module OctridevVercel
       scopes: 'scopes'
     }.freeze
     REQUIRED_FIELDS = %i[enabled].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether this OAuth grant is enabled.
@@ -245,8 +244,7 @@ module OctridevVercel
       enabled: 'enabled'
     }.freeze
     REQUIRED_FIELDS = %i[enabled].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether this OAuth grant is enabled.
@@ -277,8 +275,7 @@ module OctridevVercel
       scopes: 'scopes'
     }.freeze
     REQUIRED_FIELDS = %i[enabled].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether this OAuth grant is enabled.
@@ -312,8 +309,7 @@ module OctridevVercel
       id_token: 'idToken'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] ID token claim names that Connect can expose.
@@ -350,8 +346,7 @@ module OctridevVercel
       use_client_credentials: 'useClientCredentials'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Whether JWT bearer grants are enabled.
@@ -398,8 +393,7 @@ module OctridevVercel
       claims: 'claims'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] OAuth client assertion type. Defaults to
@@ -556,8 +550,7 @@ module OctridevVercel
       expires_at: 'expiresAt'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Optional scope associated with the API key value.

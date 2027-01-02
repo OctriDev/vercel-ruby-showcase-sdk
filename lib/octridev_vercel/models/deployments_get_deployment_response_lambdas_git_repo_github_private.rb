@@ -30,7 +30,7 @@ module OctridevVercel
   module GetDeploymentResponseLambdasGitRepoBitbucketOwnerType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -62,7 +62,7 @@ module OctridevVercel
   module GetDeploymentResponseLambdasGitRepoVercelOwnerType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -94,7 +94,7 @@ module OctridevVercel
   module GetDeploymentResponseLambdasGitRepoCursorOriginOwnerType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -278,7 +278,7 @@ module OctridevVercel
   module GetDeploymentResponseLambdasImagesContentDispositionType
     ATTACHMENT = 'attachment'
     INLINE = 'inline'
-    VALUES = ['attachment', 'inline'].freeze
+    VALUES = %w[attachment inline].freeze
     def self.from_value(value)
       value
     end
@@ -305,7 +305,7 @@ module OctridevVercel
   module GetDeploymentResponseLambdasImagesRemotePatternsItemProtocol
     HTTP = 'http'
     HTTPS = 'https'
-    VALUES = ['http', 'https'].freeze
+    VALUES = %w[http https].freeze
     def self.from_value(value)
       value
     end
@@ -317,7 +317,7 @@ module OctridevVercel
     READY = 'ready'
     SKIPPED = 'skipped'
     TIMEOUT = 'timeout'
-    VALUES = ['error', 'pending', 'ready', 'skipped', 'timeout'].freeze
+    VALUES = %w[error pending ready skipped timeout].freeze
     def self.from_value(value)
       value
     end
@@ -364,7 +364,7 @@ module OctridevVercel
     ERROR = 'ERROR'
     INITIALIZING = 'INITIALIZING'
     READY = 'READY'
-    VALUES = ['BUILDING', 'ERROR', 'INITIALIZING', 'READY'].freeze
+    VALUES = %w[BUILDING ERROR INITIALIZING READY].freeze
     def self.from_value(value)
       value
     end
@@ -374,7 +374,7 @@ module OctridevVercel
     COMPLETE = 'COMPLETE'
     PENDING = 'PENDING'
     TIMEOUT = 'TIMEOUT'
-    VALUES = ['COMPLETE', 'PENDING', 'TIMEOUT'].freeze
+    VALUES = %w[COMPLETE PENDING TIMEOUT].freeze
     def self.from_value(value)
       value
     end
@@ -400,7 +400,7 @@ module OctridevVercel
     NO_CONFIG = 'no_config'
     SUCCESS = 'success'
     WAITING_ON_BUILD = 'waiting_on_build'
-    VALUES = ['no_config', 'success', 'waiting_on_build'].freeze
+    VALUES = %w[no_config success waiting_on_build].freeze
     def self.from_value(value)
       value
     end
@@ -435,7 +435,7 @@ module OctridevVercel
     ENTERPRISE = 'enterprise'
     HOBBY = 'hobby'
     PRO = 'pro'
-    VALUES = ['enterprise', 'hobby', 'pro'].freeze
+    VALUES = %w[enterprise hobby pro].freeze
     def self.from_value(value)
       value
     end
@@ -444,7 +444,7 @@ module OctridevVercel
   module GetDeploymentResponseLambdasPlatformOriginType
     ID = 'id'
     URL = 'url'
-    VALUES = ['id', 'url'].freeze
+    VALUES = %w[id url].freeze
     def self.from_value(value)
       value
     end
@@ -543,16 +543,16 @@ module OctridevVercel
     VUEPRESS = 'vuepress'
     XMCP = 'xmcp'
     ZOLA = 'zola'
-    VALUES = [
-      'actix-web', 'angular', 'ash', 'astro', 'axum', 'blitzjs', 'brunch', 'bun', 'container',
-      'create-react-app', 'django', 'docusaurus', 'docusaurus-2', 'dojo', 'eleventy', 'elysia',
-      'ember', 'eve', 'express', 'factory-eve', 'fastapi', 'fasthtml', 'fastify', 'flask', 'gatsby',
-      'go', 'gridsome', 'h3', 'hexo', 'hono', 'hugo', 'hydrogen', 'ionic-angular', 'ionic-react',
-      'jekyll', 'koa', 'mastra', 'middleman', 'nestjs', 'nextjs', 'nitro', 'node', 'nuxtjs', 'parcel',
-      'polymer', 'preact', 'python', 'react-router', 'redwoodjs', 'remix', 'ruby', 'rust', 'saber',
-      'sanity', 'sanity-v2', 'sapper', 'scully', 'services', 'solidstart', 'solidstart-1', 'stencil',
-      'storybook', 'svelte', 'sveltekit', 'sveltekit-1', 'tanstack-start', 'tanstack-start-lovable',
-      'umijs', 'vite', 'vitepress', 'vue', 'vuepress', 'xmcp', 'zola'
+    VALUES = %w[
+      actix-web angular ash astro axum blitzjs brunch bun container
+      create-react-app django docusaurus docusaurus-2 dojo eleventy elysia
+      ember eve express factory-eve fastapi fasthtml fastify flask gatsby
+      go gridsome h3 hexo hono hugo hydrogen ionic-angular ionic-react
+      jekyll koa mastra middleman nestjs nextjs nitro node nuxtjs parcel
+      polymer preact python react-router redwoodjs remix ruby rust saber
+      sanity sanity-v2 sapper scully services solidstart solidstart-1 stencil
+      storybook svelte sveltekit sveltekit-1 tanstack-start tanstack-start-lovable
+      umijs vite vitepress vue vuepress xmcp zola
     ].freeze
     def self.from_value(value)
       value
@@ -610,7 +610,7 @@ module OctridevVercel
     INITIALIZING = 'INITIALIZING'
     QUEUED = 'QUEUED'
     READY = 'READY'
-    VALUES = ['BLOCKED', 'BUILDING', 'CANCELED', 'ERROR', 'INITIALIZING', 'QUEUED', 'READY'].freeze
+    VALUES = %w[BLOCKED BUILDING CANCELED ERROR INITIALIZING QUEUED READY].freeze
     def self.from_value(value)
       value
     end
@@ -620,7 +620,7 @@ module OctridevVercel
     PROMOTED = 'PROMOTED'
     ROLLING = 'ROLLING'
     STAGED = 'STAGED'
-    VALUES = ['PROMOTED', 'ROLLING', 'STAGED'].freeze
+    VALUES = %w[PROMOTED ROLLING STAGED].freeze
     def self.from_value(value)
       value
     end
@@ -631,7 +631,7 @@ module OctridevVercel
     ENHANCED = 'enhanced'
     NONE = 'none'
     STANDARD = 'standard'
-    VALUES = ['basic', 'enhanced', 'none', 'standard'].freeze
+    VALUES = %w[basic enhanced none standard].freeze
     def self.from_value(value)
       value
     end
@@ -640,7 +640,7 @@ module OctridevVercel
   module GetDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionType
     ELASTIC = 'elastic'
     FIXED = 'fixed'
-    VALUES = ['elastic', 'fixed'].freeze
+    VALUES = %w[elastic fixed].freeze
     def self.from_value(value)
       value
     end
@@ -651,7 +651,7 @@ module OctridevVercel
     ENHANCED = 'enhanced'
     STANDARD = 'standard'
     TURBO = 'turbo'
-    VALUES = ['basic', 'enhanced', 'standard', 'turbo'].freeze
+    VALUES = %w[basic enhanced standard turbo].freeze
     def self.from_value(value)
       value
     end

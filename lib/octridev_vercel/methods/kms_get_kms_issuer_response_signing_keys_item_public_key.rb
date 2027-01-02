@@ -17,8 +17,7 @@ module OctridevVercel
           x5t_s256: 'x5t#S256'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :alg, :key_ops, :kid, :kty, :use
@@ -78,8 +77,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :activate_at, :algorithm, :created_at, :issuer_id, :public_key,
-                    :public_key_fingerprint, :revoke_at, :status, :updated_at
+        attr_reader :activate_at,
+                    :algorithm,
+                    :created_at,
+                    :issuer_id,
+                    :public_key,
+                    :public_key_fingerprint,
+                    :revoke_at,
+                    :status,
+                    :updated_at
         # @return [String] When the key became the active signer. Present for active
         #   and revoking keys (and absent for pending keys and rows predating this
         #   field).
@@ -151,8 +157,17 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :algorithm, :claims_schema, :created_at, :id, :managed_by, :name, :origin,
-                    :owner_id, :policies, :signing_keys, :updated_at
+        attr_reader :algorithm,
+                    :claims_schema,
+                    :created_at,
+                    :id,
+                    :managed_by,
+                    :name,
+                    :origin,
+                    :owner_id,
+                    :policies,
+                    :signing_keys,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -178,8 +193,7 @@ module OctridevVercel
           claims_schema: 'claimsSchema'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[claims_schema].freeze
 
         # @return [String] The name of the issuer.
@@ -218,8 +232,7 @@ module OctridevVercel
           x5t_s256: 'x5t#S256'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :alg, :key_ops, :kid, :kty, :use
@@ -279,8 +292,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :activate_at, :algorithm, :created_at, :issuer_id, :public_key,
-                    :public_key_fingerprint, :revoke_at, :status, :updated_at
+        attr_reader :activate_at,
+                    :algorithm,
+                    :created_at,
+                    :issuer_id,
+                    :public_key,
+                    :public_key_fingerprint,
+                    :revoke_at,
+                    :status,
+                    :updated_at
         # @return [String] When the key became the active signer. Present for active
         #   and revoking keys (and absent for pending keys and rows predating this
         #   field).
@@ -352,8 +372,17 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :algorithm, :claims_schema, :created_at, :id, :managed_by, :name, :origin,
-                    :owner_id, :policies, :signing_keys, :updated_at
+        attr_reader :algorithm,
+                    :claims_schema,
+                    :created_at,
+                    :id,
+                    :managed_by,
+                    :name,
+                    :origin,
+                    :owner_id,
+                    :policies,
+                    :signing_keys,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -423,8 +452,7 @@ module OctridevVercel
           token_claims: 'tokenClaims'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[token_claims].freeze
 
         # @return [Array_of_String] The environments for the project grant policy.
@@ -457,7 +485,7 @@ module OctridevVercel
       module UpdateKmsIssuerResponseOrigin
         EXTERNAL = 'external'
         VERCEL = 'vercel'
-        VALUES = ['external', 'vercel'].freeze
+        VALUES = %w[external vercel].freeze
         def self.from_value(value)
           value
         end
@@ -473,8 +501,8 @@ module OctridevVercel
         RS256 = 'RS256'
         RS384 = 'RS384'
         RS512 = 'RS512'
-        VALUES = [
-          'ES256', 'ES384', 'ES512', 'PS256', 'PS384', 'PS512', 'RS256', 'RS384', 'RS512'
+        VALUES = %w[
+          ES256 ES384 ES512 PS256 PS384 PS512 RS256 RS384 RS512
         ].freeze
         def self.from_value(value)
           value
@@ -484,7 +512,7 @@ module OctridevVercel
       module CreateKmsSigningKeyActivation
         AUTOMATIC = 'automatic'
         MANUAL = 'manual'
-        VALUES = ['automatic', 'manual'].freeze
+        VALUES = %w[automatic manual].freeze
         def self.from_value(value)
           value
         end
@@ -500,8 +528,8 @@ module OctridevVercel
         RS256 = 'RS256'
         RS384 = 'RS384'
         RS512 = 'RS512'
-        VALUES = [
-          'ES256', 'ES384', 'ES512', 'PS256', 'PS384', 'PS512', 'RS256', 'RS384', 'RS512'
+        VALUES = %w[
+          ES256 ES384 ES512 PS256 PS384 PS512 RS256 RS384 RS512
         ].freeze
         def self.from_value(value)
           value
@@ -520,7 +548,7 @@ module OctridevVercel
         ACTIVE = 'active'
         PENDING = 'pending'
         REVOKING = 'revoking'
-        VALUES = ['active', 'pending', 'revoking'].freeze
+        VALUES = %w[active pending revoking].freeze
         def self.from_value(value)
           value
         end
@@ -529,7 +557,7 @@ module OctridevVercel
       module RevokeKmsSigningKeyResponseOrigin
         EXTERNAL = 'external'
         VERCEL = 'vercel'
-        VALUES = ['external', 'vercel'].freeze
+        VALUES = %w[external vercel].freeze
         def self.from_value(value)
           value
         end
@@ -545,8 +573,8 @@ module OctridevVercel
         RS256 = 'RS256'
         RS384 = 'RS384'
         RS512 = 'RS512'
-        VALUES = [
-          'ES256', 'ES384', 'ES512', 'PS256', 'PS384', 'PS512', 'RS256', 'RS384', 'RS512'
+        VALUES = %w[
+          ES256 ES384 ES512 PS256 PS384 PS512 RS256 RS384 RS512
         ].freeze
         def self.from_value(value)
           value
@@ -557,7 +585,7 @@ module OctridevVercel
         ACTIVE = 'active'
         PENDING = 'pending'
         REVOKING = 'revoking'
-        VALUES = ['active', 'pending', 'revoking'].freeze
+        VALUES = %w[active pending revoking].freeze
         def self.from_value(value)
           value
         end

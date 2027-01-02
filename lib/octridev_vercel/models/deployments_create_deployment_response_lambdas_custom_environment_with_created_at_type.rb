@@ -8,7 +8,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -25,7 +25,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasFunctionsValueArchitecture
     ARM64 = 'arm64'
     X86_64 = 'x86_64'
-    VALUES = ['arm64', 'x86_64'].freeze
+    VALUES = %w[arm64 x86_64].freeze
     def self.from_value(value)
       value
     end
@@ -93,7 +93,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasGitRepoGitlabOwnerType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -125,7 +125,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasGitRepoGithubOwnerType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -157,7 +157,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasGitRepoBitbucketOwnerType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -189,7 +189,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasGitRepoVercelOwnerType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -221,7 +221,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasGitRepoCursorOriginOwnerType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -405,7 +405,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasImagesContentDispositionType
     ATTACHMENT = 'attachment'
     INLINE = 'inline'
-    VALUES = ['attachment', 'inline'].freeze
+    VALUES = %w[attachment inline].freeze
     def self.from_value(value)
       value
     end
@@ -432,7 +432,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasImagesRemotePatternsItemProtocol
     HTTP = 'http'
     HTTPS = 'https'
-    VALUES = ['http', 'https'].freeze
+    VALUES = %w[http https].freeze
     def self.from_value(value)
       value
     end
@@ -444,7 +444,7 @@ module OctridevVercel
     READY = 'ready'
     SKIPPED = 'skipped'
     TIMEOUT = 'timeout'
-    VALUES = ['error', 'pending', 'ready', 'skipped', 'timeout'].freeze
+    VALUES = %w[error pending ready skipped timeout].freeze
     def self.from_value(value)
       value
     end
@@ -491,7 +491,7 @@ module OctridevVercel
     ERROR = 'ERROR'
     INITIALIZING = 'INITIALIZING'
     READY = 'READY'
-    VALUES = ['BUILDING', 'ERROR', 'INITIALIZING', 'READY'].freeze
+    VALUES = %w[BUILDING ERROR INITIALIZING READY].freeze
     def self.from_value(value)
       value
     end
@@ -501,7 +501,7 @@ module OctridevVercel
     COMPLETE = 'COMPLETE'
     PENDING = 'PENDING'
     TIMEOUT = 'TIMEOUT'
-    VALUES = ['COMPLETE', 'PENDING', 'TIMEOUT'].freeze
+    VALUES = %w[COMPLETE PENDING TIMEOUT].freeze
     def self.from_value(value)
       value
     end
@@ -527,7 +527,7 @@ module OctridevVercel
     NO_CONFIG = 'no_config'
     SUCCESS = 'success'
     WAITING_ON_BUILD = 'waiting_on_build'
-    VALUES = ['no_config', 'success', 'waiting_on_build'].freeze
+    VALUES = %w[no_config success waiting_on_build].freeze
     def self.from_value(value)
       value
     end
@@ -562,7 +562,7 @@ module OctridevVercel
     ENTERPRISE = 'enterprise'
     HOBBY = 'hobby'
     PRO = 'pro'
-    VALUES = ['enterprise', 'hobby', 'pro'].freeze
+    VALUES = %w[enterprise hobby pro].freeze
     def self.from_value(value)
       value
     end
@@ -571,7 +571,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasPlatformOriginType
     ID = 'id'
     URL = 'url'
-    VALUES = ['id', 'url'].freeze
+    VALUES = %w[id url].freeze
     def self.from_value(value)
       value
     end

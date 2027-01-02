@@ -101,7 +101,7 @@ module OctridevVercel
   module GetMicrofrontendsInGroupResponseProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
     BITBUCKET = 'bitbucket'
     GITHUB = 'github'
-    VALUES = ['bitbucket', 'github'].freeze
+    VALUES = %w[bitbucket github].freeze
     def self.from_value(value)
       value
     end
@@ -121,8 +121,7 @@ module OctridevVercel
       previous_value: 'previousValue'
     }.freeze
     REQUIRED_FIELDS = %i[current_value previous_value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :current_value, :previous_value
@@ -152,7 +151,8 @@ module OctridevVercel
       if [true, false].include?(hash)
         return GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValuePreset.from_value(hash)
       end
-      return GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObject.from_hash(hash)
+
+      GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObject.from_hash(hash)
     end
   end
 

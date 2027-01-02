@@ -18,8 +18,7 @@ module OctridevVercel
           expiration_days_production: 'expirationDaysProduction'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Float] Minimum number of production deployments to keep for this
@@ -314,9 +313,23 @@ module OctridevVercel
           internal_content_hint updated_by
         ].freeze
 
-        attr_reader :comment, :configuration_id, :content_hint, :created_at, :created_by,
-                    :custom_environment_ids, :decrypted, :edge_config_id, :edge_config_token_id,
-                    :git_branch, :id, :key, :target, :type, :updated_at, :updated_by, :value,
+        attr_reader :comment,
+                    :configuration_id,
+                    :content_hint,
+                    :created_at,
+                    :created_by,
+                    :custom_environment_ids,
+                    :decrypted,
+                    :edge_config_id,
+                    :edge_config_token_id,
+                    :git_branch,
+                    :id,
+                    :key,
+                    :target,
+                    :type,
+                    :updated_at,
+                    :updated_by,
+                    :value,
                     :vsm_value
         # @return [DeleteProjectAvatarResponseEnvItemInternalContentHint] Similar to
         #   `contentHints`, but should not be exposed to the user.

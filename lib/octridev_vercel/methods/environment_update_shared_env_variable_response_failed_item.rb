@@ -199,8 +199,7 @@ module OctridevVercel
           ids: 'ids'
         }.freeze
         REQUIRED_FIELDS = %i[ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] IDs of the Shared Environment Variables to delete
@@ -239,12 +238,20 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[code message].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :action, :code, :env_var_id, :env_var_key, :git_branch, :key, :link, :message,
-                    :project, :target, :value
+        attr_reader :action,
+                    :code,
+                    :env_var_id,
+                    :env_var_key,
+                    :git_branch,
+                    :key,
+                    :link,
+                    :message,
+                    :project,
+                    :target,
+                    :value
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -451,8 +458,7 @@ module OctridevVercel
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = %i[id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :id

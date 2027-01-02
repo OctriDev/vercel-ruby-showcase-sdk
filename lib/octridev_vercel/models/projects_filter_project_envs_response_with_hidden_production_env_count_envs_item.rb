@@ -52,10 +52,25 @@ module OctridevVercel
       configuration_id content_hint created_by edge_config_id edge_config_token_id updated_by
     ].freeze
 
-    attr_reader :comment, :configuration_id, :content_hint, :created_at, :created_by,
-                :custom_environment_ids, :decrypted, :edge_config_id, :edge_config_token_id,
-                :git_branch, :id, :key, :security_issues, :system, :target, :type, :updated_at,
-                :updated_by, :value
+    attr_reader :comment,
+                :configuration_id,
+                :content_hint,
+                :created_at,
+                :created_by,
+                :custom_environment_ids,
+                :decrypted,
+                :edge_config_id,
+                :edge_config_token_id,
+                :git_branch,
+                :id,
+                :key,
+                :security_issues,
+                :system,
+                :target,
+                :type,
+                :updated_at,
+                :updated_by,
+                :value
     # @return [String] This is used to identify variables that have been migrated
     #   from type secret to sensitive.
     attr_reader :sunset_secret_id
@@ -382,7 +397,7 @@ module OctridevVercel
   module FilterProjectEnvsResponseWithKeySecurityIssuesItem
     FLAGS_SECRET_NEEDS_SPLIT = 'flags-secret-needs-split'
     READABLE_SECRET = 'readable-secret'
-    VALUES = ['flags-secret-needs-split', 'readable-secret'].freeze
+    VALUES = %w[flags-secret-needs-split readable-secret].freeze
     def self.from_value(value)
       value
     end
@@ -401,7 +416,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -411,7 +426,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -423,7 +438,7 @@ module OctridevVercel
     SECRET = 'secret'
     SENSITIVE = 'sensitive'
     SYSTEM = 'system'
-    VALUES = ['encrypted', 'plain', 'secret', 'sensitive', 'system'].freeze
+    VALUES = %w[encrypted plain secret sensitive system].freeze
     def self.from_value(value)
       value
     end
@@ -432,7 +447,7 @@ module OctridevVercel
   module FilterProjectEnvsResponseWithKeyVisibility
     CONFIG = 'config'
     SECRET = 'secret'
-    VALUES = ['config', 'secret'].freeze
+    VALUES = %w[config secret].freeze
     def self.from_value(value)
       value
     end
@@ -688,7 +703,7 @@ module OctridevVercel
   module FilterProjectEnvsResponseWithPaginationEnvsItemSecurityIssuesItem
     FLAGS_SECRET_NEEDS_SPLIT = 'flags-secret-needs-split'
     READABLE_SECRET = 'readable-secret'
-    VALUES = ['flags-secret-needs-split', 'readable-secret'].freeze
+    VALUES = %w[flags-secret-needs-split readable-secret].freeze
     def self.from_value(value)
       value
     end
@@ -707,7 +722,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -717,7 +732,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -729,7 +744,7 @@ module OctridevVercel
     SECRET = 'secret'
     SENSITIVE = 'sensitive'
     SYSTEM = 'system'
-    VALUES = ['encrypted', 'plain', 'secret', 'sensitive', 'system'].freeze
+    VALUES = %w[encrypted plain secret sensitive system].freeze
     def self.from_value(value)
       value
     end
@@ -738,7 +753,7 @@ module OctridevVercel
   module FilterProjectEnvsResponseWithPaginationEnvsItemVisibility
     CONFIG = 'config'
     SECRET = 'secret'
-    VALUES = ['config', 'secret'].freeze
+    VALUES = %w[config secret].freeze
     def self.from_value(value)
       value
     end

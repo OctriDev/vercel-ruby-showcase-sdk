@@ -93,10 +93,10 @@ module OctridevVercel
     SNOWFLAKE = 'snowflake'
     SNOWFLAKE_WIF = 'snowflake-wif'
     STRIPE_API_KEY = 'stripe-api-key'
-    VALUES = [
-      'api-key', 'aws-alpha', 'custom', 'discord', 'github', 'linear', 'linq', 'microsoft-entra',
-      'microsoft-teams', 'oauth', 'photon', 'salesforce', 'sendblue', 'slack', 'snowflake',
-      'snowflake-wif', 'stripe-api-key'
+    VALUES = %w[
+      api-key aws-alpha custom discord github linear linq microsoft-entra
+      microsoft-teams oauth photon salesforce sendblue slack snowflake
+      snowflake-wif stripe-api-key
     ].freeze
     def self.from_value(value)
       value
@@ -188,7 +188,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -245,6 +245,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -324,7 +325,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -381,6 +382,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -423,6 +425,7 @@ module OctridevVercel
   # Page of connectors.
   class ConnectConnectorList
     include ::Enumerable
+
     FIELDS = {
       connectors: 'connectors',
       pagination: 'pagination'
@@ -469,6 +472,7 @@ module OctridevVercel
   # Page of projects connected to a connector.
   class ConnectConnectorProjectConnectionList
     include ::Enumerable
+
     FIELDS = {
       pagination: 'pagination',
       projects: 'projects'

@@ -59,7 +59,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :external_resource_id, :integration_configuration_id, :integration_id, :kind,
+    attr_reader :external_resource_id,
+                :integration_configuration_id,
+                :integration_id,
+                :kind,
                 :resource_id
 
     def initialize(**attributes)
@@ -88,6 +91,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['kind']]&.call
       return type.from_hash(hash) if type
 
@@ -190,7 +194,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :external_resource_id, :integration_configuration_id, :integration_id, :kind,
+    attr_reader :external_resource_id,
+                :integration_configuration_id,
+                :integration_id,
+                :kind,
                 :resource_id
 
     def initialize(**attributes)
@@ -219,6 +226,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['kind']]&.call
       return type.from_hash(hash) if type
 

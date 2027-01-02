@@ -254,17 +254,63 @@ module OctridevVercel
       git_repo inspector_url monorepo_manager routes target
     ].freeze
 
-    attr_reader :alias_assigned_at, :alias_final, :alias_warning, :always_refuse_to_build, :atproto,
-                :automatic_aliases, :booted_at, :build, :build_artifact_urls, :build_error_at,
-                :building_at, :builds, :build_skipped, :canceled_at, :checks, :checks_conclusion,
-                :checks_state, :connect_builds_enabled, :connect_configuration_id, :created_in, :crons,
-                :custom_environment, :duration, :env, :error_code, :error_link, :error_message,
-                :error_step, :flags, :functions, :git_repo, :git_source, :images, :init_ready_at,
-                :inspector_url, :integrations, :is_first_branch_deployment,
-                :is_in_concurrent_builds_queue, :is_in_system_builds_queue, :lambdas, :meta,
-                :microfrontends, :monorepo_manager, :oidc_token_claims, :oom_report,
-                :origin_cache_region, :owner_id, :plan, :prebuilt, :project_id, :project_settings,
-                :ready, :ready_state_reason, :resource_config, :routes, :status, :tty_build_logs,
+    attr_reader :alias_assigned_at,
+                :alias_final,
+                :alias_warning,
+                :always_refuse_to_build,
+                :atproto,
+                :automatic_aliases,
+                :booted_at,
+                :build,
+                :build_artifact_urls,
+                :build_error_at,
+                :building_at,
+                :builds,
+                :build_skipped,
+                :canceled_at,
+                :checks,
+                :checks_conclusion,
+                :checks_state,
+                :connect_builds_enabled,
+                :connect_configuration_id,
+                :created_in,
+                :crons,
+                :custom_environment,
+                :duration,
+                :env,
+                :error_code,
+                :error_link,
+                :error_message,
+                :error_step,
+                :flags,
+                :functions,
+                :git_repo,
+                :git_source,
+                :images,
+                :init_ready_at,
+                :inspector_url,
+                :integrations,
+                :is_first_branch_deployment,
+                :is_in_concurrent_builds_queue,
+                :is_in_system_builds_queue,
+                :lambdas,
+                :meta,
+                :microfrontends,
+                :monorepo_manager,
+                :oidc_token_claims,
+                :oom_report,
+                :origin_cache_region,
+                :owner_id,
+                :plan,
+                :prebuilt,
+                :project_id,
+                :project_settings,
+                :ready,
+                :ready_state_reason,
+                :resource_config,
+                :routes,
+                :status,
+                :tty_build_logs,
                 :type
     # @return [Array_of_String] A list of all the aliases (default aliases,
     #   staging aliases and production aliases) that were assigned upon deployment
@@ -435,7 +481,7 @@ module OctridevVercel
     INITIALIZING = 'INITIALIZING'
     QUEUED = 'QUEUED'
     READY = 'READY'
-    VALUES = ['BLOCKED', 'BUILDING', 'CANCELED', 'ERROR', 'INITIALIZING', 'QUEUED', 'READY'].freeze
+    VALUES = %w[BLOCKED BUILDING CANCELED ERROR INITIALIZING QUEUED READY].freeze
     def self.from_value(value)
       value
     end
@@ -444,7 +490,7 @@ module OctridevVercel
   module CreateDeploymentResponseWithoutBootedAtTarget
     PRODUCTION = 'production'
     STAGING = 'staging'
-    VALUES = ['production', 'staging'].freeze
+    VALUES = %w[production staging].freeze
     def self.from_value(value)
       value
     end
@@ -498,7 +544,7 @@ module OctridevVercel
     COMMIT = 'commit'
     IDENTITY = 'identity'
     SYNC = 'sync'
-    VALUES = ['account', 'commit', 'identity', 'sync'].freeze
+    VALUES = %w[account commit identity sync].freeze
     def self.from_value(value)
       value
     end
@@ -535,7 +581,7 @@ module OctridevVercel
     FAILED = 'failed'
     PENDING = 'pending'
     SUCCEEDED = 'succeeded'
-    VALUES = ['failed', 'pending', 'succeeded'].freeze
+    VALUES = %w[failed pending succeeded].freeze
     def self.from_value(value)
       value
     end
@@ -546,7 +592,7 @@ module OctridevVercel
     FAILED = 'failed'
     SKIPPED = 'skipped'
     SUCCEEDED = 'succeeded'
-    VALUES = ['canceled', 'failed', 'skipped', 'succeeded'].freeze
+    VALUES = %w[canceled failed skipped succeeded].freeze
     def self.from_value(value)
       value
     end
@@ -556,7 +602,7 @@ module OctridevVercel
     COMPLETED = 'completed'
     REGISTERED = 'registered'
     RUNNING = 'running'
-    VALUES = ['completed', 'registered', 'running'].freeze
+    VALUES = %w[completed registered running].freeze
     def self.from_value(value)
       value
     end
@@ -567,7 +613,7 @@ module OctridevVercel
     PERFORMANCE_XL = 'performance_xl'
     STANDARD = 'standard'
     STANDARD_LEGACY = 'standard_legacy'
-    VALUES = ['performance', 'performance_xl', 'standard', 'standard_legacy'].freeze
+    VALUES = %w[performance performance_xl standard standard_legacy].freeze
     def self.from_value(value)
       value
     end
@@ -576,7 +622,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasConfigFunctionType
     FLUID = 'fluid'
     STANDARD = 'standard'
-    VALUES = ['fluid', 'standard'].freeze
+    VALUES = %w[fluid standard].freeze
     def self.from_value(value)
       value
     end
@@ -596,7 +642,7 @@ module OctridevVercel
     ENHANCED = 'enhanced'
     STANDARD = 'standard'
     TURBO = 'turbo'
-    VALUES = ['basic', 'enhanced', 'standard', 'turbo'].freeze
+    VALUES = %w[basic enhanced standard turbo].freeze
     def self.from_value(value)
       value
     end
@@ -605,7 +651,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasConfigResourceConfigBuildQueueConfiguration
     SKIP_NAMESPACE_QUEUE = 'SKIP_NAMESPACE_QUEUE'
     WAIT_FOR_NAMESPACE_QUEUE = 'WAIT_FOR_NAMESPACE_QUEUE'
-    VALUES = ['SKIP_NAMESPACE_QUEUE', 'WAIT_FOR_NAMESPACE_QUEUE'].freeze
+    VALUES = %w[SKIP_NAMESPACE_QUEUE WAIT_FOR_NAMESPACE_QUEUE].freeze
     def self.from_value(value)
       value
     end
@@ -615,7 +661,7 @@ module OctridevVercel
     PROJECT_SETTING = 'PROJECT_SETTING'
     SKIP_QUEUE = 'SKIP_QUEUE'
     TEAM_SETTING = 'TEAM_SETTING'
-    VALUES = ['PROJECT_SETTING', 'SKIP_QUEUE', 'TEAM_SETTING'].freeze
+    VALUES = %w[PROJECT_SETTING SKIP_QUEUE TEAM_SETTING].freeze
     def self.from_value(value)
       value
     end
@@ -635,7 +681,7 @@ module OctridevVercel
     INTEGRATION = 'integration'
     SYSTEM = 'system'
     USER = 'user'
-    VALUES = ['app', 'integration', 'system', 'user'].freeze
+    VALUES = %w[app integration system user].freeze
     def self.from_value(value)
       value
     end
@@ -645,7 +691,7 @@ module OctridevVercel
     ENDS_WITH = 'endsWith'
     EQUALS = 'equals'
     STARTS_WITH = 'startsWith'
-    VALUES = ['endsWith', 'equals', 'startsWith'].freeze
+    VALUES = %w[endsWith equals startsWith].freeze
     def self.from_value(value)
       value
     end

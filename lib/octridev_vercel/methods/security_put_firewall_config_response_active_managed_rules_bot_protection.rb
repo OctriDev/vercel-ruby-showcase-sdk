@@ -531,9 +531,20 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :bot_id_enabled, :changes, :conditions, :firewall_enabled, :id, :ips,
-                    :log_headers, :managed_rules, :owner_id, :project_key, :rules, :rulesets,
-                    :updated_at, :version
+        attr_reader :bot_id_enabled,
+                    :changes,
+                    :conditions,
+                    :firewall_enabled,
+                    :id,
+                    :ips,
+                    :log_headers,
+                    :managed_rules,
+                    :owner_id,
+                    :project_key,
+                    :rules,
+                    :rulesets,
+                    :updated_at,
+                    :version
         # @return [PutFirewallConfigResponseActiveCrs] Custom Ruleset
         attr_reader :crs
 

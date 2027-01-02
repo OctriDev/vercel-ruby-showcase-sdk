@@ -13,8 +13,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[domain id name type value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :domain, :id, :name, :type, :value
@@ -77,8 +76,7 @@ module OctridevVercel
       price: 'price'
     }.freeze
     REQUIRED_FIELDS = %i[name price].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :currency, :name, :price
@@ -139,8 +137,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name
@@ -168,8 +165,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name
@@ -237,8 +233,7 @@ module OctridevVercel
       user_id: 'userId'
     }.freeze
     REQUIRED_FIELDS = %i[name owner_name team_id user_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :owner_name, :team_id, :user_id
@@ -267,8 +262,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[domain_id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :domain_id, :name
@@ -300,8 +294,7 @@ module OctridevVercel
       service_type: 'serviceType'
     }.freeze
     REQUIRED_FIELDS = %i[id name nameservers previous_service_type service_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name, :nameservers, :previous_service_type, :service_type
@@ -331,8 +324,7 @@ module OctridevVercel
       prev_custom_nameservers: 'prevCustomNameservers'
     }.freeze
     REQUIRED_FIELDS = %i[custom_nameservers domain prev_custom_nameservers].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[custom_nameservers prev_custom_nameservers].freeze
 
     attr_reader :custom_nameservers, :domain, :prev_custom_nameservers
@@ -360,8 +352,7 @@ module OctridevVercel
       domain: 'domain'
     }.freeze
     REQUIRED_FIELDS = %i[domain].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :domain
@@ -503,8 +494,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[from_id from_name name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[from_id from_name].freeze
 
     attr_reader :from_id, :from_name, :name
@@ -534,8 +524,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[destination_id destination_name name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[destination_id destination_name].freeze
 
     attr_reader :destination_id, :destination_name, :name
@@ -565,8 +554,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[destination_id destination_name name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :destination_id, :destination_name, :name
@@ -629,8 +617,7 @@ module OctridevVercel
       price: 'price'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :currency, :name, :price
@@ -658,8 +645,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name

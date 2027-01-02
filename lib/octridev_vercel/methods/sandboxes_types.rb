@@ -12,8 +12,7 @@ module OctridevVercel
           next_: 'next'
         }.freeze
         REQUIRED_FIELDS = %i[count next_].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[next_].freeze
 
         attr_reader :count, :next_
@@ -38,6 +37,7 @@ module OctridevVercel
 
       class ListNamedSandboxesResponse
         include ::Enumerable
+
         FIELDS = {
           pagination: 'pagination',
           sandboxes: 'sandboxes'
@@ -85,8 +85,7 @@ module OctridevVercel
           memory: 'memory'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The number of virtual CPUs to allocate to the sandbox.
@@ -123,8 +122,7 @@ module OctridevVercel
           delete_evicted: 'deleteEvicted'
         }.freeze
         REQUIRED_FIELDS = %i[count].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[expiration].freeze
 
         # @return [Integer] Number of most recent snapshots to keep.
@@ -337,8 +335,7 @@ module OctridevVercel
           next_: 'next'
         }.freeze
         REQUIRED_FIELDS = %i[count next_].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[next_].freeze
 
         attr_reader :count, :next_
@@ -363,6 +360,7 @@ module OctridevVercel
 
       class ListDrivesResponse
         include ::Enumerable
+
         FIELDS = {
           drives: 'drives',
           pagination: 'pagination'

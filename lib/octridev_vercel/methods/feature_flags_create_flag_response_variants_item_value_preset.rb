@@ -137,7 +137,7 @@ module OctridevVercel
         JSON = 'json'
         NUMBER = 'number'
         STRING = 'string'
-        VALUES = ['boolean', 'json', 'number', 'string'].freeze
+        VALUES = %w[boolean json number string].freeze
         def self.from_value(value)
           value
         end
@@ -552,7 +552,7 @@ module OctridevVercel
         JSON = 'json'
         NUMBER = 'number'
         STRING = 'string'
-        VALUES = ['boolean', 'json', 'number', 'string'].freeze
+        VALUES = %w[boolean json number string].freeze
         def self.from_value(value)
           value
         end

@@ -164,9 +164,9 @@ module OctridevVercel
     FEATURE_NOT_AVAILABLE = 'feature-not-available'
     ORIGINAL_OWNER_LEFT_THE_TEAM = 'original-owner-left-the-team'
     ORIGINAL_OWNER_ROLE_DOWNGRADED = 'original-owner-role-downgraded'
-    VALUES = [
-      'account-plan-downgrade', 'disabled-by-admin', 'disabled-by-owner', 'feature-not-available',
-      'original-owner-left-the-team', 'original-owner-role-downgraded'
+    VALUES = %w[
+      account-plan-downgrade disabled-by-admin disabled-by-owner feature-not-available
+      original-owner-left-the-team original-owner-role-downgraded
     ].freeze
     def self.from_value(value)
       value
@@ -176,7 +176,7 @@ module OctridevVercel
   module GetConfigurationResponseWithNotificationInstallationType
     EXTERNAL = 'external'
     MARKETPLACE = 'marketplace'
-    VALUES = ['external', 'marketplace'].freeze
+    VALUES = %w[external marketplace].freeze
     def self.from_value(value)
       value
     end
@@ -186,7 +186,7 @@ module OctridevVercel
     ERROR = 'error'
     INFO = 'info'
     WARN = 'warn'
-    VALUES = ['error', 'info', 'warn'].freeze
+    VALUES = %w[error info warn].freeze
     def self.from_value(value)
       value
     end
@@ -195,7 +195,7 @@ module OctridevVercel
   module GetConfigurationResponseWithNotificationProjectSelection
     ALL = 'all'
     SELECTED = 'selected'
-    VALUES = ['all', 'selected'].freeze
+    VALUES = %w[all selected].freeze
     def self.from_value(value)
       value
     end
@@ -212,9 +212,9 @@ module OctridevVercel
     ORGANIZATION = 'organization'
     RESOURCE_CLAIMS = 'resource-claims'
     V0 = 'v0'
-    VALUES = [
-      'backoffice', 'cli', 'deploy-button', 'external', 'import-recommended-integrations',
-      'marketplace', 'oauth', 'organization', 'resource-claims', 'v0'
+    VALUES = %w[
+      backoffice cli deploy-button external import-recommended-integrations
+      marketplace oauth organization resource-claims v0
     ].freeze
     def self.from_value(value)
       value
@@ -229,7 +229,7 @@ module OctridevVercel
     RESUMED = 'resumed'
     SUSPENDED = 'suspended'
     UNINSTALLED = 'uninstalled'
-    VALUES = ['error', 'onboarding', 'pending', 'ready', 'resumed', 'suspended', 'uninstalled'].freeze
+    VALUES = %w[error onboarding pending ready resumed suspended uninstalled].freeze
     def self.from_value(value)
       value
     end
@@ -247,7 +247,7 @@ module OctridevVercel
   module GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanScope
     INSTALLATION = 'installation'
     RESOURCE = 'resource'
-    VALUES = ['installation', 'resource'].freeze
+    VALUES = %w[installation resource].freeze
     def self.from_value(value)
       value
     end
@@ -256,7 +256,7 @@ module OctridevVercel
   module GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlanType
     PREPAYMENT = 'prepayment'
     SUBSCRIPTION = 'subscription'
-    VALUES = ['prepayment', 'subscription'].freeze
+    VALUES = %w[prepayment subscription].freeze
     def self.from_value(value)
       value
     end
@@ -305,9 +305,9 @@ module OctridevVercel
     FEATURE_NOT_AVAILABLE = 'feature-not-available'
     ORIGINAL_OWNER_LEFT_THE_TEAM = 'original-owner-left-the-team'
     ORIGINAL_OWNER_ROLE_DOWNGRADED = 'original-owner-role-downgraded'
-    VALUES = [
-      'account-plan-downgrade', 'disabled-by-admin', 'disabled-by-owner', 'feature-not-available',
-      'original-owner-left-the-team', 'original-owner-role-downgraded'
+    VALUES = %w[
+      account-plan-downgrade disabled-by-admin disabled-by-owner feature-not-available
+      original-owner-left-the-team original-owner-role-downgraded
     ].freeze
     def self.from_value(value)
       value
@@ -317,7 +317,7 @@ module OctridevVercel
   module GetConfigurationResponseWithCreatedAtWithoutNotificationInstallationType
     EXTERNAL = 'external'
     MARKETPLACE = 'marketplace'
-    VALUES = ['external', 'marketplace'].freeze
+    VALUES = %w[external marketplace].freeze
     def self.from_value(value)
       value
     end
@@ -334,9 +334,9 @@ module OctridevVercel
     ORGANIZATION = 'organization'
     RESOURCE_CLAIMS = 'resource-claims'
     V0 = 'v0'
-    VALUES = [
-      'backoffice', 'cli', 'deploy-button', 'external', 'import-recommended-integrations',
-      'marketplace', 'oauth', 'organization', 'resource-claims', 'v0'
+    VALUES = %w[
+      backoffice cli deploy-button external import-recommended-integrations
+      marketplace oauth organization resource-claims v0
     ].freeze
     def self.from_value(value)
       value
@@ -351,7 +351,7 @@ module OctridevVercel
     RESUMED = 'resumed'
     SUSPENDED = 'suspended'
     UNINSTALLED = 'uninstalled'
-    VALUES = ['error', 'onboarding', 'pending', 'ready', 'resumed', 'suspended', 'uninstalled'].freeze
+    VALUES = %w[error onboarding pending ready resumed suspended uninstalled].freeze
     def self.from_value(value)
       value
     end
@@ -372,9 +372,9 @@ module OctridevVercel
     FEATURE_NOT_AVAILABLE = 'feature-not-available'
     ORIGINAL_OWNER_LEFT_THE_TEAM = 'original-owner-left-the-team'
     ORIGINAL_OWNER_ROLE_DOWNGRADED = 'original-owner-role-downgraded'
-    VALUES = [
-      'account-plan-downgrade', 'disabled-by-admin', 'disabled-by-owner', 'feature-not-available',
-      'original-owner-left-the-team', 'original-owner-role-downgraded'
+    VALUES = %w[
+      account-plan-downgrade disabled-by-admin disabled-by-owner feature-not-available
+      original-owner-left-the-team original-owner-role-downgraded
     ].freeze
     def self.from_value(value)
       value
@@ -384,7 +384,7 @@ module OctridevVercel
   module GetConfigurationResponseWithOptionalCreatedAtInstallationType
     EXTERNAL = 'external'
     MARKETPLACE = 'marketplace'
-    VALUES = ['external', 'marketplace'].freeze
+    VALUES = %w[external marketplace].freeze
     def self.from_value(value)
       value
     end
@@ -401,9 +401,9 @@ module OctridevVercel
     ORGANIZATION = 'organization'
     RESOURCE_CLAIMS = 'resource-claims'
     V0 = 'v0'
-    VALUES = [
-      'backoffice', 'cli', 'deploy-button', 'external', 'import-recommended-integrations',
-      'marketplace', 'oauth', 'organization', 'resource-claims', 'v0'
+    VALUES = %w[
+      backoffice cli deploy-button external import-recommended-integrations
+      marketplace oauth organization resource-claims v0
     ].freeze
     def self.from_value(value)
       value
@@ -418,7 +418,7 @@ module OctridevVercel
     RESUMED = 'resumed'
     SUSPENDED = 'suspended'
     UNINSTALLED = 'uninstalled'
-    VALUES = ['error', 'onboarding', 'pending', 'ready', 'resumed', 'suspended', 'uninstalled'].freeze
+    VALUES = %w[error onboarding pending ready resumed suspended uninstalled].freeze
     def self.from_value(value)
       value
     end
@@ -436,7 +436,7 @@ module OctridevVercel
     MARKETPLACE = 'marketplace'
     EXTERNAL = 'external'
     PROVISIONING = 'provisioning'
-    VALUES = ['marketplace', 'external', 'provisioning'].freeze
+    VALUES = %w[marketplace external provisioning].freeze
     def self.from_value(value)
       value
     end
@@ -445,7 +445,7 @@ module OctridevVercel
   module GetConfigurationsView
     ACCOUNT = 'account'
     PROJECT = 'project'
-    VALUES = ['account', 'project'].freeze
+    VALUES = %w[account project].freeze
     def self.from_value(value)
       value
     end
@@ -457,7 +457,7 @@ module OctridevVercel
     GITHUB_CUSTOM_HOST = 'github-custom-host'
     GITLAB = 'gitlab'
     BITBUCKET = 'bitbucket'
-    VALUES = ['github', 'github-limited', 'github-custom-host', 'gitlab', 'bitbucket'].freeze
+    VALUES = %w[github github-limited github-custom-host gitlab bitbucket].freeze
     def self.from_value(value)
       value
     end
@@ -467,6 +467,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Numeric)
+
       raise SdkValidationError.new(
         'SearchRepoNamespaceId',
         'variant',
@@ -482,8 +483,8 @@ module OctridevVercel
     GITLAB = 'gitlab'
     BITBUCKET = 'bitbucket'
     CURSOR_ORIGIN = 'cursor-origin'
-    VALUES = [
-      'github', 'github-limited', 'github-custom-host', 'gitlab', 'bitbucket', 'cursor-origin'
+    VALUES = %w[
+      github github-limited github-custom-host gitlab bitbucket cursor-origin
     ].freeze
     def self.from_value(value)
       value

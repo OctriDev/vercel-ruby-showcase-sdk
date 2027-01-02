@@ -13,8 +13,7 @@ module OctridevVercel
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[disabled_at id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :disabled_at, :id, :name
@@ -39,6 +38,7 @@ module OctridevVercel
 
       class GetObservabilityConfigurationProjectsResponse
         include ::Enumerable
+
         FIELDS = {
           disabled_projects: 'disabledProjects'
         }.freeze
@@ -82,8 +82,7 @@ module OctridevVercel
           disabled: 'disabled'
         }.freeze
         REQUIRED_FIELDS = %i[disabled].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Whether Observability Plus should be disabled for the
@@ -114,8 +113,7 @@ module OctridevVercel
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = %i[id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :disabled_at, :id
@@ -229,8 +227,7 @@ module OctridevVercel
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = %i[description id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :description, :id
@@ -255,6 +252,7 @@ module OctridevVercel
 
       class GetObservabilitySchemaResponse
         include ::Enumerable
+
         FIELDS = {
           metrics: 'metrics'
         }.freeze
@@ -296,7 +294,7 @@ module OctridevVercel
       module CreateObservabilityQueryOrderDirection
         ASC = 'asc'
         DESC = 'desc'
-        VALUES = ['asc', 'desc'].freeze
+        VALUES = %w[asc desc].freeze
         def self.from_value(value)
           value
         end

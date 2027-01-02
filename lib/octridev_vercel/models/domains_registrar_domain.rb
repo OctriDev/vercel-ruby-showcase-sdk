@@ -7,6 +7,7 @@ module OctridevVercel
   # The domain is already owned by another team or user.
   class DomainAlreadyOwned
     include TransferInDomainBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -62,6 +63,7 @@ module OctridevVercel
   # The domain is already renewing.
   class DomainAlreadyRenewing
     include UpdateDomainAutoRenewBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -180,6 +182,7 @@ module OctridevVercel
     include BuyDomainsBadRequestError
     include TransferInDomainBadRequestError
     include RenewDomainBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -293,6 +296,7 @@ module OctridevVercel
     include UpdateDomainAutoRenewBadRequestError
     include UpdateDomainNameserversBadRequestError
     include GetDomainContactVerificationBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -348,6 +352,7 @@ module OctridevVercel
   # The domain is not renewable.
   class DomainNotRenewable
     include UpdateDomainAutoRenewBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -408,6 +413,7 @@ module OctridevVercel
     include BuyDomainsBadRequestError
     include TransferInDomainBadRequestError
     include RenewDomainBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',

@@ -10,9 +10,9 @@ module OctridevVercel
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
     PRODUCTION = 'production'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews',
-      'production'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
+      production
     ].freeze
     def self.from_value(value)
       value
@@ -22,7 +22,7 @@ module OctridevVercel
   module CreateProjectResponseTrustedIpsWithAddressesProtectionMode
     ADDITIONAL = 'additional'
     EXCLUSIVE = 'exclusive'
-    VALUES = ['additional', 'exclusive'].freeze
+    VALUES = %w[additional exclusive].freeze
     def self.from_value(value)
       value
     end
@@ -34,9 +34,9 @@ module OctridevVercel
     PREVIEW = 'preview'
     PROD_DEPLOYMENT_URLS_AND_ALL_PREVIEWS = 'prod_deployment_urls_and_all_previews'
     PRODUCTION = 'production'
-    VALUES = [
-      'all', 'all_except_custom_domains', 'preview', 'prod_deployment_urls_and_all_previews',
-      'production'
+    VALUES = %w[
+      all all_except_custom_domains preview prod_deployment_urls_and_all_previews
+      production
     ].freeze
     def self.from_value(value)
       value

@@ -49,8 +49,7 @@ module OctridevVercel
       traces: 'traces'
     }.freeze
     REQUIRED_FIELDS = %i[traces].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :traces
@@ -144,8 +143,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :type, :endpoint, :encoding, :compression, :file_structure, :role_arn, :region,
-                :server_side_encryption, :object_acl
+    attr_reader :type,
+                :endpoint,
+                :encoding,
+                :compression,
+                :file_structure,
+                :role_arn,
+                :region,
+                :server_side_encryption,
+                :object_acl
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -181,7 +187,7 @@ module OctridevVercel
   module CreateDrainRequestDeliveryWithCompressionGzipCompression
     GZIP = 'gzip'
     NONE = 'none'
-    VALUES = ['gzip', 'none'].freeze
+    VALUES = %w[gzip none].freeze
     def self.from_value(value)
       value
     end
@@ -190,7 +196,7 @@ module OctridevVercel
   module CreateDrainRequestDeliveryWithCompressionGzipEncoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -199,7 +205,7 @@ module OctridevVercel
   module CreateDrainRequestDeliveryWithEncodingProtoEncoding
     PROTO = 'proto'
     JSON = 'json'
-    VALUES = ['proto', 'json'].freeze
+    VALUES = %w[proto json].freeze
     def self.from_value(value)
       value
     end
@@ -216,7 +222,7 @@ module OctridevVercel
   module CreateDrainRequestDeliveryNoneEncoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -234,7 +240,7 @@ module OctridevVercel
     PRIVATE = 'private'
     BUCKET_OWNER_READ = 'bucket-owner-read'
     BUCKET_OWNER_FULL_CONTROL = 'bucket-owner-full-control'
-    VALUES = ['private', 'bucket-owner-read', 'bucket-owner-full-control'].freeze
+    VALUES = %w[private bucket-owner-read bucket-owner-full-control].freeze
     def self.from_value(value)
       value
     end
@@ -255,8 +261,7 @@ module OctridevVercel
       ids: 'ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ids
@@ -392,8 +397,7 @@ module OctridevVercel
       text: 'text'
     }.freeze
     REQUIRED_FIELDS = %i[type text].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :type, :text
@@ -425,7 +429,7 @@ module OctridevVercel
   module CreateDrainRequestFilterFilterWithProjectDeploymentEnvironmentsItem
     PRODUCTION = 'production'
     PREVIEW = 'preview'
-    VALUES = ['production', 'preview'].freeze
+    VALUES = %w[production preview].freeze
     def self.from_value(value)
       value
     end
@@ -439,7 +443,7 @@ module OctridevVercel
     EXTERNAL = 'external'
     FIREWALL = 'firewall'
     REDIRECT = 'redirect'
-    VALUES = ['build', 'edge', 'lambda', 'static', 'external', 'firewall', 'redirect'].freeze
+    VALUES = %w[build edge lambda static external firewall redirect].freeze
     def self.from_value(value)
       value
     end
@@ -451,8 +455,7 @@ module OctridevVercel
       external_resource_id: 'externalResourceId'
     }.freeze
     REQUIRED_FIELDS = %i[external_resource_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :kind, :external_resource_id
@@ -481,8 +484,7 @@ module OctridevVercel
       resource_id: 'resourceId'
     }.freeze
     REQUIRED_FIELDS = %i[resource_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :kind, :resource_id
@@ -510,8 +512,7 @@ module OctridevVercel
       kind: 'kind'
     }.freeze
     REQUIRED_FIELDS = %i[kind].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :kind
@@ -539,8 +540,7 @@ module OctridevVercel
       kind: 'kind'
     }.freeze
     REQUIRED_FIELDS = %i[kind].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :kind
@@ -657,8 +657,7 @@ module OctridevVercel
       traces: 'traces'
     }.freeze
     REQUIRED_FIELDS = %i[traces].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :traces

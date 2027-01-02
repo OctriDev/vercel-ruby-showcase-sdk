@@ -10,8 +10,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -72,8 +71,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -136,8 +134,7 @@ module OctridevVercel
       limit: 'limit'
     }.freeze
     REQUIRED_FIELDS = %i[code name message limit].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :name, :message, :limit
@@ -198,8 +195,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -260,8 +256,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -322,8 +317,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -386,8 +380,7 @@ module OctridevVercel
       limit: 'limit'
     }.freeze
     REQUIRED_FIELDS = %i[code name message limit].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :name, :message, :limit
@@ -448,8 +441,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message

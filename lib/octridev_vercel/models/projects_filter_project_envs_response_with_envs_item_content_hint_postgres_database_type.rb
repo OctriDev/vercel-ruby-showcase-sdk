@@ -184,7 +184,7 @@ module OctridevVercel
   module FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemSecurityIssuesItem
     FLAGS_SECRET_NEEDS_SPLIT = 'flags-secret-needs-split'
     READABLE_SECRET = 'readable-secret'
-    VALUES = ['flags-secret-needs-split', 'readable-secret'].freeze
+    VALUES = %w[flags-secret-needs-split readable-secret].freeze
     def self.from_value(value)
       value
     end
@@ -203,7 +203,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -213,7 +213,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -225,7 +225,7 @@ module OctridevVercel
     SECRET = 'secret'
     SENSITIVE = 'sensitive'
     SYSTEM = 'system'
-    VALUES = ['encrypted', 'plain', 'secret', 'sensitive', 'system'].freeze
+    VALUES = %w[encrypted plain secret sensitive system].freeze
     def self.from_value(value)
       value
     end
@@ -234,7 +234,7 @@ module OctridevVercel
   module FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemVisibility
     CONFIG = 'config'
     SECRET = 'secret'
-    VALUES = ['config', 'secret'].freeze
+    VALUES = %w[config secret].freeze
     def self.from_value(value)
       value
     end

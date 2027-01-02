@@ -83,8 +83,7 @@ module OctridevVercel
       environments: 'environments'
     }.freeze
     REQUIRED_FIELDS = %i[environments].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] One or more built-in environment names or stable
@@ -256,8 +255,7 @@ module OctridevVercel
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :type
@@ -334,7 +332,7 @@ module OctridevVercel
     USER = 'user'
     JWT_BEARER = 'jwt-bearer'
     TOKEN = 'token'
-    VALUES = ['app', 'user', 'jwt-bearer', 'token'].freeze
+    VALUES = %w[app user jwt-bearer token].freeze
     def self.from_value(value)
       value
     end
@@ -486,8 +484,7 @@ module OctridevVercel
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :type
@@ -564,7 +561,7 @@ module OctridevVercel
     USER = 'user'
     JWT_BEARER = 'jwt-bearer'
     TOKEN = 'token'
-    VALUES = ['app', 'user', 'jwt-bearer', 'token'].freeze
+    VALUES = %w[app user jwt-bearer token].freeze
     def self.from_value(value)
       value
     end
@@ -574,7 +571,7 @@ module OctridevVercel
     NAME = 'name'
     CREATED_AT = 'createdAt'
     UPDATED_AT = 'updatedAt'
-    VALUES = ['name', 'createdAt', 'updatedAt'].freeze
+    VALUES = %w[name createdAt updatedAt].freeze
     def self.from_value(value)
       value
     end

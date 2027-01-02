@@ -17,11 +17,15 @@ module OctridevVercel
           preserve_query_params: 'preserveQueryParams'
         }.freeze
         REQUIRED_FIELDS = %i[source destination].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :source, :destination, :status_code, :permanent, :case_sensitive, :query,
+        attr_reader :source,
+                    :destination,
+                    :status_code,
+                    :permanent,
+                    :case_sensitive,
+                    :query,
                     :preserve_query_params
 
         def initialize(**attributes)
@@ -178,8 +182,7 @@ module OctridevVercel
           redirects: 'redirects'
         }.freeze
         REQUIRED_FIELDS = %i[redirects].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :name
@@ -218,11 +221,15 @@ module OctridevVercel
           preserve_query_params: 'preserveQueryParams'
         }.freeze
         REQUIRED_FIELDS = %i[source].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :source, :destination, :status_code, :permanent, :case_sensitive, :query,
+        attr_reader :source,
+                    :destination,
+                    :status_code,
+                    :permanent,
+                    :case_sensitive,
+                    :query,
                     :preserve_query_params
 
         def initialize(**attributes)
@@ -383,8 +390,7 @@ module OctridevVercel
           redirects: 'redirects'
         }.freeze
         REQUIRED_FIELDS = %i[redirects].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :name

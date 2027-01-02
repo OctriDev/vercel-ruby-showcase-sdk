@@ -179,8 +179,7 @@ module OctridevVercel
       command_for_ignoring_build_step: 'commandForIgnoringBuildStep'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :command_for_ignoring_build_step
@@ -208,8 +207,7 @@ module OctridevVercel
       command_for_ignoring_build_step: 'commandForIgnoringBuildStep'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :command_for_ignoring_build_step
@@ -284,12 +282,17 @@ module OctridevVercel
     REQUIRED_FIELDS = %i[
       domain git_branch project_id project_name redirect redirect_status_code target
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[git_branch redirect redirect_status_code].freeze
 
-    attr_reader :configured_by, :domain, :git_branch, :project_id, :project_name, :redirect,
-                :redirect_status_code, :target
+    attr_reader :configured_by,
+                :domain,
+                :git_branch,
+                :project_id,
+                :project_name,
+                :redirect,
+                :redirect_status_code,
+                :target
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -319,8 +322,7 @@ module OctridevVercel
       target: 'target'
     }.freeze
     REQUIRED_FIELDS = %i[domain project_id project_name target].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[redirect redirect_status_code].freeze
 
     attr_reader :domain, :project_id, :project_name, :redirect, :redirect_status_code, :target
@@ -354,8 +356,7 @@ module OctridevVercel
     REQUIRED_FIELDS = %i[
       domain new_project_id new_project_name old_project_id old_project_name
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :domain, :new_project_id, :new_project_name, :old_project_id, :old_project_name
@@ -387,8 +388,7 @@ module OctridevVercel
       redirect_status_code: 'redirectStatusCode'
     }.freeze
     REQUIRED_FIELDS = %i[domain project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[redirect redirect_status_code].freeze
 
     attr_reader :domain, :project_id, :project_name, :redirect, :redirect_status_code
@@ -451,8 +451,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[uid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :uid, :username
@@ -522,8 +521,7 @@ module OctridevVercel
       target: 'target'
     }.freeze
     REQUIRED_FIELDS = %i[domain project_id project_name target].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[configured_by prev_configured_by].freeze
 
     attr_reader :configured_by, :domain, :prev_configured_by, :project_id, :project_name, :target
@@ -552,8 +550,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name

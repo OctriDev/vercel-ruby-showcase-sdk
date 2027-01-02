@@ -9,8 +9,7 @@ module OctridevVercel
       project_id: 'projectId'
     }.freeze
     REQUIRED_FIELDS = %i[project_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id
@@ -39,8 +38,7 @@ module OctridevVercel
       project_id: 'projectId'
     }.freeze
     REQUIRED_FIELDS = %i[expires_at project_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :expires_at, :project_id
@@ -144,8 +142,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[created_at description user_id username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] Timestamp of when the rollback was requested.
@@ -223,8 +220,7 @@ module OctridevVercel
       target_deployment_id: 'targetDeploymentId'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name, :target_deployment_id
@@ -255,8 +251,7 @@ module OctridevVercel
       new_target_percentage: 'newTargetPercentage'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name, :target_deployment_id, :new_target_percentage
@@ -287,8 +282,7 @@ module OctridevVercel
       action: 'action'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name, :target_deployment_id, :action
@@ -317,8 +311,7 @@ module OctridevVercel
       git_sources: 'gitSources'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[deployment_sources git_sources].freeze
 
     attr_reader :deployment_sources, :git_sources
@@ -347,8 +340,7 @@ module OctridevVercel
       git_sources: 'gitSources'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[deployment_sources git_sources].freeze
 
     attr_reader :deployment_sources, :git_sources
@@ -417,8 +409,7 @@ module OctridevVercel
       region: 'region'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :failover_regions, :project_id, :project_name, :region

@@ -141,7 +141,13 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :condition, :condition_group, :created_at, :domain, :id, :note, :project_id,
+        attr_reader :condition,
+                    :condition_group,
+                    :created_at,
+                    :domain,
+                    :id,
+                    :note,
+                    :project_id,
                     :updated_at
 
         def initialize(**attributes)
@@ -249,8 +255,16 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[rule_id rule_name].freeze
 
-        attr_reader :action, :action_type, :count, :end_time, :host, :is_active, :public_ip,
-                    :rule_id, :rule_name, :start_time
+        attr_reader :action,
+                    :action_type,
+                    :count,
+                    :end_time,
+                    :host,
+                    :is_active,
+                    :public_ip,
+                    :rule_id,
+                    :rule_name,
+                    :start_time
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -308,6 +322,7 @@ module OctridevVercel
 
       class GetSecurityFirewallEventsResponse
         include ::Enumerable
+
         FIELDS = {
           actions: 'actions',
           pagination: 'pagination'
@@ -362,8 +377,7 @@ module OctridevVercel
         REQUIRED_FIELDS = %i[
           blocking_ips by_action by_action_type challenging_ips other total
         ].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :blocking_ips, :by_action, :by_action_type, :challenging_ips, :other, :total
@@ -395,8 +409,7 @@ module OctridevVercel
           window: 'window'
         }.freeze
         REQUIRED_FIELDS = %i[algo keys limit window].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[action].freeze
 
         attr_reader :action, :algo, :keys, :limit, :window

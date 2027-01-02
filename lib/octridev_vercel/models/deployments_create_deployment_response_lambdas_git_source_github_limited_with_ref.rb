@@ -121,8 +121,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[date email name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :email, :name
@@ -152,8 +151,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[date email name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :email, :name
@@ -298,8 +296,7 @@ module OctridevVercel
       search: 'search'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Can be literal or wildcard. Single `*` matches a single
@@ -410,8 +407,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :content_disposition_type, :content_security_policy, :dangerously_allow_svg, :domains,
-                :formats, :local_patterns, :minimum_cache_ttl, :qualities, :remote_patterns, :sizes
+    attr_reader :content_disposition_type,
+                :content_security_policy,
+                :dangerously_allow_svg,
+                :domains,
+                :formats,
+                :local_patterns,
+                :minimum_cache_ttl,
+                :qualities,
+                :remote_patterns,
+                :sizes
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -474,8 +479,7 @@ module OctridevVercel
       path: 'path'
     }.freeze
     REQUIRED_FIELDS = %i[function_name path].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :function_name, :path

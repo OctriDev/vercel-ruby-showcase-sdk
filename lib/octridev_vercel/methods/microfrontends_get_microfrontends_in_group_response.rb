@@ -8,6 +8,7 @@ module OctridevVercel
     module Microfrontends
       class GetMicrofrontendsInGroupResponse
         include ::Enumerable
+
         FIELDS = {
           projects: 'projects'
         }.freeze
@@ -298,8 +299,7 @@ module OctridevVercel
           default_route: 'defaultRoute'
         }.freeze
         REQUIRED_FIELDS = %i[project_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The id of the project that will be used as the default app
@@ -333,8 +333,7 @@ module OctridevVercel
           default_route: 'defaultRoute'
         }.freeze
         REQUIRED_FIELDS = %i[project_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The id of the project that will be used in the new
@@ -431,8 +430,13 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :created_at, :enable_polyrepo_branch_routing, :fallback_environment, :id, :name,
-                    :slug, :updated_at
+        attr_reader :created_at,
+                    :enable_polyrepo_branch_routing,
+                    :fallback_environment,
+                    :id,
+                    :name,
+                    :slug,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)

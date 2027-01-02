@@ -11,8 +11,7 @@ module OctridevVercel
           uid: 'uid'
         }.freeze
         REQUIRED_FIELDS = %i[uid].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :uid
@@ -73,7 +72,7 @@ module OctridevVercel
         NS = 'NS'
         SRV = 'SRV'
         TXT = 'TXT'
-        VALUES = ['A', 'AAAA', 'ALIAS', 'CAA', 'CNAME', 'HTTPS', 'MX', 'NS', 'SRV', 'TXT'].freeze
+        VALUES = %w[A AAAA ALIAS CAA CNAME HTTPS MX NS SRV TXT].freeze
         def self.from_value(value)
           value
         end
@@ -83,7 +82,7 @@ module OctridevVercel
         AUTO = 'auto'
         DISABLED = 'disabled'
         ENABLED = 'enabled'
-        VALUES = ['auto', 'disabled', 'enabled'].freeze
+        VALUES = %w[auto disabled enabled].freeze
         def self.from_value(value)
           value
         end
@@ -101,7 +100,7 @@ module OctridevVercel
       module GetDomainConfigResponseAcceptedChallengesItem
         DNS_01 = 'dns-01'
         HTTP_01 = 'http-01'
-        VALUES = ['dns-01', 'http-01'].freeze
+        VALUES = %w[dns-01 http-01].freeze
         def self.from_value(value)
           value
         end
@@ -111,7 +110,7 @@ module OctridevVercel
         AUTO = 'auto'
         DISABLED = 'disabled'
         ENABLED = 'enabled'
-        VALUES = ['auto', 'disabled', 'enabled'].freeze
+        VALUES = %w[auto disabled enabled].freeze
         def self.from_value(value)
           value
         end
@@ -122,7 +121,7 @@ module OctridevVercel
         CNAME = 'CNAME'
         DNS_01 = 'dns-01'
         HTTP = 'http'
-        VALUES = ['A', 'CNAME', 'dns-01', 'http'].freeze
+        VALUES = %w[A CNAME dns-01 http].freeze
         def self.from_value(value)
           value
         end
@@ -141,7 +140,7 @@ module OctridevVercel
         AUTO = 'auto'
         DISABLED = 'disabled'
         ENABLED = 'enabled'
-        VALUES = ['auto', 'disabled', 'enabled'].freeze
+        VALUES = %w[auto disabled enabled].freeze
         def self.from_value(value)
           value
         end
@@ -222,7 +221,7 @@ module OctridevVercel
         NS = 'NS'
         SRV = 'SRV'
         TXT = 'TXT'
-        VALUES = ['A', 'AAAA', 'ALIAS', 'CAA', 'CNAME', 'HTTPS', 'MX', 'NS', 'SRV', 'TXT'].freeze
+        VALUES = %w[A AAAA ALIAS CAA CNAME HTTPS MX NS SRV TXT].freeze
         def self.from_value(value)
           value
         end
@@ -241,7 +240,7 @@ module OctridevVercel
         AUTO = 'auto'
         DISABLED = 'disabled'
         ENABLED = 'enabled'
-        VALUES = ['auto', 'disabled', 'enabled'].freeze
+        VALUES = %w[auto disabled enabled].freeze
         def self.from_value(value)
           value
         end
@@ -291,7 +290,7 @@ module OctridevVercel
       module UpdateDomainsWithRenewEchMode
         AUTO = 'auto'
         DISABLED = 'disabled'
-        VALUES = ['auto', 'disabled'].freeze
+        VALUES = %w[auto disabled].freeze
         def self.from_value(value)
           value
         end

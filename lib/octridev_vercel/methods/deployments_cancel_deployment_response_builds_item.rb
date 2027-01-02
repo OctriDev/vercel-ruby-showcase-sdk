@@ -13,8 +13,7 @@ module OctridevVercel
           use: 'use'
         }.freeze
         REQUIRED_FIELDS = %i[use].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :config, :src, :use
@@ -266,8 +265,13 @@ module OctridevVercel
           function_timeout secure_compute_fallback_region secure_compute_primary_region
         ].freeze
 
-        attr_reader :function_memory_type, :function_timeout, :function_type, :is_using_active_cpu,
-                    :secure_compute_fallback_region, :secure_compute_primary_region, :version
+        attr_reader :function_memory_type,
+                    :function_timeout,
+                    :function_type,
+                    :is_using_active_cpu,
+                    :secure_compute_fallback_region,
+                    :secure_compute_primary_region,
+                    :version
         # @return [CancelDeploymentResponseConfigResourceConfig] Build resource
         #   configuration snapshot for this deployment.
         attr_reader :resource_config
@@ -341,8 +345,7 @@ module OctridevVercel
           schedule: 'schedule'
         }.freeze
         REQUIRED_FIELDS = %i[path schedule].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :path, :schedule
@@ -376,8 +379,7 @@ module OctridevVercel
           time_to_ready: 'timeToReady'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Float] Unix timestamp in milliseconds when the build container
@@ -427,8 +429,7 @@ module OctridevVercel
           definitions: 'definitions'
         }.freeze
         REQUIRED_FIELDS = %i[definitions].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :definitions
@@ -457,8 +458,7 @@ module OctridevVercel
           search: 'search'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Can be literal or wildcard. Single `*` matches a single

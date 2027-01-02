@@ -36,7 +36,7 @@ module OctridevVercel
       module GetDeploymentsResponseDeploymentsItemSeatBlockBlockCode
         COMMIT_AUTHOR_REQUIRED = 'COMMIT_AUTHOR_REQUIRED'
         TEAM_ACCESS_REQUIRED = 'TEAM_ACCESS_REQUIRED'
-        VALUES = ['COMMIT_AUTHOR_REQUIRED', 'TEAM_ACCESS_REQUIRED'].freeze
+        VALUES = %w[COMMIT_AUTHOR_REQUIRED TEAM_ACCESS_REQUIRED].freeze
         def self.from_value(value)
           value
         end
@@ -46,7 +46,7 @@ module OctridevVercel
         RUNNING = 'running'
         SUCCEEDED = 'succeeded'
         FAILED = 'failed'
-        VALUES = ['running', 'succeeded', 'failed'].freeze
+        VALUES = %w[running succeeded failed].freeze
         def self.from_value(value)
           value
         end
@@ -55,7 +55,7 @@ module OctridevVercel
       module CancelDeploymentResponseConfigResourceConfigBuildQueueConfiguration
         SKIP_NAMESPACE_QUEUE = 'SKIP_NAMESPACE_QUEUE'
         WAIT_FOR_NAMESPACE_QUEUE = 'WAIT_FOR_NAMESPACE_QUEUE'
-        VALUES = ['SKIP_NAMESPACE_QUEUE', 'WAIT_FOR_NAMESPACE_QUEUE'].freeze
+        VALUES = %w[SKIP_NAMESPACE_QUEUE WAIT_FOR_NAMESPACE_QUEUE].freeze
         def self.from_value(value)
           value
         end
@@ -69,8 +69,8 @@ module OctridevVercel
         INITIALIZING = 'INITIALIZING'
         QUEUED = 'QUEUED'
         READY = 'READY'
-        VALUES = [
-          'BLOCKED', 'BUILDING', 'CANCELED', 'ERROR', 'INITIALIZING', 'QUEUED', 'READY'
+        VALUES = %w[
+          BLOCKED BUILDING CANCELED ERROR INITIALIZING QUEUED READY
         ].freeze
         def self.from_value(value)
           value
@@ -80,7 +80,7 @@ module OctridevVercel
       module CancelDeploymentResponseSeatBlockBlockCode
         COMMIT_AUTHOR_REQUIRED = 'COMMIT_AUTHOR_REQUIRED'
         TEAM_ACCESS_REQUIRED = 'TEAM_ACCESS_REQUIRED'
-        VALUES = ['COMMIT_AUTHOR_REQUIRED', 'TEAM_ACCESS_REQUIRED'].freeze
+        VALUES = %w[COMMIT_AUTHOR_REQUIRED TEAM_ACCESS_REQUIRED].freeze
         def self.from_value(value)
           value
         end
@@ -125,7 +125,7 @@ module OctridevVercel
       module CancelDeploymentResponsePlatformOriginType
         ID = 'id'
         URL = 'url'
-        VALUES = ['id', 'url'].freeze
+        VALUES = %w[id url].freeze
         def self.from_value(value)
           value
         end

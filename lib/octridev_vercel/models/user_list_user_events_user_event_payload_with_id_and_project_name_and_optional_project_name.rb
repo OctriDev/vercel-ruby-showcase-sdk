@@ -10,8 +10,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[project_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name
@@ -74,8 +73,7 @@ module OctridevVercel
       owner_id: 'ownerId'
     }.freeze
     REQUIRED_FIELDS = %i[name owner_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :owner_id
@@ -126,8 +124,11 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :build_queue_configuration, :elastic_concurrency_enabled,
-                :old_build_queue_configuration, :old_elastic_concurrency_enabled, :project_id,
+    attr_reader :build_queue_configuration,
+                :elastic_concurrency_enabled,
+                :old_build_queue_configuration,
+                :old_elastic_concurrency_enabled,
+                :project_id,
                 :project_name
 
     def initialize(**attributes)
@@ -376,7 +377,11 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :custom_environment_id, :custom_environment_slug, :next_, :previous, :project_id,
+    attr_reader :custom_environment_id,
+                :custom_environment_slug,
+                :next_,
+                :previous,
+                :project_id,
                 :project_name
 
     def initialize(**attributes)
@@ -416,8 +421,11 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :custom_environment_id, :custom_environment_slug, :enable_schedules_by_default,
-                :project_id, :project_name
+    attr_reader :custom_environment_id,
+                :custom_environment_slug,
+                :enable_schedules_by_default,
+                :project_id,
+                :project_name
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -453,8 +461,11 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :custom_environment_id, :custom_environment_slug, :enable_schedules_by_default,
-                :project_id, :project_name
+    attr_reader :custom_environment_id,
+                :custom_environment_slug,
+                :enable_schedules_by_default,
+                :project_id,
+                :project_name
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -482,8 +493,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[custom_environment_id custom_environment_slug project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :custom_environment_id, :custom_environment_slug, :project_id, :project_name
@@ -545,8 +555,7 @@ module OctridevVercel
       function_default_timeout: 'functionDefaultTimeout'
     }.freeze
     REQUIRED_FIELDS = %i[function_default_timeout].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :function_default_timeout
@@ -574,8 +583,7 @@ module OctridevVercel
       function_default_timeout: 'functionDefaultTimeout'
     }.freeze
     REQUIRED_FIELDS = %i[function_default_timeout].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[function_default_timeout].freeze
 
     attr_reader :function_default_timeout
@@ -641,8 +649,7 @@ module OctridevVercel
       function_default_memory_type: 'functionDefaultMemoryType'
     }.freeze
     REQUIRED_FIELDS = %i[function_default_memory_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :function_default_memory_type

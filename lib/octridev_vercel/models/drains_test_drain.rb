@@ -12,6 +12,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['kind']]&.call
       return type.from_hash(hash) if type
 
@@ -104,8 +105,7 @@ module OctridevVercel
       traces: 'traces'
     }.freeze
     REQUIRED_FIELDS = %i[traces].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :traces
@@ -199,8 +199,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :type, :endpoint, :encoding, :compression, :file_structure, :role_arn, :region,
-                :server_side_encryption, :object_acl
+    attr_reader :type,
+                :endpoint,
+                :encoding,
+                :compression,
+                :file_structure,
+                :role_arn,
+                :region,
+                :server_side_encryption,
+                :object_acl
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -236,7 +243,7 @@ module OctridevVercel
   module TestDrainRequestDeliveryWithCompressionGzipCompression
     GZIP = 'gzip'
     NONE = 'none'
-    VALUES = ['gzip', 'none'].freeze
+    VALUES = %w[gzip none].freeze
     def self.from_value(value)
       value
     end
@@ -245,7 +252,7 @@ module OctridevVercel
   module TestDrainRequestDeliveryWithCompressionGzipEncoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -254,7 +261,7 @@ module OctridevVercel
   module TestDrainRequestDeliveryWithEncodingProtoEncoding
     PROTO = 'proto'
     JSON = 'json'
-    VALUES = ['proto', 'json'].freeze
+    VALUES = %w[proto json].freeze
     def self.from_value(value)
       value
     end
@@ -271,7 +278,7 @@ module OctridevVercel
   module TestDrainRequestDeliveryNoneEncoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -289,7 +296,7 @@ module OctridevVercel
     PRIVATE = 'private'
     BUCKET_OWNER_READ = 'bucket-owner-read'
     BUCKET_OWNER_FULL_CONTROL = 'bucket-owner-full-control'
-    VALUES = ['private', 'bucket-owner-read', 'bucket-owner-full-control'].freeze
+    VALUES = %w[private bucket-owner-read bucket-owner-full-control].freeze
     def self.from_value(value)
       value
     end
@@ -350,8 +357,7 @@ module OctridevVercel
       traces: 'traces'
     }.freeze
     REQUIRED_FIELDS = %i[traces].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :traces
@@ -445,8 +451,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :type, :endpoint, :encoding, :compression, :file_structure, :role_arn, :region,
-                :server_side_encryption, :object_acl
+    attr_reader :type,
+                :endpoint,
+                :encoding,
+                :compression,
+                :file_structure,
+                :role_arn,
+                :region,
+                :server_side_encryption,
+                :object_acl
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -482,7 +495,7 @@ module OctridevVercel
   module UpdateDrainRequestDeliveryWithCompressionGzipCompression
     GZIP = 'gzip'
     NONE = 'none'
-    VALUES = ['gzip', 'none'].freeze
+    VALUES = %w[gzip none].freeze
     def self.from_value(value)
       value
     end
@@ -491,7 +504,7 @@ module OctridevVercel
   module UpdateDrainRequestDeliveryWithCompressionGzipEncoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -500,7 +513,7 @@ module OctridevVercel
   module UpdateDrainRequestDeliveryWithEncodingProtoEncoding
     PROTO = 'proto'
     JSON = 'json'
-    VALUES = ['proto', 'json'].freeze
+    VALUES = %w[proto json].freeze
     def self.from_value(value)
       value
     end
@@ -517,7 +530,7 @@ module OctridevVercel
   module UpdateDrainRequestDeliveryNoneEncoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -535,7 +548,7 @@ module OctridevVercel
     PRIVATE = 'private'
     BUCKET_OWNER_READ = 'bucket-owner-read'
     BUCKET_OWNER_FULL_CONTROL = 'bucket-owner-full-control'
-    VALUES = ['private', 'bucket-owner-read', 'bucket-owner-full-control'].freeze
+    VALUES = %w[private bucket-owner-read bucket-owner-full-control].freeze
     def self.from_value(value)
       value
     end
@@ -556,8 +569,7 @@ module OctridevVercel
       ids: 'ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ids

@@ -185,7 +185,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -195,7 +195,7 @@ module OctridevVercel
     PRODUCTION = 'production'
     PREVIEW = 'preview'
     DEVELOPMENT = 'development'
-    VALUES = ['production', 'preview', 'development'].freeze
+    VALUES = %w[production preview development].freeze
     def self.from_value(value)
       value
     end
@@ -207,7 +207,7 @@ module OctridevVercel
     SECRET = 'secret'
     SENSITIVE = 'sensitive'
     SYSTEM = 'system'
-    VALUES = ['encrypted', 'plain', 'secret', 'sensitive', 'system'].freeze
+    VALUES = %w[encrypted plain secret sensitive system].freeze
     def self.from_value(value)
       value
     end
@@ -216,7 +216,7 @@ module OctridevVercel
   module GetProjectEnvResponseWithoutValueVisibility
     CONFIG = 'config'
     SECRET = 'secret'
-    VALUES = ['config', 'secret'].freeze
+    VALUES = %w[config secret].freeze
     def self.from_value(value)
       value
     end
@@ -473,7 +473,7 @@ module OctridevVercel
     PRODUCTION = 'production'
     PREVIEW = 'preview'
     DEVELOPMENT = 'development'
-    VALUES = ['production', 'preview', 'development'].freeze
+    VALUES = %w[production preview development].freeze
     def self.from_value(value)
       value
     end
@@ -483,7 +483,7 @@ module OctridevVercel
     PRODUCTION = 'production'
     PREVIEW = 'preview'
     DEVELOPMENT = 'development'
-    VALUES = ['production', 'preview', 'development'].freeze
+    VALUES = %w[production preview development].freeze
     def self.from_value(value)
       value
     end
@@ -495,7 +495,7 @@ module OctridevVercel
     SECRET = 'secret'
     SENSITIVE = 'sensitive'
     SYSTEM = 'system'
-    VALUES = ['encrypted', 'plain', 'secret', 'sensitive', 'system'].freeze
+    VALUES = %w[encrypted plain secret sensitive system].freeze
     def self.from_value(value)
       value
     end
@@ -504,7 +504,7 @@ module OctridevVercel
   module GetProjectEnvResponseWithValueAndDecryptedVisibility
     CONFIG = 'config'
     SECRET = 'secret'
-    VALUES = ['config', 'secret'].freeze
+    VALUES = %w[config secret].freeze
     def self.from_value(value)
       value
     end
@@ -769,7 +769,7 @@ module OctridevVercel
     PRODUCTION = 'production'
     PREVIEW = 'preview'
     DEVELOPMENT = 'development'
-    VALUES = ['production', 'preview', 'development'].freeze
+    VALUES = %w[production preview development].freeze
     def self.from_value(value)
       value
     end
@@ -781,7 +781,7 @@ module OctridevVercel
     SECRET = 'secret'
     SENSITIVE = 'sensitive'
     SYSTEM = 'system'
-    VALUES = ['encrypted', 'plain', 'secret', 'sensitive', 'system'].freeze
+    VALUES = %w[encrypted plain secret sensitive system].freeze
     def self.from_value(value)
       value
     end
@@ -790,7 +790,7 @@ module OctridevVercel
   module GetProjectEnvResponseWithInternalContentHintVisibility
     CONFIG = 'config'
     SECRET = 'secret'
-    VALUES = ['config', 'secret'].freeze
+    VALUES = %w[config secret].freeze
     def self.from_value(value)
       value
     end

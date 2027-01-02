@@ -11,8 +11,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header
@@ -46,8 +45,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header
@@ -81,8 +79,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header
@@ -159,8 +156,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header
@@ -194,8 +190,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header
@@ -451,8 +446,7 @@ module OctridevVercel
       deny: 'deny'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :allow, :deny
@@ -526,7 +520,7 @@ module OctridevVercel
     CUSTOM = 'custom'
     DEFAULT_ALLOW = 'default-allow'
     DEFAULT_DENY = 'default-deny'
-    VALUES = ['allow-all', 'deny-all', 'custom', 'default-allow', 'default-deny'].freeze
+    VALUES = %w[allow-all deny-all custom default-allow default-deny].freeze
     def self.from_value(value)
       value
     end
@@ -539,8 +533,7 @@ module OctridevVercel
       delete_evicted: 'deleteEvicted'
     }.freeze
     REQUIRED_FIELDS = %i[count].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[expiration].freeze
 
     # @return [Integer] Number of most recent snapshots to keep.
@@ -574,7 +567,8 @@ module OctridevVercel
   module CreateSandboxesByNameForkV3RequestKeepLastSnapshots
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return CreateSandboxesByNameForkV3RequestKeepLastSnapshotsObject.from_hash(hash)
+
+      CreateSandboxesByNameForkV3RequestKeepLastSnapshotsObject.from_hash(hash)
     end
   end
 
@@ -585,8 +579,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header
@@ -620,8 +613,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header
@@ -655,8 +647,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header

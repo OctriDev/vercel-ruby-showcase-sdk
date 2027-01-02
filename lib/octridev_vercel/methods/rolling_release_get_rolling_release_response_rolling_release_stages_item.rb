@@ -219,8 +219,7 @@ module OctridevVercel
           canary_deployment_id: 'canaryDeploymentId'
         }.freeze
         REQUIRED_FIELDS = %i[next_stage_index canary_deployment_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Float] The index of the stage to transition to

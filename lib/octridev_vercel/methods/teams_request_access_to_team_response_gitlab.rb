@@ -11,8 +11,7 @@ module OctridevVercel
           login: 'login'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :login
@@ -57,8 +56,17 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :commit_id, :dsync_connected_at, :dsync_user_id, :git_user_id, :git_user_login,
-                    :idp_user_id, :origin, :repo_id, :repo_path, :sso_connected_at, :sso_user_id
+        attr_reader :commit_id,
+                    :dsync_connected_at,
+                    :dsync_user_id,
+                    :git_user_id,
+                    :git_user_login,
+                    :idp_user_id,
+                    :origin,
+                    :repo_id,
+                    :repo_path,
+                    :sso_connected_at,
+                    :sso_user_id
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -109,8 +117,14 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[bitbucket github gitlab].freeze
 
-        attr_reader :access_requested_at, :bitbucket, :confirmed, :github, :gitlab, :joined_from,
-                    :team_name, :team_slug
+        attr_reader :access_requested_at,
+                    :bitbucket,
+                    :confirmed,
+                    :github,
+                    :gitlab,
+                    :joined_from,
+                    :team_name,
+                    :team_slug
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -136,8 +150,7 @@ module OctridevVercel
           login: 'login'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :login
@@ -166,8 +179,7 @@ module OctridevVercel
           login: 'login'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :login
@@ -196,8 +208,7 @@ module OctridevVercel
           login: 'login'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :login
@@ -243,8 +254,17 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :commit_id, :dsync_connected_at, :dsync_user_id, :git_user_id, :git_user_login,
-                    :idp_user_id, :origin, :repo_id, :repo_path, :sso_connected_at, :sso_user_id
+        attr_reader :commit_id,
+                    :dsync_connected_at,
+                    :dsync_user_id,
+                    :git_user_id,
+                    :git_user_login,
+                    :idp_user_id,
+                    :origin,
+                    :repo_id,
+                    :repo_path,
+                    :sso_connected_at,
+                    :sso_user_id
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -343,8 +363,7 @@ module OctridevVercel
           invite_code: 'inviteCode'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The invite code to join the team.
@@ -377,8 +396,7 @@ module OctridevVercel
           team_id: 'teamId'
         }.freeze
         REQUIRED_FIELDS = %i[from name slug team_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The origin of how the user joined.
@@ -413,8 +431,7 @@ module OctridevVercel
           sso_user_id: 'ssoUserId'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[sso_user_id].freeze
 
         attr_reader :sso_user_id
@@ -534,8 +551,7 @@ module OctridevVercel
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = %i[id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] ID of the team.

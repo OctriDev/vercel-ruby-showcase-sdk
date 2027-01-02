@@ -59,7 +59,7 @@ module OctridevVercel
       module PatchUrlProtectionBypassWithOverrideOverrideAction
         CREATE = 'create'
         REVOKE = 'revoke'
-        VALUES = ['create', 'revoke'].freeze
+        VALUES = %w[create revoke].freeze
         def self.from_value(value)
           value
         end

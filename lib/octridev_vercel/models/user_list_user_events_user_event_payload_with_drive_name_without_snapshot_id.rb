@@ -12,8 +12,7 @@ module OctridevVercel
       region: 'region'
     }.freeze
     REQUIRED_FIELDS = %i[drive_name project_id project_name region].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :drive_name, :project_id, :project_name, :region
@@ -46,8 +45,7 @@ module OctridevVercel
       snapshot_name: 'snapshotName'
     }.freeze
     REQUIRED_FIELDS = %i[drive_name project_id project_name region snapshot_id snapshot_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :drive_name, :project_id, :project_name, :region, :snapshot_id, :snapshot_name
@@ -78,8 +76,7 @@ module OctridevVercel
       target_regions: 'targetRegions'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name snapshot_id target_regions].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name, :snapshot_id, :target_regions
@@ -110,8 +107,7 @@ module OctridevVercel
       sandbox_id: 'sandboxId'
     }.freeze
     REQUIRED_FIELDS = %i[email name project_id sandbox_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email, :name, :project_id, :sandbox_id
@@ -140,8 +136,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[instances url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :instances, :url
@@ -243,8 +238,7 @@ module OctridevVercel
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = %i[email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email
@@ -272,8 +266,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name
@@ -302,8 +295,7 @@ module OctridevVercel
       uid: 'uid'
     }.freeze
     REQUIRED_FIELDS = %i[name uid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :uid
@@ -333,8 +325,7 @@ module OctridevVercel
       uid: 'uid'
     }.freeze
     REQUIRED_FIELDS = %i[new_name old_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :new_name, :old_name, :uid
@@ -398,8 +389,7 @@ module OctridevVercel
       bio: 'bio'
     }.freeze
     REQUIRED_FIELDS = %i[bio].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :bio
@@ -430,8 +420,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[max min scaling_rules url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :max, :min, :scaling_rules, :url
@@ -498,8 +487,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en
@@ -559,8 +547,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en
@@ -620,8 +607,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en

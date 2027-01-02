@@ -98,9 +98,11 @@ module OctridevVercel
             )
             items = SdkClient.page_value(page, :permissions) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :next_cursor)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -130,10 +132,12 @@ module OctridevVercel
             )
             items = SdkClient.page_value(page, :permissions) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :next_cursor)
             has_more = !next_cursor.nil?
             y << ListRepositoryPermissionsPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end
@@ -286,9 +290,11 @@ module OctridevVercel
             )
             items = SdkClient.page_value(page, :tags) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :next_cursor)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -322,10 +328,12 @@ module OctridevVercel
             )
             items = SdkClient.page_value(page, :tags) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :next_cursor)
             has_more = !next_cursor.nil?
             y << ListRepositoryTagsPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end

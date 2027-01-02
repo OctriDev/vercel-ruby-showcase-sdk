@@ -33,7 +33,7 @@ module OctridevVercel
   module CancelDeploymentResponseServicesItemExperimentalServicesRoutePrefixSource
     CONFIGURED = 'configured'
     GENERATED = 'generated'
-    VALUES = ['configured', 'generated'].freeze
+    VALUES = %w[configured generated].freeze
     def self.from_value(value)
       value
     end
@@ -57,7 +57,7 @@ module OctridevVercel
     QUEUE = 'queue'
     SCHEDULE = 'schedule'
     WORKFLOW = 'workflow'
-    VALUES = ['queue', 'schedule', 'workflow'].freeze
+    VALUES = %w[queue schedule workflow].freeze
     def self.from_value(value)
       value
     end
@@ -68,7 +68,7 @@ module OctridevVercel
     JOB = 'job'
     WEB = 'web'
     WORKER = 'worker'
-    VALUES = ['cron', 'job', 'web', 'worker'].freeze
+    VALUES = %w[cron job web worker].freeze
     def self.from_value(value)
       value
     end
@@ -104,7 +104,7 @@ module OctridevVercel
     V_2_GI = '2Gi'
     V_4_GI = '4Gi'
     V_8_GI = '8Gi'
-    VALUES = ['1Gi', '2Gi', '4Gi', '8Gi'].freeze
+    VALUES = %w[1Gi 2Gi 4Gi 8Gi].freeze
     def self.from_value(value)
       value
     end
@@ -130,7 +130,7 @@ module OctridevVercel
   module CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueArchitecture
     ARM64 = 'arm64'
     X86_64 = 'x86_64'
-    VALUES = ['arm64', 'x86_64'].freeze
+    VALUES = %w[arm64 x86_64].freeze
     def self.from_value(value)
       value
     end
@@ -286,7 +286,7 @@ module OctridevVercel
   module CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueArchitecture
     ARM64 = 'arm64'
     X86_64 = 'x86_64'
-    VALUES = ['arm64', 'x86_64'].freeze
+    VALUES = %w[arm64 x86_64].freeze
     def self.from_value(value)
       value
     end
@@ -363,7 +363,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -381,7 +381,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -399,7 +399,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -417,7 +417,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -452,7 +452,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -470,7 +470,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -548,7 +548,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -575,7 +575,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -584,7 +584,7 @@ module OctridevVercel
   module CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveMitigateAction
     CHALLENGE = 'challenge'
     DENY = 'deny'
-    VALUES = ['challenge', 'deny'].freeze
+    VALUES = %w[challenge deny].freeze
     def self.from_value(value)
       value
     end
@@ -612,7 +612,7 @@ module OctridevVercel
     APPEND = 'append'
     DELETE = 'delete'
     SET = 'set'
-    VALUES = ['append', 'delete', 'set'].freeze
+    VALUES = %w[append delete set].freeze
     def self.from_value(value)
       value
     end
@@ -651,7 +651,7 @@ module OctridevVercel
     MISS = 'miss'
     RESOURCE = 'resource'
     REWRITE = 'rewrite'
-    VALUES = ['error', 'filesystem', 'hit', 'miss', 'resource', 'rewrite'].freeze
+    VALUES = %w[error filesystem hit miss resource rewrite].freeze
     def self.from_value(value)
       value
     end

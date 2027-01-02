@@ -21,8 +21,7 @@ module OctridevVercel
       ingress: 'ingress'
     }.freeze
     REQUIRED_FIELDS = %i[egress ingress].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :egress, :ingress
@@ -187,7 +186,7 @@ module OctridevVercel
   module SessionArchitecture
     AMD64 = 'amd64'
     ARM64 = 'arm64'
-    VALUES = ['amd64', 'arm64'].freeze
+    VALUES = %w[amd64 arm64].freeze
     def self.from_value(value)
       value
     end
@@ -201,7 +200,7 @@ module OctridevVercel
     SNAPSHOTTING = 'snapshotting'
     STOPPED = 'stopped'
     STOPPING = 'stopping'
-    VALUES = ['aborted', 'failed', 'pending', 'running', 'snapshotting', 'stopped', 'stopping'].freeze
+    VALUES = %w[aborted failed pending running snapshotting stopped stopping].freeze
     def self.from_value(value)
       value
     end
@@ -229,8 +228,7 @@ module OctridevVercel
       started_at: 'startedAt'
     }.freeze
     REQUIRED_FIELDS = %i[args cwd exit_code id name session_id started_at].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[exit_code].freeze
 
     # @return [Array_of_String] The arguments of the command.
@@ -366,7 +364,7 @@ module OctridevVercel
   module SnapshotArchitecture
     AMD64 = 'amd64'
     ARM64 = 'arm64'
-    VALUES = ['amd64', 'arm64'].freeze
+    VALUES = %w[amd64 arm64].freeze
     def self.from_value(value)
       value
     end
@@ -375,7 +373,7 @@ module OctridevVercel
   module SnapshotCreationMethod
     AUTOMATIC = 'automatic'
     MANUAL = 'manual'
-    VALUES = ['automatic', 'manual'].freeze
+    VALUES = %w[automatic manual].freeze
     def self.from_value(value)
       value
     end
@@ -385,7 +383,7 @@ module OctridevVercel
     CREATED = 'created'
     DELETED = 'deleted'
     FAILED = 'failed'
-    VALUES = ['created', 'deleted', 'failed'].freeze
+    VALUES = %w[created deleted failed].freeze
     def self.from_value(value)
       value
     end
@@ -497,8 +495,7 @@ module OctridevVercel
       delete_evicted: 'deleteEvicted'
     }.freeze
     REQUIRED_FIELDS = %i[count].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[expiration].freeze
 
     # @return [Integer] Number of most recent snapshots to keep.
@@ -532,7 +529,8 @@ module OctridevVercel
   module UpdateSandboxRequestKeepLastSnapshots
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return UpdateSandboxRequestKeepLastSnapshotsObject.from_hash(hash)
+
+      UpdateSandboxRequestKeepLastSnapshotsObject.from_hash(hash)
     end
   end
 
@@ -543,8 +541,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header
@@ -578,8 +575,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header
@@ -613,8 +609,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header

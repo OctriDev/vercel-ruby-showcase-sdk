@@ -233,10 +233,27 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[team_id].freeze
 
-    attr_reader :created_at, :delivery, :disabled_at, :disabled_by, :disabled_reason,
-                :first_error_timestamp, :id, :name, :owner_id, :project_ids, :sampling, :schemas,
-                :source, :status, :team_id, :updated_at, :filter_v2, :integration_configuration_uri,
-                :integration_icon, :integration_website, :project_access
+    attr_reader :created_at,
+                :delivery,
+                :disabled_at,
+                :disabled_by,
+                :disabled_reason,
+                :first_error_timestamp,
+                :id,
+                :name,
+                :owner_id,
+                :project_ids,
+                :sampling,
+                :schemas,
+                :source,
+                :status,
+                :team_id,
+                :updated_at,
+                :filter_v2,
+                :integration_configuration_uri,
+                :integration_icon,
+                :integration_website,
+                :project_access
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -268,7 +285,7 @@ module OctridevVercel
   module GetDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression
     GZIP = 'gzip'
     NONE = 'none'
-    VALUES = ['gzip', 'none'].freeze
+    VALUES = %w[gzip none].freeze
     def self.from_value(value)
       value
     end
@@ -277,7 +294,7 @@ module OctridevVercel
   module GetDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -308,7 +325,7 @@ module OctridevVercel
   module GetDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpEncoding
     JSON = 'json'
     PROTO = 'proto'
-    VALUES = ['json', 'proto'].freeze
+    VALUES = %w[json proto].freeze
     def self.from_value(value)
       value
     end
@@ -361,7 +378,7 @@ module OctridevVercel
   module GetDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Encoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -383,9 +400,9 @@ module OctridevVercel
     PRIVATE = 'private'
     PUBLIC_READ = 'public-read'
     PUBLIC_READ_WRITE = 'public-read-write'
-    VALUES = [
-      'authenticated-read', 'aws-exec-read', 'bucket-owner-full-control', 'bucket-owner-read',
-      'private', 'public-read', 'public-read-write'
+    VALUES = %w[
+      authenticated-read aws-exec-read bucket-owner-full-control bucket-owner-read
+      private public-read public-read-write
     ].freeze
     def self.from_value(value)
       value
@@ -444,9 +461,9 @@ module OctridevVercel
     DISABLED_BY_OWNER = 'disabled-by-owner'
     FEATURE_NOT_AVAILABLE = 'feature-not-available'
     LIMITS_EXCEEDED = 'limits-exceeded'
-    VALUES = [
-      'account-plan-downgrade', 'disabled-by-admin', 'disabled-by-owner', 'feature-not-available',
-      'limits-exceeded'
+    VALUES = %w[
+      account-plan-downgrade disabled-by-admin disabled-by-owner feature-not-available
+      limits-exceeded
     ].freeze
     def self.from_value(value)
       value
@@ -456,7 +473,7 @@ module OctridevVercel
   module GetDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -479,7 +496,7 @@ module OctridevVercel
     LAMBDA = 'lambda'
     REDIRECT = 'redirect'
     STATIC = 'static'
-    VALUES = ['build', 'edge', 'external', 'firewall', 'lambda', 'redirect', 'static'].freeze
+    VALUES = %w[build edge external firewall lambda redirect static].freeze
     def self.from_value(value)
       value
     end
@@ -524,7 +541,7 @@ module OctridevVercel
   module GetDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -578,7 +595,7 @@ module OctridevVercel
     DISABLED = 'disabled'
     ENABLED = 'enabled'
     ERRORED = 'errored'
-    VALUES = ['disabled', 'enabled', 'errored'].freeze
+    VALUES = %w[disabled enabled errored].freeze
     def self.from_value(value)
       value
     end
@@ -587,7 +604,7 @@ module OctridevVercel
   module GetDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression
     GZIP = 'gzip'
     NONE = 'none'
-    VALUES = ['gzip', 'none'].freeze
+    VALUES = %w[gzip none].freeze
     def self.from_value(value)
       value
     end
@@ -596,7 +613,7 @@ module OctridevVercel
   module GetDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -627,7 +644,7 @@ module OctridevVercel
   module GetDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpEncoding
     JSON = 'json'
     PROTO = 'proto'
-    VALUES = ['json', 'proto'].freeze
+    VALUES = %w[json proto].freeze
     def self.from_value(value)
       value
     end
@@ -680,7 +697,7 @@ module OctridevVercel
   module GetDrainResponseWithIntegrationConfigurationUriDeliveryS3Encoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -702,9 +719,9 @@ module OctridevVercel
     PRIVATE = 'private'
     PUBLIC_READ = 'public-read'
     PUBLIC_READ_WRITE = 'public-read-write'
-    VALUES = [
-      'authenticated-read', 'aws-exec-read', 'bucket-owner-full-control', 'bucket-owner-read',
-      'private', 'public-read', 'public-read-write'
+    VALUES = %w[
+      authenticated-read aws-exec-read bucket-owner-full-control bucket-owner-read
+      private public-read public-read-write
     ].freeze
     def self.from_value(value)
       value

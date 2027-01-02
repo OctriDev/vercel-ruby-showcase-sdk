@@ -12,8 +12,7 @@ module OctridevVercel
       ref: 'ref'
     }.freeze
     REQUIRED_FIELDS = %i[created_at id name ref].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref
@@ -81,8 +80,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[date email name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :email, :name
@@ -112,8 +110,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[date email name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :email, :name
@@ -315,9 +312,24 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_env_id pr_id repo_pushed_at target].freeze
 
-    attr_reader :authorized, :authorized_by, :custom_env_id, :deploy_hook, :deployment_id,
-                :linked_project_id, :org, :pr_id, :project_id, :provider, :ref, :repo, :repo_id,
-                :repo_pushed_at, :sha, :target, :type, :url
+    attr_reader :authorized,
+                :authorized_by,
+                :custom_env_id,
+                :deploy_hook,
+                :deployment_id,
+                :linked_project_id,
+                :org,
+                :pr_id,
+                :project_id,
+                :provider,
+                :ref,
+                :repo,
+                :repo_id,
+                :repo_pushed_at,
+                :sha,
+                :target,
+                :type,
+                :url
     # @return [UserEventPayloadWithChoiceJobJobVercelPushCommitVerification] Since
     #   6 Nov 2025 The verification status of the commit. - 'verified' if the commit
     #   is verified - 'unverified' if the commit is not verified - 'unknown' if the
@@ -387,8 +399,7 @@ module OctridevVercel
       ref: 'ref'
     }.freeze
     REQUIRED_FIELDS = %i[created_at id name ref].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref
@@ -460,8 +471,7 @@ module OctridevVercel
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = %i[owner owner_id ref repo repo_id sha].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ref, :sha
@@ -613,10 +623,30 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_env_id pr_id repo_pushed_at target].freeze
 
-    attr_reader :authorized, :authorized_by, :before_sha, :created_at, :custom_env_id, :default_branch,
-                :deploy_hook, :deployment_id, :eventful, :forced, :force_new, :linked_project_id,
-                :owner, :pr_id, :project_id, :provider, :ref, :repo, :repo_id, :repo_pushed_at, :sha,
-                :target, :type, :url
+    attr_reader :authorized,
+                :authorized_by,
+                :before_sha,
+                :created_at,
+                :custom_env_id,
+                :default_branch,
+                :deploy_hook,
+                :deployment_id,
+                :eventful,
+                :forced,
+                :force_new,
+                :linked_project_id,
+                :owner,
+                :pr_id,
+                :project_id,
+                :provider,
+                :ref,
+                :repo,
+                :repo_id,
+                :repo_pushed_at,
+                :sha,
+                :target,
+                :type,
+                :url
     # @return [UserEventPayloadWithChoiceJobJobCursorOriginPushCommitVerification]
     #   Since 6 Nov 2025 The verification status of the commit. - 'verified' if the
     #   commit is verified - 'unverified' if the commit is not verified - 'unknown'

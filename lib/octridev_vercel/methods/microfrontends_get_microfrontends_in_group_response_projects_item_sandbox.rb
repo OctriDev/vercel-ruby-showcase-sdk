@@ -319,10 +319,20 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[attack_mode_active_until managed_rules].freeze
 
-        attr_reader :attack_mode_active_until, :attack_mode_enabled, :attack_mode_updated_at,
-                    :bot_id_enabled, :firewall_bypass_ips, :firewall_config_version,
-                    :firewall_enabled, :firewall_seawall_enabled, :firewall_updated_at, :ja3_enabled,
-                    :ja4_enabled, :log_headers, :managed_rules, :rulesets
+        attr_reader :attack_mode_active_until,
+                    :attack_mode_enabled,
+                    :attack_mode_updated_at,
+                    :bot_id_enabled,
+                    :firewall_bypass_ips,
+                    :firewall_config_version,
+                    :firewall_enabled,
+                    :firewall_seawall_enabled,
+                    :firewall_updated_at,
+                    :ja3_enabled,
+                    :ja4_enabled,
+                    :log_headers,
+                    :managed_rules,
+                    :rulesets
         # @return
         #   [GetMicrofrontendsInGroupResponseProjectsItemSecurityPageIntegrityEnabled]
         #   Whether Page Integrity is enabled for this project. Used by the metadata
@@ -463,7 +473,8 @@ module OctridevVercel
         ].freeze
 
         attr_reader :april2026_security_incident_migration_applied_from,
-                    :cve55182_migration_applied_from, :deployment_type
+                    :cve55182_migration_applied_from,
+                    :deployment_type
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)

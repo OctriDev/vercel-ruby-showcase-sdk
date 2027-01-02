@@ -110,7 +110,13 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :action, :active, :condition_group, :description, :id, :name, :valid,
+    attr_reader :action,
+                :active,
+                :condition_group,
+                :description,
+                :id,
+                :name,
+                :valid,
                 :validation_errors
 
     def initialize(**attributes)
@@ -151,7 +157,7 @@ module OctridevVercel
     LOG = 'log'
     RATE_LIMIT = 'rate_limit'
     REDIRECT = 'redirect'
-    VALUES = ['allow', 'bypass', 'challenge', 'deny', 'log', 'rate_limit', 'redirect'].freeze
+    VALUES = %w[allow bypass challenge deny log rate_limit redirect].freeze
     def self.from_value(value)
       value
     end
@@ -179,7 +185,7 @@ module OctridevVercel
     DENY = 'deny'
     LOG = 'log'
     RATE_LIMIT = 'rate_limit'
-    VALUES = ['challenge', 'deny', 'log', 'rate_limit'].freeze
+    VALUES = %w[challenge deny log rate_limit].freeze
     def self.from_value(value)
       value
     end
@@ -188,7 +194,7 @@ module OctridevVercel
   module GetSecurityFirewallConfigResponseDraftRulesItemWithValidTrueActionMitigateRateLimitAlgo
     FIXED_WINDOW = 'fixed_window'
     TOKEN_BUCKET = 'token_bucket'
-    VALUES = ['fixed_window', 'token_bucket'].freeze
+    VALUES = %w[fixed_window token_bucket].freeze
     def self.from_value(value)
       value
     end
@@ -237,9 +243,9 @@ module OctridevVercel
     RE = 're'
     SUB = 'sub'
     SUF = 'suf'
-    VALUES = [
-      'eq', 'ex', 'gt', 'gte', 'inc', 'list', 'lt', 'lte', 'neq', 'nex', 'ninc', 'pre', 're', 'sub',
-      'suf'
+    VALUES = %w[
+      eq ex gt gte inc list lt lte neq nex ninc pre re sub
+      suf
     ].freeze
     def self.from_value(value)
       value
@@ -281,13 +287,13 @@ module OctridevVercel
     TRAFFIC_SOURCE = 'traffic_source'
     TRUSTED_SOURCE = 'trusted_source'
     USER_AGENT = 'user_agent'
-    VALUES = [
-      'bot_category', 'bot_name', 'bot_protection', 'bot_status', 'cookie', 'domain_environment',
-      'environment', 'geo_as_number', 'geo_city', 'geo_continent', 'geo_country', 'geo_country_region',
-      'header', 'host', 'ip_address', 'ja3_digest', 'ja4_digest', 'method', 'path', 'protocol',
-      'query', 'rate_limit_api_id', 'raw_path', 'region', 'response_code', 'route', 'ruleset',
-      'scheme', 'server_action', 'shared_condition', 'target_path', 'traffic_source', 'trusted_source',
-      'user_agent'
+    VALUES = %w[
+      bot_category bot_name bot_protection bot_status cookie domain_environment
+      environment geo_as_number geo_city geo_continent geo_country geo_country_region
+      header host ip_address ja3_digest ja4_digest method path protocol
+      query rate_limit_api_id raw_path region response_code route ruleset
+      scheme server_action shared_condition target_path traffic_source trusted_source
+      user_agent
     ].freeze
     def self.from_value(value)
       value
@@ -310,7 +316,7 @@ module OctridevVercel
     LOG = 'log'
     RATE_LIMIT = 'rate_limit'
     REDIRECT = 'redirect'
-    VALUES = ['allow', 'bypass', 'challenge', 'deny', 'log', 'rate_limit', 'redirect'].freeze
+    VALUES = %w[allow bypass challenge deny log rate_limit redirect].freeze
     def self.from_value(value)
       value
     end
@@ -338,7 +344,7 @@ module OctridevVercel
     DENY = 'deny'
     LOG = 'log'
     RATE_LIMIT = 'rate_limit'
-    VALUES = ['challenge', 'deny', 'log', 'rate_limit'].freeze
+    VALUES = %w[challenge deny log rate_limit].freeze
     def self.from_value(value)
       value
     end
@@ -347,7 +353,7 @@ module OctridevVercel
   module GetSecurityFirewallConfigResponseDraftRulesItemWithValidFalseActionMitigateRateLimitAlgo
     FIXED_WINDOW = 'fixed_window'
     TOKEN_BUCKET = 'token_bucket'
-    VALUES = ['fixed_window', 'token_bucket'].freeze
+    VALUES = %w[fixed_window token_bucket].freeze
     def self.from_value(value)
       value
     end
@@ -396,9 +402,9 @@ module OctridevVercel
     RE = 're'
     SUB = 'sub'
     SUF = 'suf'
-    VALUES = [
-      'eq', 'ex', 'gt', 'gte', 'inc', 'list', 'lt', 'lte', 'neq', 'nex', 'ninc', 'pre', 're', 'sub',
-      'suf'
+    VALUES = %w[
+      eq ex gt gte inc list lt lte neq nex ninc pre re sub
+      suf
     ].freeze
     def self.from_value(value)
       value
@@ -440,13 +446,13 @@ module OctridevVercel
     TRAFFIC_SOURCE = 'traffic_source'
     TRUSTED_SOURCE = 'trusted_source'
     USER_AGENT = 'user_agent'
-    VALUES = [
-      'bot_category', 'bot_name', 'bot_protection', 'bot_status', 'cookie', 'domain_environment',
-      'environment', 'geo_as_number', 'geo_city', 'geo_continent', 'geo_country', 'geo_country_region',
-      'header', 'host', 'ip_address', 'ja3_digest', 'ja4_digest', 'method', 'path', 'protocol',
-      'query', 'rate_limit_api_id', 'raw_path', 'region', 'response_code', 'route', 'ruleset',
-      'scheme', 'server_action', 'shared_condition', 'target_path', 'traffic_source', 'trusted_source',
-      'user_agent'
+    VALUES = %w[
+      bot_category bot_name bot_protection bot_status cookie domain_environment
+      environment geo_as_number geo_city geo_continent geo_country geo_country_region
+      header host ip_address ja3_digest ja4_digest method path protocol
+      query rate_limit_api_id raw_path region response_code route ruleset
+      scheme server_action shared_condition target_path traffic_source trusted_source
+      user_agent
     ].freeze
     def self.from_value(value)
       value

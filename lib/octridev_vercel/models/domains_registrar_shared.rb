@@ -8,6 +8,7 @@ module OctridevVercel
   class AdditionalContactInfoRequired
     include BuySingleDomainBadRequestError
     include BuyDomainsBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -66,6 +67,7 @@ module OctridevVercel
     include GetContactInfoSchemaBadRequestError
     include TransferInDomainBadRequestError
     include RenewDomainBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -121,6 +123,7 @@ module OctridevVercel
   # The domain was bought too recently to determine verification status.
   class BoughtTooRecently
     include GetDomainContactVerificationBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -188,6 +191,7 @@ module OctridevVercel
   # The operation cannot be completed because DNSSEC is enabled for the domain.
   class DNSSECEnabled
     include TransferInDomainBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -243,6 +247,7 @@ module OctridevVercel
   # Duplicate domains were provided.
   class DuplicateDomains
     include BuyDomainsBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -311,6 +316,7 @@ module OctridevVercel
   class EmojiTldNotSupported
     include BuySingleDomainBadRequestError
     include BuyDomainsBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -369,6 +375,7 @@ module OctridevVercel
     include BuyDomainsBadRequestError
     include TransferInDomainBadRequestError
     include RenewDomainBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -432,6 +439,7 @@ module OctridevVercel
     include UpdateDomainNameserversPermissionDeniedError
     include GetDomainContactVerificationPermissionDeniedError
     include GetOrderPermissionDeniedError
+
     FIELDS = {
       status: 'status',
       code: 'code',
@@ -501,6 +509,7 @@ module OctridevVercel
     include UpdateDomainAutoRenewBadRequestError
     include UpdateDomainNameserversBadRequestError
     include GetDomainContactVerificationBadRequestError
+
     FIELDS = {
       issues: 'issues',
       message: 'message'
@@ -590,6 +599,7 @@ module OctridevVercel
   class InvalidAdditionalContactInfo
     include BuySingleDomainBadRequestError
     include BuyDomainsBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',

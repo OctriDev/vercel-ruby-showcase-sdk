@@ -183,8 +183,7 @@ module OctridevVercel
           auto_renew: 'autoRenew'
         }.freeze
         REQUIRED_FIELDS = %i[auto_renew].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :auto_renew
@@ -299,10 +298,10 @@ module OctridevVercel
         PENDING_REGISTRY_UNLOCK = 'pending_registry_unlock'
         REJECTED = 'rejected'
         SUBMITTING_TRANSFER = 'submitting_transfer'
-        VALUES = [
-          'canceled', 'canceled_pending_refund', 'completed', 'created', 'failed', 'pending',
-          'pending_insert', 'pending_new_auth_code', 'pending_transfer', 'pending_unlock',
-          'pending_registry_unlock', 'rejected', 'submitting_transfer'
+        VALUES = %w[
+          canceled canceled_pending_refund completed created failed pending
+          pending_insert pending_new_auth_code pending_transfer pending_unlock
+          pending_registry_unlock rejected submitting_transfer
         ].freeze
         def self.from_value(value)
           value
@@ -315,7 +314,7 @@ module OctridevVercel
         PUT = 'PUT'
         DELETE = 'DELETE'
         PATCH = 'PATCH'
-        VALUES = ['GET', 'POST', 'PUT', 'DELETE', 'PATCH'].freeze
+        VALUES = %w[GET POST PUT DELETE PATCH].freeze
         def self.from_value(value)
           value
         end
@@ -327,7 +326,7 @@ module OctridevVercel
         PUT = 'PUT'
         DELETE = 'DELETE'
         PATCH = 'PATCH'
-        VALUES = ['GET', 'POST', 'PUT', 'DELETE', 'PATCH'].freeze
+        VALUES = %w[GET POST PUT DELETE PATCH].freeze
         def self.from_value(value)
           value
         end
@@ -339,7 +338,7 @@ module OctridevVercel
         PUT = 'PUT'
         DELETE = 'DELETE'
         PATCH = 'PATCH'
-        VALUES = ['GET', 'POST', 'PUT', 'DELETE', 'PATCH'].freeze
+        VALUES = %w[GET POST PUT DELETE PATCH].freeze
         def self.from_value(value)
           value
         end
@@ -351,7 +350,7 @@ module OctridevVercel
         PUT = 'PUT'
         DELETE = 'DELETE'
         PATCH = 'PATCH'
-        VALUES = ['GET', 'POST', 'PUT', 'DELETE', 'PATCH'].freeze
+        VALUES = %w[GET POST PUT DELETE PATCH].freeze
         def self.from_value(value)
           value
         end
@@ -362,7 +361,7 @@ module OctridevVercel
         PURCHASING = 'purchasing'
         COMPLETED = 'completed'
         FAILED = 'failed'
-        VALUES = ['draft', 'purchasing', 'completed', 'failed'].freeze
+        VALUES = %w[draft purchasing completed failed].freeze
         def self.from_value(value)
           value
         end

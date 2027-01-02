@@ -9,8 +9,7 @@ module OctridevVercel
       team_name: 'teamName'
     }.freeze
     REQUIRED_FIELDS = %i[team_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :team_name
@@ -39,8 +38,7 @@ module OctridevVercel
       team_name: 'teamName'
     }.freeze
     REQUIRED_FIELDS = %i[team_id team_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :team_id, :team_name

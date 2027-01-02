@@ -218,8 +218,7 @@ module OctridevVercel
           canary_deployment_id: 'canaryDeploymentId'
         }.freeze
         REQUIRED_FIELDS = %i[canary_deployment_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The ID of the canary deployment to complete

@@ -36,8 +36,16 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :domain, :level, :message, :message_truncated, :request_method, :request_path,
-                    :response_status_code, :row_id, :source, :timestamp_in_ms
+        attr_reader :domain,
+                    :level,
+                    :message,
+                    :message_truncated,
+                    :request_method,
+                    :request_path,
+                    :response_status_code,
+                    :row_id,
+                    :source,
+                    :timestamp_in_ms
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -73,7 +81,7 @@ module OctridevVercel
         INFO = 'info'
         TRACE = 'trace'
         WARNING = 'warning'
-        VALUES = ['debug', 'error', 'fatal', 'info', 'trace', 'warning'].freeze
+        VALUES = %w[debug error fatal info trace warning].freeze
         def self.from_value(value)
           value
         end
@@ -85,7 +93,7 @@ module OctridevVercel
         EDGE_MIDDLEWARE = 'edge-middleware'
         REQUEST = 'request'
         SERVERLESS = 'serverless'
-        VALUES = ['delimiter', 'edge-function', 'edge-middleware', 'request', 'serverless'].freeze
+        VALUES = %w[delimiter edge-function edge-middleware request serverless].freeze
         def self.from_value(value)
           value
         end

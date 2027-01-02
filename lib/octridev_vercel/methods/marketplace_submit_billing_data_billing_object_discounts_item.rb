@@ -492,8 +492,7 @@ module OctridevVercel
           start: 'start'
         }.freeze
         REQUIRED_FIELDS = %i[amount billing_plan_id name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Discount amount. A dollar-based decimal string.

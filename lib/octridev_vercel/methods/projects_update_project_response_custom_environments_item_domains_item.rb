@@ -37,8 +37,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[custom_environment_id git_branch redirect redirect_status_code].freeze
 
-        attr_reader :apex_name, :created_at, :custom_environment_id, :git_branch, :name, :project_id,
-                    :redirect, :redirect_status_code, :updated_at
+        attr_reader :apex_name,
+                    :created_at,
+                    :custom_environment_id,
+                    :git_branch,
+                    :name,
+                    :project_id,
+                    :redirect,
+                    :redirect_status_code,
+                    :updated_at
         # @return
         #   [Array_of_UpdateProjectResponseCustomEnvironmentsItemDomainsItemVerificationItem]
         #   A list of verification challenges, one of which must be completed to verify
@@ -344,11 +351,20 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :build_machine_elastic_last_updated, :build_machine_elastic_reason,
-                    :build_machine_elastic_transition, :build_machine_selection, :build_machine_type,
-                    :build_queue, :elastic_concurrency_enabled, :enable_functions_beta, :fluid,
-                    :function_default_memory_type, :function_default_regions,
-                    :function_default_timeout, :function_zero_config_failover, :is_nsnb_disabled
+        attr_reader :build_machine_elastic_last_updated,
+                    :build_machine_elastic_reason,
+                    :build_machine_elastic_transition,
+                    :build_machine_selection,
+                    :build_machine_type,
+                    :build_queue,
+                    :elastic_concurrency_enabled,
+                    :enable_functions_beta,
+                    :fluid,
+                    :function_default_memory_type,
+                    :function_default_regions,
+                    :function_default_timeout,
+                    :function_zero_config_failover,
+                    :is_nsnb_disabled
         # @return [UpdateProjectResponseDefaultResourceConfigElasticBuildMachine]
         #   Server-owned Elastic assignment; responses may fall back to the legacy
         #   label. Not accepted as input. Memory is measured in MiB.
@@ -384,8 +400,7 @@ module OctridevVercel
           expiration_days_production: 'expirationDaysProduction'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Float] Minimum number of production deployments to keep for this

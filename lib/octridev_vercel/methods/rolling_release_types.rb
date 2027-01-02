@@ -284,8 +284,7 @@ module OctridevVercel
           rolling_release: 'rollingRelease'
         }.freeze
         REQUIRED_FIELDS = %i[rolling_release].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[rolling_release].freeze
 
         attr_reader :rolling_release

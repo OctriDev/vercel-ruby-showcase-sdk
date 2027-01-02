@@ -236,11 +236,20 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :build_machine_elastic_last_updated, :build_machine_elastic_reason,
-                    :build_machine_elastic_transition, :build_machine_selection, :build_machine_type,
-                    :build_queue, :elastic_concurrency_enabled, :enable_functions_beta, :fluid,
-                    :function_default_memory_type, :function_default_regions,
-                    :function_default_timeout, :function_zero_config_failover, :is_nsnb_disabled
+        attr_reader :build_machine_elastic_last_updated,
+                    :build_machine_elastic_reason,
+                    :build_machine_elastic_transition,
+                    :build_machine_selection,
+                    :build_machine_type,
+                    :build_queue,
+                    :elastic_concurrency_enabled,
+                    :enable_functions_beta,
+                    :fluid,
+                    :function_default_memory_type,
+                    :function_default_regions,
+                    :function_default_timeout,
+                    :function_zero_config_failover,
+                    :is_nsnb_disabled
         # @return [DeleteProjectAvatarResponseResourceConfigElasticBuildMachine]
         #   Server-owned Elastic assignment; responses may fall back to the legacy
         #   label. Not accepted as input. Memory is measured in MiB.
@@ -274,8 +283,7 @@ module OctridevVercel
           username: 'username'
         }.freeze
         REQUIRED_FIELDS = %i[created_at description user_id username].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Float] Timestamp of when the rollback was requested.

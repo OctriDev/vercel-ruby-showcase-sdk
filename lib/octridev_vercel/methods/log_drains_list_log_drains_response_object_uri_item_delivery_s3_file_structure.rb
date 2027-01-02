@@ -26,7 +26,7 @@ module OctridevVercel
         JSON = 'json'
         NDJSON = 'ndjson'
         PROTOBUF = 'protobuf'
-        VALUES = ['json', 'ndjson', 'protobuf'].freeze
+        VALUES = %w[json ndjson protobuf].freeze
         def self.from_value(value)
           value
         end
@@ -48,9 +48,9 @@ module OctridevVercel
         PRIVATE = 'private'
         PUBLIC_READ = 'public-read'
         PUBLIC_READ_WRITE = 'public-read-write'
-        VALUES = [
-          'authenticated-read', 'aws-exec-read', 'bucket-owner-full-control', 'bucket-owner-read',
-          'private', 'public-read', 'public-read-write'
+        VALUES = %w[
+          authenticated-read aws-exec-read bucket-owner-full-control bucket-owner-read
+          private public-read public-read-write
         ].freeze
         def self.from_value(value)
           value
@@ -71,9 +71,9 @@ module OctridevVercel
         DISABLED_BY_OWNER = 'disabled-by-owner'
         FEATURE_NOT_AVAILABLE = 'feature-not-available'
         LIMITS_EXCEEDED = 'limits-exceeded'
-        VALUES = [
-          'account-plan-downgrade', 'disabled-by-admin', 'disabled-by-owner',
-          'feature-not-available', 'limits-exceeded'
+        VALUES = %w[
+          account-plan-downgrade disabled-by-admin disabled-by-owner
+          feature-not-available limits-exceeded
         ].freeze
         def self.from_value(value)
           value
@@ -83,7 +83,7 @@ module OctridevVercel
       module CreateLogDrainEnvironmentsItem
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['preview', 'production'].freeze
+        VALUES = %w[preview production].freeze
         def self.from_value(value)
           value
         end
@@ -92,7 +92,7 @@ module OctridevVercel
       module CreateLogDrainDeliveryFormat
         JSON = 'json'
         NDJSON = 'ndjson'
-        VALUES = ['json', 'ndjson'].freeze
+        VALUES = %w[json ndjson].freeze
         def self.from_value(value)
           value
         end
@@ -106,7 +106,7 @@ module OctridevVercel
         LAMBDA = 'lambda'
         REDIRECT = 'redirect'
         STATIC = 'static'
-        VALUES = ['build', 'edge', 'external', 'firewall', 'lambda', 'redirect', 'static'].freeze
+        VALUES = %w[build edge external firewall lambda redirect static].freeze
         def self.from_value(value)
           value
         end
@@ -116,7 +116,7 @@ module OctridevVercel
         JSON = 'json'
         NDJSON = 'ndjson'
         PROTOBUF = 'protobuf'
-        VALUES = ['json', 'ndjson', 'protobuf'].freeze
+        VALUES = %w[json ndjson protobuf].freeze
         def self.from_value(value)
           value
         end
@@ -125,7 +125,7 @@ module OctridevVercel
       module CreateLogDrainResponseCreatedFrom
         INTEGRATION = 'integration'
         SELF_SERVED = 'self-served'
-        VALUES = ['integration', 'self-served'].freeze
+        VALUES = %w[integration self-served].freeze
         def self.from_value(value)
           value
         end
@@ -134,7 +134,7 @@ module OctridevVercel
       module ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Encoding
         JSON = 'json'
         NDJSON = 'ndjson'
-        VALUES = ['json', 'ndjson'].freeze
+        VALUES = %w[json ndjson].freeze
         def self.from_value(value)
           value
         end
@@ -143,7 +143,7 @@ module OctridevVercel
       module ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSamplingItemEnv
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['preview', 'production'].freeze
+        VALUES = %w[preview production].freeze
         def self.from_value(value)
           value
         end
@@ -153,7 +153,7 @@ module OctridevVercel
         DISABLED = 'disabled'
         ENABLED = 'enabled'
         ERRORED = 'errored'
-        VALUES = ['disabled', 'enabled', 'errored'].freeze
+        VALUES = %w[disabled enabled errored].freeze
         def self.from_value(value)
           value
         end
@@ -177,7 +177,7 @@ module OctridevVercel
         DISABLED = 'disabled'
         ENABLED = 'enabled'
         ERRORED = 'errored'
-        VALUES = ['disabled', 'enabled', 'errored'].freeze
+        VALUES = %w[disabled enabled errored].freeze
         def self.from_value(value)
           value
         end
@@ -200,7 +200,7 @@ module OctridevVercel
       module ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['preview', 'production'].freeze
+        VALUES = %w[preview production].freeze
         def self.from_value(value)
           value
         end
@@ -214,7 +214,7 @@ module OctridevVercel
         LAMBDA = 'lambda'
         REDIRECT = 'redirect'
         STATIC = 'static'
-        VALUES = ['build', 'edge', 'external', 'firewall', 'lambda', 'redirect', 'static'].freeze
+        VALUES = %w[build edge external firewall lambda redirect static].freeze
         def self.from_value(value)
           value
         end
@@ -223,7 +223,7 @@ module OctridevVercel
       module GetIntegrationLogDrainsResponseItemCreatedFrom
         INTEGRATION = 'integration'
         SELF_SERVED = 'self-served'
-        VALUES = ['integration', 'self-served'].freeze
+        VALUES = %w[integration self-served].freeze
         def self.from_value(value)
           value
         end
@@ -240,7 +240,7 @@ module OctridevVercel
       module ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpEncoding
         JSON = 'json'
         NDJSON = 'ndjson'
-        VALUES = ['json', 'ndjson'].freeze
+        VALUES = %w[json ndjson].freeze
         def self.from_value(value)
           value
         end
@@ -282,9 +282,9 @@ module OctridevVercel
         DISABLED_BY_OWNER = 'disabled-by-owner'
         FEATURE_NOT_AVAILABLE = 'feature-not-available'
         LIMITS_EXCEEDED = 'limits-exceeded'
-        VALUES = [
-          'account-plan-downgrade', 'disabled-by-admin', 'disabled-by-owner',
-          'feature-not-available', 'limits-exceeded'
+        VALUES = %w[
+          account-plan-downgrade disabled-by-admin disabled-by-owner
+          feature-not-available limits-exceeded
         ].freeze
         def self.from_value(value)
           value
@@ -322,7 +322,7 @@ module OctridevVercel
       module ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemDeliveryOtlphttpEncoding
         JSON = 'json'
         PROTO = 'proto'
-        VALUES = ['json', 'proto'].freeze
+        VALUES = %w[json proto].freeze
         def self.from_value(value)
           value
         end
@@ -331,7 +331,7 @@ module OctridevVercel
       module ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2FilterBasicDeploymentEnvironmentsItem
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['preview', 'production'].freeze
+        VALUES = %w[preview production].freeze
         def self.from_value(value)
           value
         end
@@ -340,7 +340,7 @@ module OctridevVercel
       module CreateConfigurableLogDrainEnvironmentsItem
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['preview', 'production'].freeze
+        VALUES = %w[preview production].freeze
         def self.from_value(value)
           value
         end
@@ -447,7 +447,7 @@ module OctridevVercel
       module ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessAllManagedBy
         DRAIN = 'drain'
         INTEGRATION = 'integration'
-        VALUES = ['drain', 'integration'].freeze
+        VALUES = %w[drain integration].freeze
         def self.from_value(value)
           value
         end
@@ -461,7 +461,7 @@ module OctridevVercel
         LAMBDA = 'lambda'
         REDIRECT = 'redirect'
         STATIC = 'static'
-        VALUES = ['build', 'edge', 'external', 'firewall', 'lambda', 'redirect', 'static'].freeze
+        VALUES = %w[build edge external firewall lambda redirect static].freeze
         def self.from_value(value)
           value
         end
@@ -484,7 +484,7 @@ module OctridevVercel
       module ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemProjectAccessSomeManagedBy
         DRAIN = 'drain'
         INTEGRATION = 'integration'
-        VALUES = ['drain', 'integration'].freeze
+        VALUES = %w[drain integration].freeze
         def self.from_value(value)
           value
         end
@@ -498,9 +498,9 @@ module OctridevVercel
         PRIVATE = 'private'
         PUBLIC_READ = 'public-read'
         PUBLIC_READ_WRITE = 'public-read-write'
-        VALUES = [
-          'authenticated-read', 'aws-exec-read', 'bucket-owner-full-control', 'bucket-owner-read',
-          'private', 'public-read', 'public-read-write'
+        VALUES = %w[
+          authenticated-read aws-exec-read bucket-owner-full-control bucket-owner-read
+          private public-read public-read-write
         ].freeze
         def self.from_value(value)
           value
@@ -523,7 +523,7 @@ module OctridevVercel
         LAMBDA = 'lambda'
         REDIRECT = 'redirect'
         STATIC = 'static'
-        VALUES = ['build', 'edge', 'external', 'firewall', 'lambda', 'redirect', 'static'].freeze
+        VALUES = %w[build edge external firewall lambda redirect static].freeze
         def self.from_value(value)
           value
         end
@@ -550,7 +550,7 @@ module OctridevVercel
       module ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpCompression
         GZIP = 'gzip'
         NONE = 'none'
-        VALUES = ['gzip', 'none'].freeze
+        VALUES = %w[gzip none].freeze
         def self.from_value(value)
           value
         end
@@ -563,7 +563,7 @@ module OctridevVercel
         EDGE = 'edge'
         EXTERNAL = 'external'
         FIREWALL = 'firewall'
-        VALUES = ['static', 'lambda', 'build', 'edge', 'external', 'firewall'].freeze
+        VALUES = %w[static lambda build edge external firewall].freeze
         def self.from_value(value)
           value
         end

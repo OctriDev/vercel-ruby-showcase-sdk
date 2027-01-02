@@ -12,8 +12,7 @@ module OctridevVercel
           slug: 'slug'
         }.freeze
         REQUIRED_FIELDS = %i[environments slug].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :environments, :slug
@@ -103,8 +102,16 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[env_var_prefix framework].freeze
 
-        attr_reader :deployments, :environments, :environment_variables, :env_var_prefix, :framework,
-                    :id, :latest_deployment, :make_env_vars_sensitive, :name, :project_id
+        attr_reader :deployments,
+                    :environments,
+                    :environment_variables,
+                    :env_var_prefix,
+                    :framework,
+                    :id,
+                    :latest_deployment,
+                    :make_env_vars_sensitive,
+                    :name,
+                    :project_id
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -130,8 +137,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[label].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label, :value
@@ -160,8 +166,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[label].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label, :value
@@ -190,8 +195,7 @@ module OctridevVercel
           line: 'line'
         }.freeze
         REQUIRED_FIELDS = %i[amount line].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :amount, :line
@@ -266,10 +270,23 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :cost, :description, :details, :disabled, :effective_date, :highlighted_details,
-                    :id, :initial_charge, :maximum_amount, :maximum_amount_auto_purchase_per_period,
-                    :minimum_amount, :name, :payment_method_required, :preauthorization_amount,
-                    :quote, :scope, :type
+        attr_reader :cost,
+                    :description,
+                    :details,
+                    :disabled,
+                    :effective_date,
+                    :highlighted_details,
+                    :id,
+                    :initial_charge,
+                    :maximum_amount,
+                    :maximum_amount_auto_purchase_per_period,
+                    :minimum_amount,
+                    :name,
+                    :payment_method_required,
+                    :preauthorization_amount,
+                    :quote,
+                    :scope,
+                    :type
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -341,8 +358,17 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :agent_tools, :auto_sensitive, :billable, :mcp, :mcp_readonly, :projects,
-                    :secret_rotation, :secrets_sync, :sso, :transferable, :v0
+        attr_reader :agent_tools,
+                    :auto_sensitive,
+                    :billable,
+                    :mcp,
+                    :mcp_readonly,
+                    :projects,
+                    :secret_rotation,
+                    :secrets_sync,
+                    :sso,
+                    :transferable,
+                    :v0
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -477,10 +503,24 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :agent_tools, :auto_sensitive, :billable, :connected_import_resource,
-                    :database_ui, :import_resource, :linking, :mcp, :mcp_readonly,
-                    :native_import_resource, :projects, :sandbox, :secret_rotation, :secrets_sync,
-                    :sso, :transferable, :v0, :v0_flavors
+        attr_reader :agent_tools,
+                    :auto_sensitive,
+                    :billable,
+                    :connected_import_resource,
+                    :database_ui,
+                    :import_resource,
+                    :linking,
+                    :mcp,
+                    :mcp_readonly,
+                    :native_import_resource,
+                    :projects,
+                    :sandbox,
+                    :secret_rotation,
+                    :secrets_sync,
+                    :sso,
+                    :transferable,
+                    :v0,
+                    :v0_flavors
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -541,8 +581,7 @@ module OctridevVercel
           title: 'title'
         }.freeze
         REQUIRED_FIELDS = %i[href title].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :href, :title

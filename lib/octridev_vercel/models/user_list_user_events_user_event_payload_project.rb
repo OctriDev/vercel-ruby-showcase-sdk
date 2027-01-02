@@ -47,8 +47,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -119,8 +118,7 @@ module OctridevVercel
       vercel_region: 'vercelRegion'
     }.freeze
     REQUIRED_FIELDS = %i[aws_service_name configuration_id id name vercel_region].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :aws_service_name, :configuration_id, :id, :name, :private_dns_names, :vercel_region
@@ -153,8 +151,7 @@ module OctridevVercel
       vercel_region: 'vercelRegion'
     }.freeze
     REQUIRED_FIELDS = %i[aws_service_name configuration_id id name vercel_region].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :aws_service_name, :configuration_id, :id, :name, :private_dns_names, :vercel_region
@@ -228,8 +225,7 @@ module OctridevVercel
       vercel_region: 'vercelRegion'
     }.freeze
     REQUIRED_FIELDS = %i[aws_service_name id name project_id vercel_region].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :aws_service_name, :id, :name, :private_dns_names, :project_id, :vercel_region
@@ -262,8 +258,7 @@ module OctridevVercel
       vercel_region: 'vercelRegion'
     }.freeze
     REQUIRED_FIELDS = %i[aws_service_name id name project_id vercel_region].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :aws_service_name, :id, :name, :private_dns_names, :project_id, :vercel_region
@@ -334,8 +329,7 @@ module OctridevVercel
       private_dns_names: 'privateDnsNames'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :environment_ids, :name, :private_dns_names
@@ -366,8 +360,7 @@ module OctridevVercel
       private_dns_names: 'privateDnsNames'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :environment_ids, :name, :private_dns_names
@@ -439,8 +432,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[branch project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :branch, :project_id, :project_name
@@ -508,11 +500,15 @@ module OctridevVercel
       spend_limit_in_dollars: 'spendLimitInDollars'
     }.freeze
     REQUIRED_FIELDS = %i[disabled_at enabled_at id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[canceled_at sample_rate_percent spend_limit_in_dollars].freeze
 
-    attr_reader :canceled_at, :disabled_at, :enabled_at, :id, :paid_at, :sample_rate_percent,
+    attr_reader :canceled_at,
+                :disabled_at,
+                :enabled_at,
+                :id,
+                :paid_at,
+                :sample_rate_percent,
                 :spend_limit_in_dollars
 
     def initialize(**attributes)
@@ -544,11 +540,15 @@ module OctridevVercel
       spend_limit_in_dollars: 'spendLimitInDollars'
     }.freeze
     REQUIRED_FIELDS = %i[disabled_at enabled_at id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[canceled_at sample_rate_percent spend_limit_in_dollars].freeze
 
-    attr_reader :canceled_at, :disabled_at, :enabled_at, :id, :paid_at, :sample_rate_percent,
+    attr_reader :canceled_at,
+                :disabled_at,
+                :enabled_at,
+                :id,
+                :paid_at,
+                :sample_rate_percent,
                 :spend_limit_in_dollars
 
     def initialize(**attributes)
@@ -615,8 +615,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[project_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[prev_project_analytics].freeze
 
     attr_reader :prev_project_analytics, :project_analytics, :project_id, :project_name

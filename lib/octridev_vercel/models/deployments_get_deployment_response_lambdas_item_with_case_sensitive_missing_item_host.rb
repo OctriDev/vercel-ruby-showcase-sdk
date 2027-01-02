@@ -52,8 +52,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -156,8 +155,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :lt, :lte, :neq, :ninc, :pre, :suf
@@ -185,8 +183,7 @@ module OctridevVercel
       key: 'key'
     }.freeze
     REQUIRED_FIELDS = %i[key].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :key
@@ -344,9 +341,25 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :case_sensitive, :check, :continue, :dest, :destination, :env, :has, :headers,
-                :important, :locale, :methods, :missing, :mitigate, :override,
-                :respect_origin_cache_control, :src, :status, :status_code, :transforms
+    attr_reader :case_sensitive,
+                :check,
+                :continue,
+                :dest,
+                :destination,
+                :env,
+                :has,
+                :headers,
+                :important,
+                :locale,
+                :methods,
+                :missing,
+                :mitigate,
+                :override,
+                :respect_origin_cache_control,
+                :src,
+                :status,
+                :status_code,
+                :transforms
     # @return [Float] A middleware index in the `middleware` key under the build
     #   result
     attr_reader :middleware
@@ -481,9 +494,21 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :build_command, :clean_urls, :dev_command, :framework, :headers, :ignore_command,
-                :install_command, :name, :output_directory, :redirects, :rewrites, :routes, :runtime,
-                :schema, :trailing_slash
+    attr_reader :build_command,
+                :clean_urls,
+                :dev_command,
+                :framework,
+                :headers,
+                :ignore_command,
+                :install_command,
+                :name,
+                :output_directory,
+                :redirects,
+                :rewrites,
+                :routes,
+                :runtime,
+                :schema,
+                :trailing_slash
     # @return
     #   [Array_of_GetDeploymentResponseLambdasServicesItemExperimentalServicesV2BindingsItem]
     #   Caller-side bindings to other services.
@@ -529,8 +554,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[id name slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :avatar, :id, :name, :slug

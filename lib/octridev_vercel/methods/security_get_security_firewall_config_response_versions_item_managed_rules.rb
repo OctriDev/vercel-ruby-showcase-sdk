@@ -377,9 +377,21 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :bot_id_enabled, :changes, :conditions, :crs, :firewall_enabled, :id, :ips,
-                    :log_headers, :managed_rules, :owner_id, :project_key, :rules, :rulesets,
-                    :updated_at, :version
+        attr_reader :bot_id_enabled,
+                    :changes,
+                    :conditions,
+                    :crs,
+                    :firewall_enabled,
+                    :id,
+                    :ips,
+                    :log_headers,
+                    :managed_rules,
+                    :owner_id,
+                    :project_key,
+                    :rules,
+                    :rulesets,
+                    :updated_at,
+                    :version
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -401,6 +413,7 @@ module OctridevVercel
 
       class GetSecurityFirewallConfigResponse
         include ::Enumerable
+
         FIELDS = {
           active: 'active',
           draft: 'draft',

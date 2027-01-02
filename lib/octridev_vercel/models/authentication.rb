@@ -198,6 +198,7 @@ module OctridevVercel
   module AuthTokenScopesItem
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'user' => AuthTokenScopesItemUser, 'team' => AuthTokenScopesItemTeam }
       type = mapping[hash['type']]
       return type.from_hash(hash) if type
@@ -228,9 +229,9 @@ module OctridevVercel
     SAML = 'saml'
     SMS = 'sms'
     TOKEN_EXCHANGE_OIDC = 'token-exchange-oidc'
-    VALUES = [
-      'app', 'apple', 'bitbucket', 'chatgpt', 'email', 'emu', 'github', 'github-webhook', 'gitlab',
-      'google', 'invite', 'manual', 'otp', 'passkey', 'saml', 'sms', 'token-exchange-oidc'
+    VALUES = %w[
+      app apple bitbucket chatgpt email emu github github-webhook gitlab
+      google invite manual otp passkey saml sms token-exchange-oidc
     ].freeze
     def self.from_value(value)
       value
@@ -243,7 +244,7 @@ module OctridevVercel
     RECOVERY_CODE = 'recovery-code'
     TOTP = 'totp'
     WEBAUTHN = 'webauthn'
-    VALUES = ['email-otp', 'otp', 'recovery-code', 'totp', 'webauthn'].freeze
+    VALUES = %w[email-otp otp recovery-code totp webauthn].freeze
     def self.from_value(value)
       value
     end
@@ -281,9 +282,9 @@ module OctridevVercel
     SAML = 'saml'
     SMS = 'sms'
     TOKEN_EXCHANGE_OIDC = 'token-exchange-oidc'
-    VALUES = [
-      'app', 'apple', 'bitbucket', 'chatgpt', 'email', 'emu', 'github', 'github-webhook', 'gitlab',
-      'google', 'invite', 'manual', 'otp', 'passkey', 'saml', 'sms', 'token-exchange-oidc'
+    VALUES = %w[
+      app apple bitbucket chatgpt email emu github github-webhook gitlab
+      google invite manual otp passkey saml sms token-exchange-oidc
     ].freeze
     def self.from_value(value)
       value
@@ -307,7 +308,7 @@ module OctridevVercel
   module DeleteAuthTokenLogoutSource
     V0 = 'v0'
     VERCEL = 'vercel'
-    VALUES = ['v0', 'vercel'].freeze
+    VALUES = %w[v0 vercel].freeze
     def self.from_value(value)
       value
     end
@@ -330,8 +331,7 @@ module OctridevVercel
       token_type: 'token_type'
     }.freeze
     REQUIRED_FIELDS = %i[access_token id_token token_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[access_token token_type].freeze
 
     attr_reader :access_token, :expires_in, :id_token, :refresh_token, :token_type
@@ -363,8 +363,7 @@ module OctridevVercel
       token_type: 'token_type'
     }.freeze
     REQUIRED_FIELDS = %i[access_token expires_in id_token refresh_token token_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :access_token, :expires_in, :id_token, :refresh_token, :token_type
@@ -400,8 +399,7 @@ module OctridevVercel
       prev: 'prev'
     }.freeze
     REQUIRED_FIELDS = %i[count next_ prev].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[next_ prev].freeze
 
     attr_reader :count, :next_, :prev

@@ -49,6 +49,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -104,8 +105,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[id value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[value].freeze
 
     attr_reader :description, :id, :label, :value
@@ -134,8 +134,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -193,6 +192,7 @@ module OctridevVercel
   class Flag
     include ListFlagsV2ResponseDataItem
     include ListTeamFlagsV2ResponseDataItem
+
     FIELDS = {
       created_at: 'createdAt',
       created_by: 'createdBy',
@@ -245,9 +245,27 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :created_by, :description, :environments, :id, :kind, :maintainer_ids,
-                :owner_id, :permanent, :project_id, :revision, :seed, :seen_in_production, :slug,
-                :state, :tags, :type_name, :updated_at, :updated_by, :variants, :metadata
+    attr_reader :created_at,
+                :created_by,
+                :description,
+                :environments,
+                :id,
+                :kind,
+                :maintainer_ids,
+                :owner_id,
+                :permanent,
+                :project_id,
+                :revision,
+                :seed,
+                :seen_in_production,
+                :slug,
+                :state,
+                :tags,
+                :type_name,
+                :updated_at,
+                :updated_by,
+                :variants,
+                :metadata
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -539,7 +557,7 @@ module OctridevVercel
     JSON = 'json'
     NUMBER = 'number'
     STRING = 'string'
-    VALUES = ['boolean', 'json', 'number', 'string'].freeze
+    VALUES = %w[boolean json number string].freeze
     def self.from_value(value)
       value
     end
@@ -566,7 +584,7 @@ module OctridevVercel
   module FlagState
     ACTIVE = 'active'
     ARCHIVED = 'archived'
-    VALUES = ['active', 'archived'].freeze
+    VALUES = %w[active archived].freeze
     def self.from_value(value)
       value
     end
@@ -620,8 +638,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :created_by, :deleted_at, :environment, :hash_key, :label, :project_id,
-                :type, :updated_at
+    attr_reader :created_at,
+                :created_by,
+                :deleted_at,
+                :environment,
+                :hash_key,
+                :label,
+                :project_id,
+                :type,
+                :updated_at
     # @return [String] Partially-masked representation of the SDK key value, safe
     #   to display in UIs. The value is the `vf_<type>_` prefix followed by the
     #   first 3 characters of the secret portion and a fixed 8-character `*` mask
@@ -655,7 +680,7 @@ module OctridevVercel
     CLIENT = 'client'
     MOBILE = 'mobile'
     SERVER = 'server'
-    VALUES = ['client', 'mobile', 'server'].freeze
+    VALUES = %w[client mobile server].freeze
     def self.from_value(value)
       value
     end
@@ -664,7 +689,7 @@ module OctridevVercel
   module ListFlagsState
     ACTIVE = 'active'
     ARCHIVED = 'archived'
-    VALUES = ['active', 'archived'].freeze
+    VALUES = %w[active archived].freeze
     def self.from_value(value)
       value
     end
@@ -673,6 +698,7 @@ module OctridevVercel
   module ListFlagsV2ResponseDataItem
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'flag' => Flag, 'marketplaceFlag' => MarketplaceFlag }
       type = mapping[hash['typeName']]
       return type.from_hash(hash) if type
@@ -690,7 +716,7 @@ module OctridevVercel
   module ListFlagsV2State
     ACTIVE = 'active'
     ARCHIVED = 'archived'
-    VALUES = ['active', 'archived'].freeze
+    VALUES = %w[active archived].freeze
     def self.from_value(value)
       value
     end
@@ -701,7 +727,7 @@ module OctridevVercel
     STRING = 'string'
     NUMBER = 'number'
     JSON = 'json'
-    VALUES = ['boolean', 'string', 'number', 'json'].freeze
+    VALUES = %w[boolean string number json].freeze
     def self.from_value(value)
       value
     end
@@ -710,7 +736,7 @@ module OctridevVercel
   module ListTeamFlagsState
     ACTIVE = 'active'
     ARCHIVED = 'archived'
-    VALUES = ['active', 'archived'].freeze
+    VALUES = %w[active archived].freeze
     def self.from_value(value)
       value
     end

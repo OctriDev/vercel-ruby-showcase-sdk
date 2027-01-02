@@ -12,8 +12,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[label].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label, :value
@@ -66,8 +65,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :id, :type, :name, :description, :payment_method_required, :cost, :details,
-                    :highlighted_details, :effective_date
+        attr_reader :id,
+                    :type,
+                    :name,
+                    :description,
+                    :payment_method_required,
+                    :cost,
+                    :details,
+                    :highlighted_details,
+                    :effective_date
         # @return [Hash{String => Object}] Keys the schema admits beside the declared fields.
         attr_reader :additional_properties
 
@@ -130,8 +136,7 @@ module OctridevVercel
           environment: 'environment'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] Applies only when the token is minted for one of
@@ -255,8 +260,7 @@ module OctridevVercel
           production: 'production'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Value used for development environment.
@@ -361,8 +365,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :ownership, :product_id, :name, :status, :metadata, :billing_plan, :notification,
-                    :extras, :secrets
+        attr_reader :ownership,
+                    :product_id,
+                    :name,
+                    :status,
+                    :metadata,
+                    :billing_plan,
+                    :notification,
+                    :extras,
+                    :secrets
         # @return [ImportResourceCustomClaims] Custom claims embedded in the resource
         #   tokens Vercel mints for this resource.
         attr_reader :custom_claims
@@ -390,8 +401,7 @@ module OctridevVercel
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :name
@@ -420,8 +430,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[label].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label, :value
@@ -450,8 +459,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[label].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label, :value
@@ -504,8 +512,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :id, :type, :name, :description, :payment_method_required, :cost, :details,
-                    :highlighted_details, :effective_date
+        attr_reader :id,
+                    :type,
+                    :name,
+                    :description,
+                    :payment_method_required,
+                    :cost,
+                    :details,
+                    :highlighted_details,
+                    :effective_date
         # @return [Hash{String => Object}] Keys the schema admits beside the declared fields.
         attr_reader :additional_properties
 
@@ -533,8 +548,7 @@ module OctridevVercel
           environment: 'environment'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] Applies only when the token is minted for one of

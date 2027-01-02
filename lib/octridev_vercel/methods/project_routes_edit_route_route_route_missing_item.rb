@@ -109,7 +109,14 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :src, :dest, :headers, :case_sensitive, :status, :has, :missing, :transforms,
+        attr_reader :src,
+                    :dest,
+                    :headers,
+                    :case_sensitive,
+                    :status,
+                    :has,
+                    :missing,
+                    :transforms,
                     :respect_origin_cache_control
 
         def initialize(**attributes)
@@ -217,8 +224,7 @@ module OctridevVercel
           redirect: 'redirect'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :cookie, :redirect
@@ -341,9 +347,25 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :case_sensitive, :check, :continue, :dest, :destination, :env, :has, :headers,
-                    :important, :locale, :methods, :missing, :mitigate, :override,
-                    :respect_origin_cache_control, :src, :status, :status_code, :transforms
+        attr_reader :case_sensitive,
+                    :check,
+                    :continue,
+                    :dest,
+                    :destination,
+                    :env,
+                    :has,
+                    :headers,
+                    :important,
+                    :locale,
+                    :methods,
+                    :missing,
+                    :mitigate,
+                    :override,
+                    :respect_origin_cache_control,
+                    :src,
+                    :status,
+                    :status_code,
+                    :transforms
         # @return [Float] A middleware index in the `middleware` key under the build
         #   result
         attr_reader :middleware

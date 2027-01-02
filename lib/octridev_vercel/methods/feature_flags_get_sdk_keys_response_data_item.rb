@@ -31,8 +31,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :created_at, :created_by, :deleted_at, :environment, :hash_key, :label,
-                    :project_id, :type, :updated_at
+        attr_reader :created_at,
+                    :created_by,
+                    :deleted_at,
+                    :environment,
+                    :hash_key,
+                    :label,
+                    :project_id,
+                    :type,
+                    :updated_at
         # @return [String] Partially-masked representation of the SDK key value, safe
         #   to display in UIs. The value is the `vf_<type>_` prefix followed by the
         #   first 3 characters of the secret portion and a fixed 8-character `*` mask
@@ -59,6 +66,7 @@ module OctridevVercel
 
       class GetSdkKeysResponse
         include ::Enumerable
+
         FIELDS = {
           data: 'data'
         }.freeze
@@ -163,7 +171,7 @@ module OctridevVercel
       module UpdateFlagState
         ACTIVE = 'active'
         ARCHIVED = 'archived'
-        VALUES = ['active', 'archived'].freeze
+        VALUES = %w[active archived].freeze
         def self.from_value(value)
           value
         end
@@ -172,7 +180,7 @@ module OctridevVercel
       module CreateFlagState
         ACTIVE = 'active'
         ARCHIVED = 'archived'
-        VALUES = ['active', 'archived'].freeze
+        VALUES = %w[active archived].freeze
         def self.from_value(value)
           value
         end
@@ -286,7 +294,7 @@ module OctridevVercel
       module UpdateFlagResponseState
         ACTIVE = 'active'
         ARCHIVED = 'archived'
-        VALUES = ['active', 'archived'].freeze
+        VALUES = %w[active archived].freeze
         def self.from_value(value)
           value
         end
@@ -346,7 +354,7 @@ module OctridevVercel
         CLIENT = 'client'
         MOBILE = 'mobile'
         SERVER = 'server'
-        VALUES = ['client', 'mobile', 'server'].freeze
+        VALUES = %w[client mobile server].freeze
         def self.from_value(value)
           value
         end
@@ -355,7 +363,7 @@ module OctridevVercel
       module UpdateFlagSegmentOperationsItemField
         INCLUDE = 'include'
         EXCLUDE = 'exclude'
-        VALUES = ['include', 'exclude'].freeze
+        VALUES = %w[include exclude].freeze
         def self.from_value(value)
           value
         end
@@ -364,7 +372,7 @@ module OctridevVercel
       module UpdateFlagSegmentOperationsItemAction
         ADD = 'add'
         REMOVE = 'remove'
-        VALUES = ['add', 'remove'].freeze
+        VALUES = %w[add remove].freeze
         def self.from_value(value)
           value
         end
@@ -398,7 +406,7 @@ module OctridevVercel
       module CreateFlagResponseState
         ACTIVE = 'active'
         ARCHIVED = 'archived'
-        VALUES = ['active', 'archived'].freeze
+        VALUES = %w[active archived].freeze
         def self.from_value(value)
           value
         end
@@ -527,7 +535,7 @@ module OctridevVercel
         STRING = 'string'
         NUMBER = 'number'
         JSON = 'json'
-        VALUES = ['boolean', 'string', 'number', 'json'].freeze
+        VALUES = %w[boolean string number json].freeze
         def self.from_value(value)
           value
         end

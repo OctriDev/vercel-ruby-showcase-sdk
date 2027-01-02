@@ -15,6 +15,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -29,7 +30,7 @@ module OctridevVercel
   module CancelDeploymentResponseGitRepoGitlabOwnerType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -61,7 +62,7 @@ module OctridevVercel
   module CancelDeploymentResponseGitRepoGithubOwnerType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -93,7 +94,7 @@ module OctridevVercel
   module CancelDeploymentResponseGitRepoBitbucketOwnerType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -125,7 +126,7 @@ module OctridevVercel
   module CancelDeploymentResponseGitRepoVercelOwnerType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -157,7 +158,7 @@ module OctridevVercel
   module CancelDeploymentResponseGitRepoCursorOriginOwnerType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -524,8 +525,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[date email name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :email, :name
@@ -555,8 +555,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[date email name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :date, :email, :name

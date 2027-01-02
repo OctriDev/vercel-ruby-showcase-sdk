@@ -79,16 +79,16 @@ module OctridevVercel
     VUEPRESS = 'vuepress'
     XMCP = 'xmcp'
     ZOLA = 'zola'
-    VALUES = [
-      'actix-web', 'angular', 'ash', 'astro', 'axum', 'blitzjs', 'brunch', 'bun', 'container',
-      'create-react-app', 'django', 'docusaurus', 'docusaurus-2', 'dojo', 'eleventy', 'elysia',
-      'ember', 'eve', 'express', 'factory-eve', 'fastapi', 'fasthtml', 'fastify', 'flask', 'gatsby',
-      'go', 'gridsome', 'h3', 'hexo', 'hono', 'hugo', 'hydrogen', 'ionic-angular', 'ionic-react',
-      'jekyll', 'koa', 'mastra', 'middleman', 'nestjs', 'nextjs', 'nitro', 'node', 'nuxtjs', 'parcel',
-      'polymer', 'preact', 'python', 'react-router', 'redwoodjs', 'remix', 'ruby', 'rust', 'saber',
-      'sanity', 'sanity-v2', 'sapper', 'scully', 'services', 'solidstart', 'solidstart-1', 'stencil',
-      'storybook', 'svelte', 'sveltekit', 'sveltekit-1', 'tanstack-start', 'tanstack-start-lovable',
-      'umijs', 'vite', 'vitepress', 'vue', 'vuepress', 'xmcp', 'zola'
+    VALUES = %w[
+      actix-web angular ash astro axum blitzjs brunch bun container
+      create-react-app django docusaurus docusaurus-2 dojo eleventy elysia
+      ember eve express factory-eve fastapi fasthtml fastify flask gatsby
+      go gridsome h3 hexo hono hugo hydrogen ionic-angular ionic-react
+      jekyll koa mastra middleman nestjs nextjs nitro node nuxtjs parcel
+      polymer preact python react-router redwoodjs remix ruby rust saber
+      sanity sanity-v2 sapper scully services solidstart solidstart-1 stencil
+      storybook svelte sveltekit sveltekit-1 tanstack-start tanstack-start-lovable
+      umijs vite vitepress vue vuepress xmcp zola
     ].freeze
     def self.from_value(value)
       value
@@ -146,7 +146,7 @@ module OctridevVercel
     INITIALIZING = 'INITIALIZING'
     QUEUED = 'QUEUED'
     READY = 'READY'
-    VALUES = ['BLOCKED', 'BUILDING', 'CANCELED', 'ERROR', 'INITIALIZING', 'QUEUED', 'READY'].freeze
+    VALUES = %w[BLOCKED BUILDING CANCELED ERROR INITIALIZING QUEUED READY].freeze
     def self.from_value(value)
       value
     end
@@ -156,7 +156,7 @@ module OctridevVercel
     PROMOTED = 'PROMOTED'
     ROLLING = 'ROLLING'
     STAGED = 'STAGED'
-    VALUES = ['PROMOTED', 'ROLLING', 'STAGED'].freeze
+    VALUES = %w[PROMOTED ROLLING STAGED].freeze
     def self.from_value(value)
       value
     end
@@ -167,7 +167,7 @@ module OctridevVercel
     ENHANCED = 'enhanced'
     NONE = 'none'
     STANDARD = 'standard'
-    VALUES = ['basic', 'enhanced', 'none', 'standard'].freeze
+    VALUES = %w[basic enhanced none standard].freeze
     def self.from_value(value)
       value
     end
@@ -176,7 +176,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasResourceConfigBuildMachineMachineSelectionType
     ELASTIC = 'elastic'
     FIXED = 'fixed'
-    VALUES = ['elastic', 'fixed'].freeze
+    VALUES = %w[elastic fixed].freeze
     def self.from_value(value)
       value
     end
@@ -187,7 +187,7 @@ module OctridevVercel
     ENHANCED = 'enhanced'
     STANDARD = 'standard'
     TURBO = 'turbo'
-    VALUES = ['basic', 'enhanced', 'standard', 'turbo'].freeze
+    VALUES = %w[basic enhanced standard turbo].freeze
     def self.from_value(value)
       value
     end
@@ -200,9 +200,9 @@ module OctridevVercel
     PROJECT_SETTING = 'project-setting'
     TEAM_ENTITLEMENT = 'team-entitlement'
     TEAM_SETTING = 'team-setting'
-    VALUES = [
-      'deployment-override', 'elastic-algorithm', 'plan-default', 'project-setting',
-      'team-entitlement', 'team-setting'
+    VALUES = %w[
+      deployment-override elastic-algorithm plan-default project-setting
+      team-entitlement team-setting
     ].freeze
     def self.from_value(value)
       value
@@ -256,7 +256,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -283,7 +283,7 @@ module OctridevVercel
     COOKIE = 'cookie'
     HEADER = 'header'
     QUERY = 'query'
-    VALUES = ['cookie', 'header', 'query'].freeze
+    VALUES = %w[cookie header query].freeze
     def self.from_value(value)
       value
     end
@@ -292,7 +292,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMitigateAction
     CHALLENGE = 'challenge'
     DENY = 'deny'
-    VALUES = ['challenge', 'deny'].freeze
+    VALUES = %w[challenge deny].freeze
     def self.from_value(value)
       value
     end
@@ -320,7 +320,7 @@ module OctridevVercel
     APPEND = 'append'
     DELETE = 'delete'
     SET = 'set'
-    VALUES = ['append', 'delete', 'set'].freeze
+    VALUES = %w[append delete set].freeze
     def self.from_value(value)
       value
     end
@@ -359,7 +359,7 @@ module OctridevVercel
     MISS = 'miss'
     RESOURCE = 'resource'
     REWRITE = 'rewrite'
-    VALUES = ['error', 'filesystem', 'hit', 'miss', 'resource', 'rewrite'].freeze
+    VALUES = %w[error filesystem hit miss resource rewrite].freeze
     def self.from_value(value)
       value
     end
@@ -385,7 +385,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasSeatBlockBlockCode
     COMMIT_AUTHOR_REQUIRED = 'COMMIT_AUTHOR_REQUIRED'
     TEAM_ACCESS_REQUIRED = 'TEAM_ACCESS_REQUIRED'
-    VALUES = ['COMMIT_AUTHOR_REQUIRED', 'TEAM_ACCESS_REQUIRED'].freeze
+    VALUES = %w[COMMIT_AUTHOR_REQUIRED TEAM_ACCESS_REQUIRED].freeze
     def self.from_value(value)
       value
     end
@@ -395,7 +395,7 @@ module OctridevVercel
     BITBUCKET = 'bitbucket'
     GITHUB = 'github'
     GITLAB = 'gitlab'
-    VALUES = ['bitbucket', 'github', 'gitlab'].freeze
+    VALUES = %w[bitbucket github gitlab].freeze
     def self.from_value(value)
       value
     end
@@ -424,7 +424,7 @@ module OctridevVercel
     V_2_GI = '2Gi'
     V_4_GI = '4Gi'
     V_8_GI = '8Gi'
-    VALUES = ['1Gi', '2Gi', '4Gi', '8Gi'].freeze
+    VALUES = %w[1Gi 2Gi 4Gi 8Gi].freeze
     def self.from_value(value)
       value
     end
@@ -450,7 +450,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigFunctionsValueArchitecture
     ARM64 = 'arm64'
     X86_64 = 'x86_64'
-    VALUES = ['arm64', 'x86_64'].freeze
+    VALUES = %w[arm64 x86_64].freeze
     def self.from_value(value)
       value
     end
@@ -597,7 +597,7 @@ module OctridevVercel
   module CreateDeploymentResponseLambdasServicesItemExperimentalServicesRoutePrefixSource
     CONFIGURED = 'configured'
     GENERATED = 'generated'
-    VALUES = ['configured', 'generated'].freeze
+    VALUES = %w[configured generated].freeze
     def self.from_value(value)
       value
     end
@@ -621,7 +621,7 @@ module OctridevVercel
     QUEUE = 'queue'
     SCHEDULE = 'schedule'
     WORKFLOW = 'workflow'
-    VALUES = ['queue', 'schedule', 'workflow'].freeze
+    VALUES = %w[queue schedule workflow].freeze
     def self.from_value(value)
       value
     end
@@ -632,7 +632,7 @@ module OctridevVercel
     JOB = 'job'
     WEB = 'web'
     WORKER = 'worker'
-    VALUES = ['cron', 'job', 'web', 'worker'].freeze
+    VALUES = %w[cron job web worker].freeze
     def self.from_value(value)
       value
     end

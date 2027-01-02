@@ -9,8 +9,7 @@ module OctridevVercel
       status: 'status'
     }.freeze
     REQUIRED_FIELDS = %i[status].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :status
@@ -118,7 +117,7 @@ module OctridevVercel
     ENABLED = 'enabled'
     OVER_LIMIT = 'over_limit'
     PAUSED = 'paused'
-    VALUES = ['disabled', 'enabled', 'over_limit', 'paused'].freeze
+    VALUES = %w[disabled enabled over_limit paused].freeze
     def self.from_value(value)
       value
     end
@@ -138,7 +137,7 @@ module OctridevVercel
     ENABLED = 'enabled'
     OVER_LIMIT = 'over_limit'
     PAUSED = 'paused'
-    VALUES = ['disabled', 'enabled', 'over_limit', 'paused'].freeze
+    VALUES = %w[disabled enabled over_limit paused].freeze
     def self.from_value(value)
       value
     end

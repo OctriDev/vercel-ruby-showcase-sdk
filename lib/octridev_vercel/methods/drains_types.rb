@@ -85,8 +85,7 @@ module OctridevVercel
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = %i[id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :id
@@ -144,8 +143,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :name, :projects, :project_ids, :filter, :schemas, :delivery, :sampling,
-                    :transforms, :source
+        attr_reader :name,
+                    :projects,
+                    :project_ids,
+                    :filter,
+                    :schemas,
+                    :delivery,
+                    :sampling,
+                    :transforms,
+                    :source
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -214,8 +220,7 @@ module OctridevVercel
           trace: 'trace'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :ai_gateway, :analytics, :audit_log, :connect, :log, :speed_insights, :trace
@@ -322,9 +327,23 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[team_id].freeze
 
-        attr_reader :created_at, :delivery, :disabled_at, :disabled_by, :disabled_reason,
-                    :first_error_timestamp, :id, :name, :owner_id, :project_ids, :sampling, :schemas,
-                    :source, :status, :team_id, :updated_at, :filter_v2
+        attr_reader :created_at,
+                    :delivery,
+                    :disabled_at,
+                    :disabled_by,
+                    :disabled_reason,
+                    :first_error_timestamp,
+                    :id,
+                    :name,
+                    :owner_id,
+                    :project_ids,
+                    :sampling,
+                    :schemas,
+                    :source,
+                    :status,
+                    :team_id,
+                    :updated_at,
+                    :filter_v2
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -393,8 +412,7 @@ module OctridevVercel
           trace: 'trace'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :ai_gateway, :analytics, :audit_log, :connect, :log, :speed_insights, :trace
@@ -508,10 +526,26 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[team_id].freeze
 
-        attr_reader :created_at, :delivery, :disabled_at, :disabled_by, :disabled_reason,
-                    :first_error_timestamp, :id, :name, :owner_id, :project_ids, :sampling, :schemas,
-                    :source, :status, :team_id, :updated_at, :filter_v2,
-                    :integration_configuration_uri, :integration_icon, :integration_website,
+        attr_reader :created_at,
+                    :delivery,
+                    :disabled_at,
+                    :disabled_by,
+                    :disabled_reason,
+                    :first_error_timestamp,
+                    :id,
+                    :name,
+                    :owner_id,
+                    :project_ids,
+                    :sampling,
+                    :schemas,
+                    :source,
+                    :status,
+                    :team_id,
+                    :updated_at,
+                    :filter_v2,
+                    :integration_configuration_uri,
+                    :integration_icon,
+                    :integration_website,
                     :project_access
 
         def initialize(**attributes)
@@ -537,8 +571,7 @@ module OctridevVercel
           drains: 'drains'
         }.freeze
         REQUIRED_FIELDS = %i[drains].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :drains

@@ -10,8 +10,7 @@ module OctridevVercel
       max_delay_hours: 'maxDelayHours'
     }.freeze
     REQUIRED_FIELDS = %i[max_delay_hours].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :custom_rotation_warning, :max_delay_hours
@@ -39,7 +38,8 @@ module OctridevVercel
       if [true, false].include?(hash)
         return CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationPreset.from_value(hash)
       end
-      return CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject.from_hash(hash)
+
+      CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotationObject.from_hash(hash)
     end
   end
 
@@ -57,8 +57,7 @@ module OctridevVercel
       max_delay_hours: 'maxDelayHours'
     }.freeze
     REQUIRED_FIELDS = %i[max_delay_hours].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :custom_rotation_warning, :max_delay_hours
@@ -86,7 +85,8 @@ module OctridevVercel
       if [true, false].include?(hash)
         return CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotationPreset.from_value(hash)
       end
-      return CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotationObject.from_hash(hash)
+
+      CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotationObject.from_hash(hash)
     end
   end
 
@@ -104,8 +104,7 @@ module OctridevVercel
       max_delay_hours: 'maxDelayHours'
     }.freeze
     REQUIRED_FIELDS = %i[max_delay_hours].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :custom_rotation_warning, :max_delay_hours
@@ -133,7 +132,8 @@ module OctridevVercel
       if [true, false].include?(hash)
         return CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationPreset.from_value(hash)
       end
-      return CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject.from_hash(hash)
+
+      CreateIntegrationStoreDirectResponseStoreProductIntegrationCapabilitiesSecretRotationObject.from_hash(hash)
     end
   end
 
@@ -156,9 +156,9 @@ module OctridevVercel
     BACKOFFICE = 'backoffice'
     IMPORT_RECOMMENDED_INTEGRATIONS = 'import-recommended-integrations'
     ORGANIZATION = 'organization'
-    VALUES = [
-      'marketplace', 'deploy-button', 'external', 'v0', 'resource-claims', 'cli', 'oauth',
-      'backoffice', 'import-recommended-integrations', 'organization'
+    VALUES = %w[
+      marketplace deploy-button external v0 resource-claims cli oauth
+      backoffice import-recommended-integrations organization
     ].freeze
     def self.from_value(value)
       value
@@ -224,7 +224,12 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :description, :id, :name, :payment_method_required, :preauthorization_amount, :scope,
+    attr_reader :description,
+                :id,
+                :name,
+                :payment_method_required,
+                :preauthorization_amount,
+                :scope,
                 :type
 
     def initialize(**attributes)
@@ -251,8 +256,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email, :name
@@ -305,8 +309,18 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :approved_at, :approved_by, :authorization_id, :billing_plan, :created_at,
-                :discarded_at, :discarded_by, :expires_at, :kind, :metadata, :requester, :request_id,
+    attr_reader :approved_at,
+                :approved_by,
+                :authorization_id,
+                :billing_plan,
+                :created_at,
+                :discarded_at,
+                :discarded_by,
+                :expires_at,
+                :kind,
+                :metadata,
+                :requester,
+                :request_id,
                 :transfer_id
 
     def initialize(**attributes)
@@ -333,8 +347,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email, :name
@@ -382,8 +395,17 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :approved_at, :approved_by, :authorization_id, :created_at, :discarded_at,
-                :discarded_by, :expires_at, :kind, :requester, :request_id, :transfer_id
+    attr_reader :approved_at,
+                :approved_by,
+                :authorization_id,
+                :created_at,
+                :discarded_at,
+                :discarded_by,
+                :expires_at,
+                :kind,
+                :requester,
+                :request_id,
+                :transfer_id
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -464,7 +486,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[customer_delete_requested_at deleted_at delete_requested_at team_id].freeze
 
-    attr_reader :can_configure_open_telemetry, :disabled_reason, :notification, :transfer_request,
+    attr_reader :can_configure_open_telemetry,
+                :disabled_reason,
+                :notification,
+                :transfer_request,
                 :type
     # @return [String] Historical parent installation from which acceptedPolicies
     #   were inherited. This is immutable provenance, not current authorization or

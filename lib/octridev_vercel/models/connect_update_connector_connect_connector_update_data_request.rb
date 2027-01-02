@@ -28,7 +28,7 @@ module OctridevVercel
   module ConnectConnectorUpdateDataRequestTypeOauthServerConfigJwksKeysItemUse
     SIG = 'sig'
     ENC = 'enc'
-    VALUES = ['sig', 'enc'].freeze
+    VALUES = %w[sig enc].freeze
     def self.from_value(value)
       value
     end
@@ -39,7 +39,7 @@ module OctridevVercel
     ORGANIZATION_2 = 'organization'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['user', 'organization', 'User', 'Organization'].freeze
+    VALUES = %w[user organization User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -48,7 +48,7 @@ module OctridevVercel
   module ConnectConnectorUpdateDataRequestTypeSlackShortcutsItemType
     GLOBAL = 'global'
     MESSAGE = 'message'
-    VALUES = ['global', 'message'].freeze
+    VALUES = %w[global message].freeze
     def self.from_value(value)
       value
     end
@@ -94,7 +94,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -151,6 +151,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -509,8 +510,7 @@ module OctridevVercel
       path: 'path'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Project that receives triggers. During connector creation,
@@ -545,8 +545,7 @@ module OctridevVercel
       path: 'path'
     }.freeze
     REQUIRED_FIELDS = %i[branch].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Project that receives triggers. During connector creation,
@@ -583,8 +582,7 @@ module OctridevVercel
       path: 'path'
     }.freeze
     REQUIRED_FIELDS = %i[custom_environment_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Project that receives triggers. During connector creation,
@@ -632,6 +630,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return ConnectEnvironmentPreset.from_value(hash) if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'ConnectEnvironment',
         'variant',
@@ -644,7 +643,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -657,8 +656,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Stable machine-readable error code.

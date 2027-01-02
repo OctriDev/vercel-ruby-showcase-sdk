@@ -10,8 +10,7 @@ module OctridevVercel
       text: 'text'
     }.freeze
     REQUIRED_FIELDS = %i[type text].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :type, :text
@@ -40,8 +39,7 @@ module OctridevVercel
       filter: 'filter'
     }.freeze
     REQUIRED_FIELDS = %i[version filter].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :version, :filter
@@ -67,14 +65,15 @@ module OctridevVercel
   module UpdateDrainRequestFilter
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return UpdateDrainRequestFilterObject.from_hash(hash)
+
+      UpdateDrainRequestFilterObject.from_hash(hash)
     end
   end
 
   module UpdateDrainRequestFilterObjectFilterWithProjectDeploymentEnvironmentsItem
     PRODUCTION = 'production'
     PREVIEW = 'preview'
-    VALUES = ['production', 'preview'].freeze
+    VALUES = %w[production preview].freeze
     def self.from_value(value)
       value
     end
@@ -88,7 +87,7 @@ module OctridevVercel
     EXTERNAL = 'external'
     FIREWALL = 'firewall'
     REDIRECT = 'redirect'
-    VALUES = ['build', 'edge', 'lambda', 'static', 'external', 'firewall', 'redirect'].freeze
+    VALUES = %w[build edge lambda static external firewall redirect].freeze
     def self.from_value(value)
       value
     end
@@ -100,8 +99,7 @@ module OctridevVercel
       external_resource_id: 'externalResourceId'
     }.freeze
     REQUIRED_FIELDS = %i[external_resource_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :kind, :external_resource_id
@@ -130,8 +128,7 @@ module OctridevVercel
       resource_id: 'resourceId'
     }.freeze
     REQUIRED_FIELDS = %i[resource_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :kind, :resource_id
@@ -159,8 +156,7 @@ module OctridevVercel
       kind: 'kind'
     }.freeze
     REQUIRED_FIELDS = %i[kind].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :kind
@@ -188,8 +184,7 @@ module OctridevVercel
       kind: 'kind'
     }.freeze
     REQUIRED_FIELDS = %i[kind].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :kind
@@ -306,8 +301,7 @@ module OctridevVercel
       traces: 'traces'
     }.freeze
     REQUIRED_FIELDS = %i[traces].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :traces
@@ -473,8 +467,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :compression, :encoding, :endpoint, :file_structure, :object_acl, :region, :role_arn,
-                :server_side_encryption, :type
+    attr_reader :compression,
+                :encoding,
+                :endpoint,
+                :file_structure,
+                :object_acl,
+                :region,
+                :role_arn,
+                :server_side_encryption,
+                :type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -579,8 +580,7 @@ module OctridevVercel
       trace: 'trace'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ai_gateway, :analytics, :audit_log, :connect, :log, :speed_insights, :trace
@@ -659,7 +659,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :external_resource_id, :integration_configuration_id, :integration_id, :kind,
+    attr_reader :external_resource_id,
+                :integration_configuration_id,
+                :integration_id,
+                :kind,
                 :resource_id
 
     def initialize(**attributes)

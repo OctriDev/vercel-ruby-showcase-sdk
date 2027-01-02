@@ -98,7 +98,7 @@ module OctridevVercel
     ERROR = 'ERROR'
     INITIALIZING = 'INITIALIZING'
     READY = 'READY'
-    VALUES = ['BUILDING', 'ERROR', 'INITIALIZING', 'READY'].freeze
+    VALUES = %w[BUILDING ERROR INITIALIZING READY].freeze
     def self.from_value(value)
       value
     end
@@ -108,7 +108,7 @@ module OctridevVercel
     COMPLETE = 'COMPLETE'
     PENDING = 'PENDING'
     TIMEOUT = 'TIMEOUT'
-    VALUES = ['COMPLETE', 'PENDING', 'TIMEOUT'].freeze
+    VALUES = %w[COMPLETE PENDING TIMEOUT].freeze
     def self.from_value(value)
       value
     end
@@ -174,7 +174,7 @@ module OctridevVercel
     INITIALIZING = 'INITIALIZING'
     QUEUED = 'QUEUED'
     READY = 'READY'
-    VALUES = ['BLOCKED', 'BUILDING', 'CANCELED', 'ERROR', 'INITIALIZING', 'QUEUED', 'READY'].freeze
+    VALUES = %w[BLOCKED BUILDING CANCELED ERROR INITIALIZING QUEUED READY].freeze
     def self.from_value(value)
       value
     end
@@ -184,7 +184,7 @@ module OctridevVercel
     PROMOTED = 'PROMOTED'
     ROLLING = 'ROLLING'
     STAGED = 'STAGED'
-    VALUES = ['PROMOTED', 'ROLLING', 'STAGED'].freeze
+    VALUES = %w[PROMOTED ROLLING STAGED].freeze
     def self.from_value(value)
       value
     end
@@ -227,7 +227,7 @@ module OctridevVercel
     INITIALIZING = 'INITIALIZING'
     QUEUED = 'QUEUED'
     READY = 'READY'
-    VALUES = ['BLOCKED', 'BUILDING', 'CANCELED', 'ERROR', 'INITIALIZING', 'QUEUED', 'READY'].freeze
+    VALUES = %w[BLOCKED BUILDING CANCELED ERROR INITIALIZING QUEUED READY].freeze
     def self.from_value(value)
       value
     end
@@ -236,7 +236,7 @@ module OctridevVercel
   module GetDeploymentResponseLambdasWithoutBuildTarget
     PRODUCTION = 'production'
     STAGING = 'staging'
-    VALUES = ['production', 'staging'].freeze
+    VALUES = %w[production staging].freeze
     def self.from_value(value)
       value
     end
@@ -273,8 +273,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[name value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :value
@@ -338,8 +337,7 @@ module OctridevVercel
       environment: 'environment'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Applies only when the token is minted for one of

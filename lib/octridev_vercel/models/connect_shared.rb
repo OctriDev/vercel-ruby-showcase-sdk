@@ -465,7 +465,7 @@ module OctridevVercel
   module ConnectConnectorCreationMode
     MANAGED = 'managed'
     MANUAL = 'manual'
-    VALUES = ['managed', 'manual'].freeze
+    VALUES = %w[managed manual].freeze
     def self.from_value(value)
       value
     end
@@ -560,10 +560,10 @@ module OctridevVercel
     SNOWFLAKE = 'snowflake'
     SNOWFLAKE_WIF = 'snowflake-wif'
     STRIPE_API_KEY = 'stripe-api-key'
-    VALUES = [
-      'api-key', 'aws-alpha', 'custom', 'discord', 'github', 'linear', 'linq', 'microsoft-entra',
-      'microsoft-teams', 'oauth', 'photon', 'salesforce', 'sendblue', 'slack', 'snowflake',
-      'snowflake-wif', 'stripe-api-key'
+    VALUES = %w[
+      api-key aws-alpha custom discord github linear linq microsoft-entra
+      microsoft-teams oauth photon salesforce sendblue slack snowflake
+      snowflake-wif stripe-api-key
     ].freeze
     def self.from_value(value)
       value

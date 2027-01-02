@@ -125,8 +125,19 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :blocking, :completed_at, :conclusion, :created_at, :details_url, :id,
-                    :integration_id, :name, :output, :path, :rerequestable, :started_at, :status,
+        attr_reader :blocking,
+                    :completed_at,
+                    :conclusion,
+                    :created_at,
+                    :details_url,
+                    :id,
+                    :integration_id,
+                    :name,
+                    :output,
+                    :path,
+                    :rerequestable,
+                    :started_at,
+                    :status,
                     :updated_at
 
         def initialize(**attributes)
@@ -149,6 +160,7 @@ module OctridevVercel
 
       class ListChecksResponse
         include ::Enumerable
+
         FIELDS = {
           checks: 'checks'
         }.freeze
@@ -476,9 +488,22 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :blocking, :completed_at, :conclusion, :created_at, :deployment_id, :details_url,
-                    :external_id, :id, :integration_id, :name, :output, :path, :rerequestable,
-                    :started_at, :status, :updated_at
+        attr_reader :blocking,
+                    :completed_at,
+                    :conclusion,
+                    :created_at,
+                    :deployment_id,
+                    :details_url,
+                    :external_id,
+                    :id,
+                    :integration_id,
+                    :name,
+                    :output,
+                    :path,
+                    :rerequestable,
+                    :started_at,
+                    :status,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)

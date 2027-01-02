@@ -7,6 +7,7 @@ module OctridevVercel
   # A paginated list of Vercel Container Registry repositories.
   class VcrRepositoryList
     include ::Enumerable
+
     FIELDS = {
       next_cursor: 'nextCursor',
       repositories: 'repositories'
@@ -56,8 +57,7 @@ module OctridevVercel
       team_slug: 'teamSlug'
     }.freeze
     REQUIRED_FIELDS = %i[created_at repository_id team_id team_slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] ISO 8601 timestamp of when the permission was created.
@@ -92,6 +92,7 @@ module OctridevVercel
   # A paginated list of Vercel Container Registry repository permissions.
   class VcrRepositoryPermissionList
     include ::Enumerable
+
     FIELDS = {
       next_cursor: 'nextCursor',
       permissions: 'permissions'
@@ -211,7 +212,7 @@ module OctridevVercel
     ATTESTATION = 'attestation'
     INDEX = 'index'
     MANIFEST = 'manifest'
-    VALUES = ['attestation', 'index', 'manifest'].freeze
+    VALUES = %w[attestation index manifest].freeze
     def self.from_value(value)
       value
     end
@@ -222,7 +223,7 @@ module OctridevVercel
     PREPARING = 'preparing'
     READY = 'ready'
     UNOPTIMIZED = 'unoptimized'
-    VALUES = ['errored', 'preparing', 'ready', 'unoptimized'].freeze
+    VALUES = %w[errored preparing ready unoptimized].freeze
     def self.from_value(value)
       value
     end

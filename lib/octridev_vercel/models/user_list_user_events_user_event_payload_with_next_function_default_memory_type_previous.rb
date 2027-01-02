@@ -9,8 +9,7 @@ module OctridevVercel
       function_default_memory_type: 'functionDefaultMemoryType'
     }.freeze
     REQUIRED_FIELDS = %i[function_default_memory_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[function_default_memory_type].freeze
 
     attr_reader :function_default_memory_type
@@ -76,8 +75,7 @@ module OctridevVercel
       function_default_regions: 'functionDefaultRegions'
     }.freeze
     REQUIRED_FIELDS = %i[function_default_regions].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :function_default_regions
@@ -105,8 +103,7 @@ module OctridevVercel
       function_default_regions: 'functionDefaultRegions'
     }.freeze
     REQUIRED_FIELDS = %i[function_default_regions].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[function_default_regions].freeze
 
     attr_reader :function_default_regions
@@ -276,8 +273,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[preview_deployment_suffix project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[preview_deployment_suffix].freeze
 
     attr_reader :preview_deployment_suffix, :project_id, :project_name
@@ -307,8 +303,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[new_project_name project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :new_project_name, :project_id, :project_name

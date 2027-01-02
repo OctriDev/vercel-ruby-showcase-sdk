@@ -190,8 +190,7 @@ module OctridevVercel
       deny: 'deny'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :allow, :deny
@@ -262,7 +261,7 @@ module OctridevVercel
     CUSTOM = 'custom'
     DEFAULT_ALLOW = 'default-allow'
     DEFAULT_DENY = 'default-deny'
-    VALUES = ['allow-all', 'deny-all', 'custom', 'default-allow', 'default-deny'].freeze
+    VALUES = %w[allow-all deny-all custom default-allow default-deny].freeze
     def self.from_value(value)
       value
     end
@@ -278,8 +277,7 @@ module OctridevVercel
       revision: 'revision'
     }.freeze
     REQUIRED_FIELDS = %i[type url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[type].freeze
 
     # @return [Object] Indicates the source is a Git repository.
@@ -324,8 +322,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[type url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[type].freeze
 
     # @return [Object] Indicates the source is a tarball.
@@ -357,8 +354,7 @@ module OctridevVercel
       snapshot_id: 'snapshotId'
     }.freeze
     REQUIRED_FIELDS = %i[type snapshot_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[type].freeze
 
     # @return [Object] Indicates the source is a snapshot.
@@ -404,8 +400,7 @@ module OctridevVercel
       delete_evicted: 'deleteEvicted'
     }.freeze
     REQUIRED_FIELDS = %i[count].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[expiration].freeze
 
     # @return [Integer] Number of most recent snapshots to keep.
@@ -439,7 +434,8 @@ module OctridevVercel
   module CreateSandboxesV4RequestKeepLastSnapshots
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return CreateSandboxesV4RequestKeepLastSnapshotsObject.from_hash(hash)
+
+      CreateSandboxesV4RequestKeepLastSnapshotsObject.from_hash(hash)
     end
   end
 
@@ -450,8 +446,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header
@@ -485,8 +480,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header
@@ -520,8 +514,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header
@@ -598,8 +591,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header
@@ -633,8 +625,7 @@ module OctridevVercel
       starts_with: 'startsWith'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Match the value exactly. Case-sensitive for paths, header

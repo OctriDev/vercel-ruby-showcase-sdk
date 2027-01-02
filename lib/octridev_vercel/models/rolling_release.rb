@@ -160,6 +160,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['reason']]&.call
       return type.from_hash(hash) if type
 
@@ -255,7 +256,7 @@ module OctridevVercel
     ACTIVE = 'ACTIVE'
     COMPLETE = 'COMPLETE'
     ABORTED = 'ABORTED'
-    VALUES = ['ACTIVE', 'COMPLETE', 'ABORTED'].freeze
+    VALUES = %w[ACTIVE COMPLETE ABORTED].freeze
     def self.from_value(value)
       value
     end
@@ -266,8 +267,7 @@ module OctridevVercel
       rolling_release: 'rollingRelease'
     }.freeze
     REQUIRED_FIELDS = %i[rolling_release].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[rolling_release].freeze
 
     attr_reader :rolling_release

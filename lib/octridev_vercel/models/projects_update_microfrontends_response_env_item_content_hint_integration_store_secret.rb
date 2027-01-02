@@ -22,7 +22,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :integration_configuration_id, :integration_id, :integration_product_id, :store_id,
+    attr_reader :integration_configuration_id,
+                :integration_id,
+                :integration_product_id,
+                :store_id,
                 :type
 
     def initialize(**attributes)
@@ -81,7 +84,7 @@ module OctridevVercel
       'redis-url' => -> { UpdateMicrofrontendsResponseEnvItemContentHintRedisUrl },
       'redis-rest-api-url' => -> { UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrl },
       'redis-rest-api-token' => -> { UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiToken },
-      'redis-rest-api-read-only-token' => -> {
+      'redis-rest-api-read-only-token' => lambda {
         UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyToken
       },
       'blob-read-write-token' => -> { UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteToken },
@@ -101,6 +104,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -355,8 +359,7 @@ module OctridevVercel
       expires_at: 'expiresAt'
     }.freeze
     REQUIRED_FIELDS = %i[expires_at].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] Unix ms timestamp when the project is scheduled to expire.
@@ -386,8 +389,7 @@ module OctridevVercel
       locked_by: 'lockedBy'
     }.freeze
     REQUIRED_FIELDS = %i[locked_at locked_by].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] Unix ms timestamp when the project was locked.
@@ -430,8 +432,7 @@ module OctridevVercel
       status: 'status'
     }.freeze
     REQUIRED_FIELDS = %i[src status].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :expiry, :src, :status
@@ -459,8 +460,7 @@ module OctridevVercel
       eq: 'eq'
     }.freeze
     REQUIRED_FIELDS = %i[eq].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq
@@ -528,8 +528,7 @@ module OctridevVercel
       eq: 'eq'
     }.freeze
     REQUIRED_FIELDS = %i[eq].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq
@@ -719,8 +718,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id name ref url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref, :url

@@ -9,7 +9,7 @@ module OctridevVercel
     STRING = 'string'
     NUMBER = 'number'
     JSON = 'json'
-    VALUES = ['boolean', 'string', 'number', 'json'].freeze
+    VALUES = %w[boolean string number json].freeze
     def self.from_value(value)
       value
     end
@@ -18,6 +18,7 @@ module OctridevVercel
   module ListTeamFlagsV2ResponseDataItem
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'flag' => Flag, 'marketplaceFlag' => MarketplaceFlag }
       type = mapping[hash['typeName']]
       return type.from_hash(hash) if type
@@ -35,7 +36,7 @@ module OctridevVercel
   module ListTeamFlagsV2State
     ACTIVE = 'active'
     ARCHIVED = 'archived'
-    VALUES = ['active', 'archived'].freeze
+    VALUES = %w[active archived].freeze
     def self.from_value(value)
       value
     end
@@ -44,6 +45,7 @@ module OctridevVercel
   class MarketplaceFlag
     include ListFlagsV2ResponseDataItem
     include ListTeamFlagsV2ResponseDataItem
+
     FIELDS = {
       category: 'category',
       created_at: 'createdAt',
@@ -78,8 +80,20 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :category, :created_at, :description, :external_id, :id, :integration_configuration_id,
-                :name, :origin, :owner_id, :project_id, :resource_id, :slug, :state, :type_name,
+    attr_reader :category,
+                :created_at,
+                :description,
+                :external_id,
+                :id,
+                :integration_configuration_id,
+                :name,
+                :origin,
+                :owner_id,
+                :project_id,
+                :resource_id,
+                :slug,
+                :state,
+                :type_name,
                 :updated_at
 
     def initialize(**attributes)
@@ -103,7 +117,7 @@ module OctridevVercel
   module MarketplaceFlagCategory
     EXPERIMENT = 'experiment'
     FLAG = 'flag'
-    VALUES = ['experiment', 'flag'].freeze
+    VALUES = %w[experiment flag].freeze
     def self.from_value(value)
       value
     end
@@ -112,7 +126,7 @@ module OctridevVercel
   module MarketplaceFlagState
     ACTIVE = 'active'
     ARCHIVED = 'archived'
-    VALUES = ['active', 'archived'].freeze
+    VALUES = %w[active archived].freeze
     def self.from_value(value)
       value
     end
@@ -281,8 +295,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -339,6 +352,7 @@ module OctridevVercel
 
   class Segment
     include UpdateFlagSegmentResponse
+
     FIELDS = {
       created_at: 'createdAt',
       created_by: 'createdBy',
@@ -369,8 +383,20 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :created_by, :data, :description, :hint, :id, :label, :project_id, :slug,
-                :type_name, :updated_at, :used_by_flags, :used_by_segments, :metadata
+    attr_reader :created_at,
+                :created_by,
+                :data,
+                :description,
+                :hint,
+                :id,
+                :label,
+                :project_id,
+                :slug,
+                :type_name,
+                :updated_at,
+                :used_by_flags,
+                :used_by_segments,
+                :metadata
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -515,6 +541,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -561,8 +588,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :label, :note, :value
@@ -592,8 +618,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :label, :note, :value
@@ -688,6 +713,7 @@ module OctridevVercel
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Numeric)
       return SegmentDataRulesItemConditionsItemRhsPreset.from_value(hash) if [true, false].include?(hash)
+
       SdkModel.closest(
         [SegmentDataRulesItemConditionsItemRhsWithItems, SegmentDataRulesItemConditionsItemRhsRegex],
         hash

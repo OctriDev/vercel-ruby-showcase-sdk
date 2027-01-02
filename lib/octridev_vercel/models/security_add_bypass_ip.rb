@@ -107,8 +107,20 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[expires_at].freeze
 
-    attr_reader :action, :actor_id, :created_at, :deleted_at, :domain, :expires_at, :id, :ip,
-                :is_project_rule, :note, :owner_id, :project_id, :updated_at, :updated_at_hour
+    attr_reader :action,
+                :actor_id,
+                :created_at,
+                :deleted_at,
+                :domain,
+                :expires_at,
+                :id,
+                :ip,
+                :is_project_rule,
+                :note,
+                :owner_id,
+                :project_id,
+                :updated_at,
+                :updated_at_hour
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -200,7 +212,7 @@ module OctridevVercel
   module AddBypassIpResponseWithOnlyOkAndResultResultItemAction
     BLOCK = 'block'
     BYPASS = 'bypass'
-    VALUES = ['block', 'bypass'].freeze
+    VALUES = %w[block bypass].freeze
     def self.from_value(value)
       value
     end
@@ -395,7 +407,7 @@ module OctridevVercel
     PRE = 'pre'
     SUF = 'suf'
     SUB = 'sub'
-    VALUES = ['eq', 'pre', 'suf', 'sub'].freeze
+    VALUES = %w[eq pre suf sub].freeze
     def self.from_value(value)
       value
     end
@@ -414,7 +426,7 @@ module OctridevVercel
     PRE = 'pre'
     SUF = 'suf'
     SUB = 'sub'
-    VALUES = ['eq', 'pre', 'suf', 'sub'].freeze
+    VALUES = %w[eq pre suf sub].freeze
     def self.from_value(value)
       value
     end
@@ -433,7 +445,7 @@ module OctridevVercel
     PRE = 'pre'
     SUF = 'suf'
     SUB = 'sub'
-    VALUES = ['eq', 'pre', 'suf', 'sub'].freeze
+    VALUES = %w[eq pre suf sub].freeze
     def self.from_value(value)
       value
     end

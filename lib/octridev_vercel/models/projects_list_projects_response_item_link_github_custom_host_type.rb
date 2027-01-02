@@ -149,8 +149,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :list, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -176,7 +175,8 @@ module OctridevVercel
   module ListProjectsResponseItemSecurityFirewallRoutesItemHasItemValue
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return ListProjectsResponseItemSecurityFirewallRoutesItemHasItemValueObject.from_hash(hash)
+
+      ListProjectsResponseItemSecurityFirewallRoutesItemHasItemValueObject.from_hash(hash)
     end
   end
 
@@ -196,8 +196,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :list, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -223,7 +222,8 @@ module OctridevVercel
   module ListProjectsResponseItemSecurityFirewallRoutesItemMissingItemValue
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return ListProjectsResponseItemSecurityFirewallRoutesItemMissingItemValueObject.from_hash(hash)
+
+      ListProjectsResponseItemSecurityFirewallRoutesItemMissingItemValueObject.from_hash(hash)
     end
   end
 
@@ -243,8 +243,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :list, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -270,7 +269,8 @@ module OctridevVercel
   module ListProjectsResponseItemSecurityFirewallRoutesItemResponseHasItemValue
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return ListProjectsResponseItemSecurityFirewallRoutesItemResponseHasItemValueObject.from_hash(hash)
+
+      ListProjectsResponseItemSecurityFirewallRoutesItemResponseHasItemValueObject.from_hash(hash)
     end
   end
 
@@ -290,8 +290,7 @@ module OctridevVercel
       suf: 'suf'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq, :gt, :gte, :inc, :list, :lt, :lte, :neq, :ninc, :pre, :re, :suf
@@ -317,14 +316,15 @@ module OctridevVercel
   module ListProjectsResponseItemSecurityFirewallRoutesItemSrc
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return ListProjectsResponseItemSecurityFirewallRoutesItemSrcObject.from_hash(hash)
+
+      ListProjectsResponseItemSecurityFirewallRoutesItemSrcObject.from_hash(hash)
     end
   end
 
   module ListProjectsStaticIpsEnabled
     V_0 = '0'
     V_1 = '1'
-    VALUES = ['0', '1'].freeze
+    VALUES = %w[0 1].freeze
     def self.from_value(value)
       value
     end

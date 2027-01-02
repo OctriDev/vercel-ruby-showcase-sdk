@@ -11,8 +11,7 @@ module OctridevVercel
           urls: 'urls'
         }.freeze
         REQUIRED_FIELDS = %i[urls].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :urls
@@ -40,8 +39,7 @@ module OctridevVercel
           hashes: 'hashes'
         }.freeze
         REQUIRED_FIELDS = %i[hashes].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] artifact hashes
@@ -70,8 +68,7 @@ module OctridevVercel
           deleted_count: 'deletedCount'
         }.freeze
         REQUIRED_FIELDS = %i[deleted_count].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :deleted_count
@@ -97,7 +94,7 @@ module OctridevVercel
       module RecordEventsItemSource
         LOCAL = 'LOCAL'
         REMOTE = 'REMOTE'
-        VALUES = ['LOCAL', 'REMOTE'].freeze
+        VALUES = %w[LOCAL REMOTE].freeze
         def self.from_value(value)
           value
         end
@@ -106,7 +103,7 @@ module OctridevVercel
       module RecordEventsItemEvent
         HIT = 'HIT'
         MISS = 'MISS'
-        VALUES = ['HIT', 'MISS'].freeze
+        VALUES = %w[HIT MISS].freeze
         def self.from_value(value)
           value
         end

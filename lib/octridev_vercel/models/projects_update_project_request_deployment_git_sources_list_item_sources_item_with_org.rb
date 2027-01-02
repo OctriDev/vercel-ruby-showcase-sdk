@@ -79,8 +79,7 @@ module OctridevVercel
       sources: 'sources'
     }.freeze
     REQUIRED_FIELDS = %i[enabled environments sources].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled, :environments, :sources
@@ -214,8 +213,7 @@ module OctridevVercel
       deployment_sources: 'deploymentSources'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :git_sources, :deployment_sources
@@ -241,14 +239,15 @@ module OctridevVercel
   module UpdateProjectRequestDeploymentPolicy
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return UpdateProjectRequestDeploymentPolicyObject.from_hash(hash)
+
+      UpdateProjectRequestDeploymentPolicyObject.from_hash(hash)
     end
   end
 
   module UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesListItemEnvironmentsItemSystemTarget
     PRODUCTION = 'production'
     PREVIEW = 'preview'
-    VALUES = ['production', 'preview'].freeze
+    VALUES = %w[production preview].freeze
     def self.from_value(value)
       value
     end
@@ -289,7 +288,7 @@ module OctridevVercel
     DEPLOY_HOOK = 'deploy-hook'
     INTEGRATION = 'integration'
     V0 = 'v0'
-    VALUES = ['git', 'cli', 'rest-api', 'deploy-hook', 'integration', 'v0'].freeze
+    VALUES = %w[git cli rest-api deploy-hook integration v0].freeze
     def self.from_value(value)
       value
     end
@@ -298,7 +297,7 @@ module OctridevVercel
   module UpdateProjectRequestDeploymentPolicyObjectGitSourcesListItemEnvironmentsItemSystemTarget
     PRODUCTION = 'production'
     PREVIEW = 'preview'
-    VALUES = ['production', 'preview'].freeze
+    VALUES = %w[production preview].freeze
     def self.from_value(value)
       value
     end
@@ -335,7 +334,7 @@ module OctridevVercel
   module UpdateProjectRequestDeploymentPolicyObjectGitSourcesListItemSourcesItemWithOrgProvider
     GITHUB = 'github'
     BITBUCKET = 'bitbucket'
-    VALUES = ['github', 'bitbucket'].freeze
+    VALUES = %w[github bitbucket].freeze
     def self.from_value(value)
       value
     end
@@ -355,8 +354,7 @@ module OctridevVercel
       current_value: 'currentValue'
     }.freeze
     REQUIRED_FIELDS = %i[previous_value current_value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :previous_value, :current_value
@@ -384,7 +382,8 @@ module OctridevVercel
       return hash if hash.is_a?(::String)
       return hash if [true, false].include?(hash)
       return hash if hash.is_a?(::Numeric)
-      return UpdateProjectRequestDismissedToastsItemValueObject.from_hash(hash)
+
+      UpdateProjectRequestDismissedToastsItemValueObject.from_hash(hash)
     end
   end
 
@@ -394,8 +393,7 @@ module OctridevVercel
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The protocol-facing OAuth client ID. This may differ from
@@ -468,8 +466,7 @@ module OctridevVercel
       integration_id: 'integrationId'
     }.freeze
     REQUIRED_FIELDS = %i[configuration_id integration_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :configuration_id, :integration_id
@@ -537,8 +534,7 @@ module OctridevVercel
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id
@@ -604,8 +600,7 @@ module OctridevVercel
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The protocol-facing OAuth client ID. This may differ from

@@ -208,6 +208,7 @@ module OctridevVercel
   # Data for the currently authenticated User.
   class AuthUser
     include GetAuthUserResponseUser
+
     FIELDS = {
       account_update_context: 'accountUpdateContext',
       active_dashboard_views: 'activeDashboardViews',
@@ -292,7 +293,9 @@ module OctridevVercel
       import_flow_git_provider name soft_block
     ].freeze
 
-    attr_reader :import_flow_git_namespace, :import_flow_git_namespace_id, :import_flow_git_provider,
+    attr_reader :import_flow_git_namespace,
+                :import_flow_git_namespace_id,
+                :import_flow_git_provider,
                 :preferred_scopes_and_git_namespaces
     # @return [AuthUserAccountUpdateContext] Context for the Update Account
     #   screen. Present only when `isAccountUpdateRequired` is true. `managedTeams`
@@ -388,7 +391,7 @@ module OctridevVercel
   module AuthUserActiveDashboardViewsItemFavoritesViewPreference
     CLOSED = 'closed'
     OPEN = 'open'
-    VALUES = ['closed', 'open'].freeze
+    VALUES = %w[closed open].freeze
     def self.from_value(value)
       value
     end
@@ -397,7 +400,7 @@ module OctridevVercel
   module AuthUserActiveDashboardViewsItemRecentsViewPreference
     CLOSED = 'closed'
     OPEN = 'open'
-    VALUES = ['closed', 'open'].freeze
+    VALUES = %w[closed open].freeze
     def self.from_value(value)
       value
     end
@@ -406,7 +409,7 @@ module OctridevVercel
   module AuthUserActiveDashboardViewsItemViewPreference
     CARDS = 'cards'
     LIST = 'list'
-    VALUES = ['cards', 'list'].freeze
+    VALUES = %w[cards list].freeze
     def self.from_value(value)
       value
     end
@@ -425,7 +428,7 @@ module OctridevVercel
     ADMIN_OVERRIDE = 'admin_override'
     HARD_BLOCKED = 'hard_blocked'
     LIMITS_EXCEEDED = 'limits_exceeded'
-    VALUES = ['admin_override', 'hard_blocked', 'limits_exceeded'].freeze
+    VALUES = %w[admin_override hard_blocked limits_exceeded].freeze
     def self.from_value(value)
       value
     end
@@ -466,9 +469,9 @@ module OctridevVercel
     GITHUB_LIMITED = 'github-limited'
     GITLAB = 'gitlab'
     VERCEL = 'vercel'
-    VALUES = [
-      'bitbucket', 'cursor-origin', 'github', 'github-custom-host', 'github-limited', 'gitlab',
-      'vercel'
+    VALUES = %w[
+      bitbucket cursor-origin github github-custom-host github-limited gitlab
+      vercel
     ].freeze
     def self.from_value(value)
       value
@@ -514,7 +517,7 @@ module OctridevVercel
   module AuthUserResourceConfigBuildQueueConfiguration
     SKIP_NAMESPACE_QUEUE = 'SKIP_NAMESPACE_QUEUE'
     WAIT_FOR_NAMESPACE_QUEUE = 'WAIT_FOR_NAMESPACE_QUEUE'
-    VALUES = ['SKIP_NAMESPACE_QUEUE', 'WAIT_FOR_NAMESPACE_QUEUE'].freeze
+    VALUES = %w[SKIP_NAMESPACE_QUEUE WAIT_FOR_NAMESPACE_QUEUE].freeze
     def self.from_value(value)
       value
     end
@@ -587,18 +590,18 @@ module OctridevVercel
     WAF_OWASP_REQUESTS = 'wafOwaspRequests'
     WAF_RATE_LIMIT_REQUEST = 'wafRateLimitRequest'
     WEB_ANALYTICS_EVENT = 'webAnalyticsEvent'
-    VALUES = [
-      'analyticsUsage', 'artifacts', 'bandwidth', 'blobDataTransfer', 'blobTotalAdvancedRequests',
-      'blobTotalAvgSizeInBytes', 'blobTotalGetResponseObjectSizeInBytes', 'blobTotalSimpleRequests',
-      'connectDataTransfer', 'dataCacheRead', 'dataCacheWrite', 'edgeConfigRead', 'edgeConfigWrite',
-      'edgeFunctionExecutionUnits', 'edgeMiddlewareInvocations', 'edgeRequest',
-      'edgeRequestAdditionalCpuDuration', 'elasticConcurrencyBuildSlots', 'fastDataTransfer',
-      'fastOriginTransfer', 'fluidCpuDuration', 'fluidDuration', 'functionDuration',
-      'functionInvocation', 'imageOptimizationCacheRead', 'imageOptimizationCacheWrite',
-      'imageOptimizationTransformation', 'logDrainsVolume', 'monitoringMetric', 'observabilityEvent',
-      'onDemandConcurrencyMinutes', 'runtimeCacheRead', 'runtimeCacheWrite',
-      'serverlessFunctionExecution', 'sourceImages', 'wafOwaspExcessBytes', 'wafOwaspRequests',
-      'wafRateLimitRequest', 'webAnalyticsEvent'
+    VALUES = %w[
+      analyticsUsage artifacts bandwidth blobDataTransfer blobTotalAdvancedRequests
+      blobTotalAvgSizeInBytes blobTotalGetResponseObjectSizeInBytes blobTotalSimpleRequests
+      connectDataTransfer dataCacheRead dataCacheWrite edgeConfigRead edgeConfigWrite
+      edgeFunctionExecutionUnits edgeMiddlewareInvocations edgeRequest
+      edgeRequestAdditionalCpuDuration elasticConcurrencyBuildSlots fastDataTransfer
+      fastOriginTransfer fluidCpuDuration fluidDuration functionDuration
+      functionInvocation imageOptimizationCacheRead imageOptimizationCacheWrite
+      imageOptimizationTransformation logDrainsVolume monitoringMetric observabilityEvent
+      onDemandConcurrencyMinutes runtimeCacheRead runtimeCacheWrite
+      serverlessFunctionExecution sourceImages wafOwaspExcessBytes wafOwaspRequests
+      wafRateLimitRequest webAnalyticsEvent
     ].freeze
     def self.from_value(value)
       value
@@ -615,10 +618,10 @@ module OctridevVercel
     SUBSCRIPTION_CANCELED = 'SUBSCRIPTION_CANCELED'
     SUBSCRIPTION_EXPIRED = 'SUBSCRIPTION_EXPIRED'
     UNPAID_INVOICE = 'UNPAID_INVOICE'
-    VALUES = [
-      'BLOCKED_FOR_PLATFORM_ABUSE', 'DOMAIN_OWNER_DELETION_REQUEST', 'ENTERPRISE_TRIAL_ENDED',
-      'ENTERPRISE_UNPAID_INVOICE', 'EXPOSURE_CAP_EXCEEDED', 'FAIR_USE_LIMITS_EXCEEDED',
-      'SUBSCRIPTION_CANCELED', 'SUBSCRIPTION_EXPIRED', 'UNPAID_INVOICE'
+    VALUES = %w[
+      BLOCKED_FOR_PLATFORM_ABUSE DOMAIN_OWNER_DELETION_REQUEST ENTERPRISE_TRIAL_ENDED
+      ENTERPRISE_UNPAID_INVOICE EXPOSURE_CAP_EXCEEDED FAIR_USE_LIMITS_EXCEEDED
+      SUBSCRIPTION_CANCELED SUBSCRIPTION_EXPIRED UNPAID_INVOICE
     ].freeze
     def self.from_value(value)
       value

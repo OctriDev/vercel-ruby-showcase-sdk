@@ -10,8 +10,7 @@ module OctridevVercel
       count: 'count'
     }.freeze
     REQUIRED_FIELDS = %i[count].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] The number of AWS Route53 Hosted Zones associated with the
@@ -42,8 +41,7 @@ module OctridevVercel
       count: 'count'
     }.freeze
     REQUIRED_FIELDS = %i[count].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] The number of AWS Route53 Hosted Zones associated with the
@@ -75,8 +73,7 @@ module OctridevVercel
       ids: 'ids'
     }.freeze
     REQUIRED_FIELDS = %i[count ids].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :count, :ids
@@ -192,7 +189,7 @@ module OctridevVercel
     DELETE_IN_PROGRESS = 'delete_in_progress'
     ERROR = 'error'
     READY = 'ready'
-    VALUES = ['create_in_progress', 'delete_in_progress', 'error', 'ready'].freeze
+    VALUES = %w[create_in_progress delete_in_progress error ready].freeze
     def self.from_value(value)
       value
     end
@@ -297,8 +294,8 @@ module OctridevVercel
     PENDING_ACCEPTANCE = 'pending-acceptance'
     PROVISIONING = 'provisioning'
     REJECTED = 'rejected'
-    VALUES = [
-      'available', 'creating', 'deleting', 'failed', 'pending-acceptance', 'provisioning', 'rejected'
+    VALUES = %w[
+      available creating deleting failed pending-acceptance provisioning rejected
     ].freeze
     def self.from_value(value)
       value

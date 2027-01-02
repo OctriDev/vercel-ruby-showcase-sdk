@@ -110,7 +110,7 @@ module OctridevVercel
         WEEKLY = 'weekly'
         MONTHLY = 'monthly'
         NONE = 'none'
-        VALUES = ['daily', 'weekly', 'monthly', 'none'].freeze
+        VALUES = %w[daily weekly monthly none].freeze
         def self.from_value(value)
           value
         end
@@ -141,7 +141,7 @@ module OctridevVercel
         WEEKLY = 'weekly'
         MONTHLY = 'monthly'
         NONE = 'none'
-        VALUES = ['daily', 'weekly', 'monthly', 'none'].freeze
+        VALUES = %w[daily weekly monthly none].freeze
         def self.from_value(value)
           value
         end
@@ -152,7 +152,7 @@ module OctridevVercel
         PROJECT = 'project'
         API_KEY = 'api-key'
         USER = 'user'
-        VALUES = ['team', 'project', 'api-key', 'user'].freeze
+        VALUES = %w[team project api-key user].freeze
         def self.from_value(value)
           value
         end
@@ -162,7 +162,7 @@ module OctridevVercel
         TEAM = 'team'
         PROJECT = 'project'
         USER = 'user'
-        VALUES = ['team', 'project', 'user'].freeze
+        VALUES = %w[team project user].freeze
         def self.from_value(value)
           value
         end

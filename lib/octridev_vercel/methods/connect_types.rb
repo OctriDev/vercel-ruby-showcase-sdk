@@ -11,8 +11,7 @@ module OctridevVercel
           type: 'type'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :type
@@ -60,8 +59,13 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :subject, :installation_id, :audience, :scopes, :resources,
-                    :authorization_details, :validity_buffer_ms
+        attr_reader :subject,
+                    :installation_id,
+                    :audience,
+                    :scopes,
+                    :resources,
+                    :authorization_details,
+                    :validity_buffer_ms
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -88,8 +92,7 @@ module OctridevVercel
           uid: 'uid'
         }.freeze
         REQUIRED_FIELDS = %i[id type uid].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :id, :type, :uid
@@ -135,8 +138,14 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :connector, :expires_at, :external_subject, :installation_id, :name, :tenant_id,
-                    :token, :token_id
+        attr_reader :connector,
+                    :expires_at,
+                    :external_subject,
+                    :installation_id,
+                    :name,
+                    :tenant_id,
+                    :token,
+                    :token_id
         # @return [String] Stable id correlating all tokens (including refreshes) back
         #   to the original authorization.
         attr_reader :authorization_id
@@ -173,8 +182,7 @@ module OctridevVercel
           type: 'type'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :type
@@ -228,9 +236,19 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :subject, :installation_id, :audience, :scopes, :resources,
-                    :authorization_details, :validity_buffer_ms, :return_url, :webhook, :prompt,
-                    :device_code, :expires_in_ms, :additional_params
+        attr_reader :subject,
+                    :installation_id,
+                    :audience,
+                    :scopes,
+                    :resources,
+                    :authorization_details,
+                    :validity_buffer_ms,
+                    :return_url,
+                    :webhook,
+                    :prompt,
+                    :device_code,
+                    :expires_in_ms,
+                    :additional_params
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -261,8 +279,7 @@ module OctridevVercel
           uid: 'uid'
         }.freeze
         REQUIRED_FIELDS = %i[display_name id name type uid].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Provider-facing display name when the connector type

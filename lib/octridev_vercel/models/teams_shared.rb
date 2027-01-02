@@ -172,8 +172,7 @@ module OctridevVercel
       entitlement: 'entitlement'
     }.freeze
     REQUIRED_FIELDS = %i[entitlement].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :entitlement
@@ -218,8 +217,17 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :commit_id, :dsync_connected_at, :dsync_user_id, :git_user_id, :git_user_login,
-                :idp_user_id, :origin, :repo_id, :repo_path, :sso_connected_at, :sso_user_id
+    attr_reader :commit_id,
+                :dsync_connected_at,
+                :dsync_user_id,
+                :git_user_id,
+                :git_user_login,
+                :idp_user_id,
+                :origin,
+                :repo_id,
+                :repo_path,
+                :sso_connected_at,
+                :sso_user_id
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -282,9 +290,19 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :access_requested_at, :confirmed, :created, :created_at, :entitlements,
-                :is_org_backing_team_membership, :joined_from, :organization_id, :role, :team_id,
-                :team_permissions, :team_roles, :uid
+    attr_reader :access_requested_at,
+                :confirmed,
+                :created,
+                :created_at,
+                :entitlements,
+                :is_org_backing_team_membership,
+                :joined_from,
+                :organization_id,
+                :role,
+                :team_id,
+                :team_permissions,
+                :team_roles,
+                :uid
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

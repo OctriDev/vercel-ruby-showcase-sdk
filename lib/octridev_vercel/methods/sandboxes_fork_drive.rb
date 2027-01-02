@@ -11,8 +11,7 @@ module OctridevVercel
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Name for the forked drive. Must be unique per project and
@@ -237,8 +236,7 @@ module OctridevVercel
           memory: 'memory'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The number of virtual CPUs to allocate to the sandbox.
@@ -410,6 +408,7 @@ module OctridevVercel
 
       class ListSessionCommandsResponse
         include ::Enumerable
+
         FIELDS = {
           commands: 'commands'
         }.freeze
@@ -459,8 +458,7 @@ module OctridevVercel
           attach_stdin: 'attachStdin'
         }.freeze
         REQUIRED_FIELDS = %i[command].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The executable or shell command to run. This is the program

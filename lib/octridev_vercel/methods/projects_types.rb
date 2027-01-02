@@ -12,8 +12,7 @@ module OctridevVercel
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[attributes name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :attributes, :name
@@ -43,8 +42,7 @@ module OctridevVercel
           timestamp: 'timestamp'
         }.freeze
         REQUIRED_FIELDS = %i[attributes name timestamp].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :attributes, :name, :timestamp
@@ -73,8 +71,7 @@ module OctridevVercel
           version: 'version'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :name, :version
@@ -103,8 +100,7 @@ module OctridevVercel
           message: 'message'
         }.freeze
         REQUIRED_FIELDS = %i[code].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :code, :message
@@ -164,8 +160,20 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :attributes, :duration, :end_time, :events, :kind, :library, :links, :name,
-                    :parent_span_id, :resource, :span_id, :start_time, :status, :trace_flags,
+        attr_reader :attributes,
+                    :duration,
+                    :end_time,
+                    :events,
+                    :kind,
+                    :library,
+                    :links,
+                    :name,
+                    :parent_span_id,
+                    :resource,
+                    :span_id,
+                    :start_time,
+                    :status,
+                    :trace_flags,
                     :trace_state
 
         def initialize(**attributes)
@@ -525,11 +533,18 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :build_machine_type, :fluid, :function_default_timeout,
-                    :function_default_memory_type, :elastic_concurrency_enabled,
-                    :build_machine_selection, :build_machine_elastic_last_updated,
-                    :build_machine_elastic_reason, :build_machine_elastic_transition,
-                    :is_nsnb_disabled, :build_queue, :enable_functions_beta
+        attr_reader :build_machine_type,
+                    :fluid,
+                    :function_default_timeout,
+                    :function_default_memory_type,
+                    :elastic_concurrency_enabled,
+                    :build_machine_selection,
+                    :build_machine_elastic_last_updated,
+                    :build_machine_elastic_reason,
+                    :build_machine_elastic_transition,
+                    :is_nsnb_disabled,
+                    :build_queue,
+                    :enable_functions_beta
         # @return [Array_of_String] The regions to deploy Vercel Functions to for this
         #   project
         attr_reader :function_default_regions

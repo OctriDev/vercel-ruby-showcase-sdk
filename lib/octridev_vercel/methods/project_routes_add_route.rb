@@ -51,8 +51,7 @@ module OctridevVercel
           redirect: 'redirect'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :cookie, :redirect
@@ -175,9 +174,25 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :case_sensitive, :check, :continue, :dest, :destination, :env, :has, :headers,
-                    :important, :locale, :methods, :missing, :mitigate, :override,
-                    :respect_origin_cache_control, :src, :status, :status_code, :transforms
+        attr_reader :case_sensitive,
+                    :check,
+                    :continue,
+                    :dest,
+                    :destination,
+                    :env,
+                    :has,
+                    :headers,
+                    :important,
+                    :locale,
+                    :methods,
+                    :missing,
+                    :mitigate,
+                    :override,
+                    :respect_origin_cache_control,
+                    :src,
+                    :status,
+                    :status_code,
+                    :transforms
         # @return [Float] A middleware index in the `middleware` key under the build
         #   result
         attr_reader :middleware
@@ -392,8 +407,7 @@ module OctridevVercel
           route_ids: 'routeIds'
         }.freeze
         REQUIRED_FIELDS = %i[route_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] The IDs of the routes to delete

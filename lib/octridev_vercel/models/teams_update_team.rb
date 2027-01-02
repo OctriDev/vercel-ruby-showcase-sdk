@@ -43,7 +43,8 @@ module OctridevVercel
   module UpdateTeamRequestDefaultProjectJobs
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return UpdateTeamRequestDefaultProjectJobsObject.from_hash(hash)
+
+      UpdateTeamRequestDefaultProjectJobsObject.from_hash(hash)
     end
   end
 
@@ -191,8 +192,7 @@ module OctridevVercel
       sources: 'sources'
     }.freeze
     REQUIRED_FIELDS = %i[enabled environments sources].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :enabled, :environments, :sources
@@ -326,8 +326,7 @@ module OctridevVercel
       deployment_sources: 'deploymentSources'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :git_sources, :deployment_sources
@@ -353,14 +352,15 @@ module OctridevVercel
   module UpdateTeamRequestDeploymentPolicy
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return UpdateTeamRequestDeploymentPolicyObject.from_hash(hash)
+
+      UpdateTeamRequestDeploymentPolicyObject.from_hash(hash)
     end
   end
 
   module UpdateTeamRequestDeploymentPolicyObjectDeploymentSourcesListItemEnvironmentsItemSystemTarget
     PRODUCTION = 'production'
     PREVIEW = 'preview'
-    VALUES = ['production', 'preview'].freeze
+    VALUES = %w[production preview].freeze
     def self.from_value(value)
       value
     end
@@ -401,7 +401,7 @@ module OctridevVercel
     DEPLOY_HOOK = 'deploy-hook'
     INTEGRATION = 'integration'
     V0 = 'v0'
-    VALUES = ['git', 'cli', 'rest-api', 'deploy-hook', 'integration', 'v0'].freeze
+    VALUES = %w[git cli rest-api deploy-hook integration v0].freeze
     def self.from_value(value)
       value
     end
@@ -410,7 +410,7 @@ module OctridevVercel
   module UpdateTeamRequestDeploymentPolicyObjectGitSourcesListItemEnvironmentsItemSystemTarget
     PRODUCTION = 'production'
     PREVIEW = 'preview'
-    VALUES = ['production', 'preview'].freeze
+    VALUES = %w[production preview].freeze
     def self.from_value(value)
       value
     end
@@ -447,7 +447,7 @@ module OctridevVercel
   module UpdateTeamRequestDeploymentPolicyObjectGitSourcesListItemSourcesItemWithOrgProvider
     GITHUB = 'github'
     BITBUCKET = 'bitbucket'
-    VALUES = ['github', 'bitbucket'].freeze
+    VALUES = %w[github bitbucket].freeze
     def self.from_value(value)
       value
     end
@@ -498,7 +498,8 @@ module OctridevVercel
   module UpdateTeamRequestNsnbConfig
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
-      return UpdateTeamRequestNsnbConfigObject.from_hash(hash)
+
+      UpdateTeamRequestNsnbConfigObject.from_hash(hash)
     end
   end
 
@@ -506,7 +507,7 @@ module OctridevVercel
     AUTO_APPROVAL = 'auto-approval'
     MANUAL_APPROVAL = 'manual-approval'
     BLOCK = 'block'
-    VALUES = ['auto-approval', 'manual-approval', 'block'].freeze
+    VALUES = %w[auto-approval manual-approval block].freeze
     def self.from_value(value)
       value
     end

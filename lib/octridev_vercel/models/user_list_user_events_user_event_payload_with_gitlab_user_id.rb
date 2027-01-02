@@ -10,8 +10,7 @@ module OctridevVercel
       gitlab_user_id: 'gitlabUserId'
     }.freeze
     REQUIRED_FIELDS = %i[gitlab_login gitlab_user_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :gitlab_login, :gitlab_user_id
@@ -41,8 +40,7 @@ module OctridevVercel
       bitbucket_name: 'bitbucketName'
     }.freeze
     REQUIRED_FIELDS = %i[bitbucket_email bitbucket_login].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :bitbucket_email, :bitbucket_login, :bitbucket_name
@@ -71,8 +69,7 @@ module OctridevVercel
       bitbucket_login: 'bitbucketLogin'
     }.freeze
     REQUIRED_FIELDS = %i[bitbucket_account_id bitbucket_login].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :bitbucket_account_id, :bitbucket_login
@@ -120,9 +117,20 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :accepted_token_count, :client_id, :client_name, :client_uid, :environments, :fields,
-                :imported_token_count, :installation_id, :project_id, :project_name, :subject_type,
-                :token_count, :tokens_deleted, :trigger_destination_count
+    attr_reader :accepted_token_count,
+                :client_id,
+                :client_name,
+                :client_uid,
+                :environments,
+                :fields,
+                :imported_token_count,
+                :installation_id,
+                :project_id,
+                :project_name,
+                :subject_type,
+                :token_count,
+                :tokens_deleted,
+                :trigger_destination_count
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -148,8 +156,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -211,8 +218,7 @@ module OctridevVercel
       metric_name: 'metricName'
     }.freeze
     REQUIRED_FIELDS = %i[metric_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :metric_name
@@ -243,8 +249,7 @@ module OctridevVercel
       suffix: 'suffix'
     }.freeze
     REQUIRED_FIELDS = %i[suffix].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :reason, :suffix
@@ -273,8 +278,7 @@ module OctridevVercel
       suffix: 'suffix'
     }.freeze
     REQUIRED_FIELDS = %i[status suffix].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :status, :suffix
@@ -302,8 +306,7 @@ module OctridevVercel
       suffix: 'suffix'
     }.freeze
     REQUIRED_FIELDS = %i[suffix].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :suffix
@@ -456,7 +459,8 @@ module OctridevVercel
       april2026_security_incident_migration_applied_from cve55182_migration_applied_from
     ].freeze
 
-    attr_reader :april2026_security_incident_migration_applied_from, :cve55182_migration_applied_from,
+    attr_reader :april2026_security_incident_migration_applied_from,
+                :cve55182_migration_applied_from,
                 :deployment_type
 
     def initialize(**attributes)
@@ -499,7 +503,8 @@ module OctridevVercel
       april2026_security_incident_migration_applied_from cve55182_migration_applied_from
     ].freeze
 
-    attr_reader :april2026_security_incident_migration_applied_from, :cve55182_migration_applied_from,
+    attr_reader :april2026_security_incident_migration_applied_from,
+                :cve55182_migration_applied_from,
                 :deployment_type
 
     def initialize(**attributes)
@@ -568,8 +573,7 @@ module OctridevVercel
       ref: 'ref'
     }.freeze
     REQUIRED_FIELDS = %i[hook_name project_id project_name ref].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :hook_name, :project_id, :project_name, :ref
@@ -600,8 +604,7 @@ module OctridevVercel
       ref: 'ref'
     }.freeze
     REQUIRED_FIELDS = %i[created_at id name ref].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref
@@ -662,8 +665,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name

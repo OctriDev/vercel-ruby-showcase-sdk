@@ -44,8 +44,17 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :access_groups, :created_at, :email, :entitlements, :expired, :id,
-                    :is_dsync_user, :projects, :role, :team_permissions, :team_roles
+        attr_reader :access_groups,
+                    :created_at,
+                    :email,
+                    :entitlements,
+                    :expired,
+                    :id,
+                    :is_dsync_user,
+                    :projects,
+                    :role,
+                    :team_permissions,
+                    :team_roles
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -71,8 +80,7 @@ module OctridevVercel
           login: 'login'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :login
@@ -101,8 +109,7 @@ module OctridevVercel
           login: 'login'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :login
@@ -131,8 +138,7 @@ module OctridevVercel
           login: 'login'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :login
@@ -179,8 +185,17 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :commit_id, :dsync_connected_at, :dsync_user_id, :git_user_id, :git_user_login,
-                    :idp_user_id, :origin, :repo_id, :repo_path, :sso_connected_at, :sso_user_id
+        attr_reader :commit_id,
+                    :dsync_connected_at,
+                    :dsync_user_id,
+                    :git_user_id,
+                    :git_user_login,
+                    :idp_user_id,
+                    :origin,
+                    :repo_id,
+                    :repo_path,
+                    :sso_connected_at,
+                    :sso_user_id
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -385,6 +400,7 @@ module OctridevVercel
 
       class GetTeamMembersResponse
         include ::Enumerable
+
         FIELDS = {
           email_invite_codes: 'emailInviteCodes',
           members: 'members',
@@ -517,8 +533,7 @@ module OctridevVercel
           login: 'login'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :login
@@ -546,8 +561,7 @@ module OctridevVercel
           login: 'login'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :login

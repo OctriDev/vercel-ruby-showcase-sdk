@@ -162,7 +162,7 @@ module OctridevVercel
         WEEKLY = 'weekly'
         MONTHLY = 'monthly'
         NONE = 'none'
-        VALUES = ['daily', 'weekly', 'monthly', 'none'].freeze
+        VALUES = %w[daily weekly monthly none].freeze
         def self.from_value(value)
           value
         end

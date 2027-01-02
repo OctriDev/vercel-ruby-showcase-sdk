@@ -345,8 +345,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[project_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name
@@ -375,8 +374,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[project_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name
@@ -442,9 +440,19 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :changed_comment, :changed_git_branch, :key, :new_custom_environment_ids, :new_key,
-                :new_target, :new_type, :old_custom_environment_ids, :old_target, :old_type, :id,
-                :new_projects, :old_projects
+    attr_reader :changed_comment,
+                :changed_git_branch,
+                :key,
+                :new_custom_environment_ids,
+                :new_key,
+                :new_target,
+                :new_type,
+                :old_custom_environment_ids,
+                :old_target,
+                :old_type,
+                :id,
+                :new_projects,
+                :old_projects
     # @return [UserEventPayloadWithNewEnvVarUpdateDiffChangedValue] Indicates a
     #   value was submitted, not whether its plaintext changed.
     attr_reader :changed_value
@@ -515,8 +523,7 @@ module OctridevVercel
       source: 'source'
     }.freeze
     REQUIRED_FIELDS = %i[project_id scope source].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[expires_at].freeze
 
     attr_reader :expires_at, :project_id, :scope, :source
@@ -546,8 +553,7 @@ module OctridevVercel
       source: 'source'
     }.freeze
     REQUIRED_FIELDS = %i[project_id scope source].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :scope, :source
@@ -577,8 +583,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[config_version project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :config_version, :project_id, :project_name
@@ -606,8 +611,7 @@ module OctridevVercel
       config_version: 'configVersion'
     }.freeze
     REQUIRED_FIELDS = %i[config_version].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :config_version
@@ -637,8 +641,7 @@ module OctridevVercel
       config_version: 'configVersion'
     }.freeze
     REQUIRED_FIELDS = %i[config_version].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :config_change_count, :config_changes, :config_version

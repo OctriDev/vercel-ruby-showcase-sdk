@@ -27,7 +27,7 @@ module OctridevVercel
     PRIVATE = 'private'
     PUBLIC = 'public'
     SELECTED_REPOS = 'selected_repos'
-    VALUES = ['all', 'private', 'public', 'selected_repos'].freeze
+    VALUES = %w[all private public selected_repos].freeze
     def self.from_value(value)
       value
     end
@@ -56,7 +56,7 @@ module OctridevVercel
     PRIVATE = 'private'
     PUBLIC = 'public'
     SELECTED_REPOS = 'selected_repos'
-    VALUES = ['all', 'private', 'public', 'selected_repos'].freeze
+    VALUES = %w[all private public selected_repos].freeze
     def self.from_value(value)
       value
     end
@@ -66,7 +66,7 @@ module OctridevVercel
     AUTO_APPROVAL = 'auto-approval'
     BLOCK = 'block'
     MANUAL_APPROVAL = 'manual-approval'
-    VALUES = ['auto-approval', 'block', 'manual-approval'].freeze
+    VALUES = %w[auto-approval block manual-approval].freeze
     def self.from_value(value)
       value
     end
@@ -76,7 +76,7 @@ module OctridevVercel
     AUTO_APPROVAL = 'auto-approval'
     BLOCK = 'block'
     MANUAL_APPROVAL = 'manual-approval'
-    VALUES = ['auto-approval', 'block', 'manual-approval'].freeze
+    VALUES = %w[auto-approval block manual-approval].freeze
     def self.from_value(value)
       value
     end
@@ -97,7 +97,7 @@ module OctridevVercel
     ENHANCED = 'enhanced'
     STANDARD = 'standard'
     TURBO = 'turbo'
-    VALUES = ['basic', 'elastic', 'enhanced', 'standard', 'turbo'].freeze
+    VALUES = %w[basic elastic enhanced standard turbo].freeze
     def self.from_value(value)
       value
     end
@@ -109,7 +109,7 @@ module OctridevVercel
     ENHANCED = 'enhanced'
     STANDARD = 'standard'
     TURBO = 'turbo'
-    VALUES = ['basic', 'elastic', 'enhanced', 'standard', 'turbo'].freeze
+    VALUES = %w[basic elastic enhanced standard turbo].freeze
     def self.from_value(value)
       value
     end
@@ -128,10 +128,10 @@ module OctridevVercel
     PROJECT_TRANSFER = 'project-transfer'
     SHORT_BUILD_DURATION = 'short-build-duration'
     SUSTAINED_HIGH_CPU = 'sustained-high-cpu'
-    VALUES = [
-      'basic-floor', 'build-timeout-failure', 'enospc-failure', 'enterprise-floor', 'high-peak-disk',
-      'high-peak-memory', 'long-build-duration', 'oom-failure', 'plan-change', 'project-transfer',
-      'short-build-duration', 'sustained-high-cpu'
+    VALUES = %w[
+      basic-floor build-timeout-failure enospc-failure enterprise-floor high-peak-disk
+      high-peak-memory long-build-duration oom-failure plan-change project-transfer
+      short-build-duration sustained-high-cpu
     ].freeze
     def self.from_value(value)
       value
@@ -156,9 +156,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -186,7 +186,7 @@ module OctridevVercel
     ADDED = 'added'
     DELETED = 'deleted'
     ROTATED = 'rotated'
-    VALUES = ['added', 'deleted', 'rotated'].freeze
+    VALUES = %w[added deleted rotated].freeze
     def self.from_value(value)
       value
     end
@@ -213,7 +213,7 @@ module OctridevVercel
   module UserEventPayloadWithNullableEnabledEnvironment
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -226,7 +226,7 @@ module OctridevVercel
     OFF_FORCE = 'off-force'
     ON = 'on'
     ON_FORCE = 'on-force'
-    VALUES = ['default', 'default-force', 'off', 'off-force', 'on', 'on-force'].freeze
+    VALUES = %w[default default-force off off-force on on-force].freeze
     def self.from_value(value)
       value
     end
@@ -235,7 +235,7 @@ module OctridevVercel
   module UserEventPayloadWithEnabledDefaultForceEnvironment
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -254,7 +254,7 @@ module OctridevVercel
     ENTERPRISE = 'enterprise'
     HOBBY = 'hobby'
     PRO = 'pro'
-    VALUES = ['enterprise', 'hobby', 'pro'].freeze
+    VALUES = %w[enterprise hobby pro].freeze
     def self.from_value(value)
       value
     end
@@ -264,7 +264,7 @@ module OctridevVercel
     ENTERPRISE = 'enterprise'
     HOBBY = 'hobby'
     PRO = 'pro'
-    VALUES = ['enterprise', 'hobby', 'pro'].freeze
+    VALUES = %w[enterprise hobby pro].freeze
     def self.from_value(value)
       value
     end
@@ -279,9 +279,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -317,11 +317,11 @@ module OctridevVercel
     ORGANIZATION_TEAMS = 'organization-teams'
     SAML = 'saml'
     TEAMS = 'teams'
-    VALUES = [
-      'account-update', 'bitbucket', 'dsync', 'feedback', 'github', 'gitlab', 'import', 'link', 'mail',
-      'nsnb-auto-approve', 'nsnb-hobby-upgrade', 'nsnb-invite', 'nsnb-redeploy',
-      'nsnb-redeploy-attribution-card', 'nsnb-request-access', 'nsnb-viewer-upgrade',
-      'organization-teams', 'saml', 'teams'
+    VALUES = %w[
+      account-update bitbucket dsync feedback github gitlab import link mail
+      nsnb-auto-approve nsnb-hobby-upgrade nsnb-invite nsnb-redeploy
+      nsnb-redeploy-attribution-card nsnb-request-access nsnb-viewer-upgrade
+      organization-teams saml teams
     ].freeze
     def self.from_value(value)
       value
@@ -348,12 +348,12 @@ module OctridevVercel
     V0_CHATTER = 'V0Chatter'
     V0_VIEWER = 'V0Viewer'
     WORKFLOW_DECRYPTOR = 'WorkflowDecryptor'
-    VALUES = [
-      'AiGatewayBudgetManager', 'AiGatewayCredits', 'AiGatewaySettings', 'AiGatewayTranscriptsManager',
-      'AiGatewayTranscriptsViewer', 'AiGatewayUser', 'ConnectorManager', 'CreateProject',
-      'EnvVariableManager', 'EnvironmentManager', 'FullProductionDeployment', 'IntegrationManager',
-      'OrgAdmin', 'OrgViewer', 'UsageViewer', 'V0Builder', 'V0Chatter', 'V0Viewer',
-      'WorkflowDecryptor'
+    VALUES = %w[
+      AiGatewayBudgetManager AiGatewayCredits AiGatewaySettings AiGatewayTranscriptsManager
+      AiGatewayTranscriptsViewer AiGatewayUser ConnectorManager CreateProject
+      EnvVariableManager EnvironmentManager FullProductionDeployment IntegrationManager
+      OrgAdmin OrgViewer UsageViewer V0Builder V0Chatter V0Viewer
+      WorkflowDecryptor
     ].freeze
     def self.from_value(value)
       value
@@ -369,9 +369,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -398,12 +398,12 @@ module OctridevVercel
     V0_CHATTER = 'V0Chatter'
     V0_VIEWER = 'V0Viewer'
     WORKFLOW_DECRYPTOR = 'WorkflowDecryptor'
-    VALUES = [
-      'AiGatewayBudgetManager', 'AiGatewayCredits', 'AiGatewaySettings', 'AiGatewayTranscriptsManager',
-      'AiGatewayTranscriptsViewer', 'AiGatewayUser', 'ConnectorManager', 'CreateProject',
-      'EnvVariableManager', 'EnvironmentManager', 'FullProductionDeployment', 'IntegrationManager',
-      'OrgAdmin', 'OrgViewer', 'UsageViewer', 'V0Builder', 'V0Chatter', 'V0Viewer',
-      'WorkflowDecryptor'
+    VALUES = %w[
+      AiGatewayBudgetManager AiGatewayCredits AiGatewaySettings AiGatewayTranscriptsManager
+      AiGatewayTranscriptsViewer AiGatewayUser ConnectorManager CreateProject
+      EnvVariableManager EnvironmentManager FullProductionDeployment IntegrationManager
+      OrgAdmin OrgViewer UsageViewer V0Builder V0Chatter V0Viewer
+      WorkflowDecryptor
     ].freeze
     def self.from_value(value)
       value
@@ -419,9 +419,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -450,7 +450,7 @@ module OctridevVercel
     ENTERPRISE = 'enterprise'
     HOBBY = 'hobby'
     PRO = 'pro'
-    VALUES = ['enterprise', 'hobby', 'pro'].freeze
+    VALUES = %w[enterprise hobby pro].freeze
     def self.from_value(value)
       value
     end
@@ -469,7 +469,7 @@ module OctridevVercel
     ENTERPRISE = 'enterprise'
     HOBBY = 'hobby'
     PRO = 'pro'
-    VALUES = ['enterprise', 'hobby', 'pro'].freeze
+    VALUES = %w[enterprise hobby pro].freeze
     def self.from_value(value)
       value
     end
@@ -486,7 +486,7 @@ module OctridevVercel
   module UserEventPayloadWithVersionDecision
     KEEP_ON = 'keep_on'
     TURN_OFF = 'turn_off'
-    VALUES = ['keep_on', 'turn_off'].freeze
+    VALUES = %w[keep_on turn_off].freeze
     def self.from_value(value)
       value
     end
@@ -495,7 +495,7 @@ module OctridevVercel
   module UserEventPayloadWithOnlyConsentConsent
     GRANTED = 'granted'
     REFUSED = 'refused'
-    VALUES = ['granted', 'refused'].freeze
+    VALUES = %w[granted refused].freeze
     def self.from_value(value)
       value
     end
@@ -514,7 +514,7 @@ module OctridevVercel
     DEFAULT = 'default'
     OFF = 'off'
     ON = 'on'
-    VALUES = ['default', 'off', 'on'].freeze
+    VALUES = %w[default off on].freeze
     def self.from_value(value)
       value
     end
@@ -546,12 +546,12 @@ module OctridevVercel
     STATUS = 'status'
     VISIBILITY = 'visibility'
     ZERO_DATA_RETENTION = 'zeroDataRetention'
-    VALUES = [
-      'allowFallbackFromFast', 'baseUrl', 'byokCredentialIds', 'caching', 'description',
-      'disallowPromptTraining', 'displayName', 'has', 'hipaaCompliant', 'inferenceRegion', 'modelSlug',
-      'models', 'observabilityTags', 'providerOnly', 'providerOptions', 'providerOrder',
-      'providerTimeouts', 'selector', 'selectorOptions', 'serviceTier', 'sort', 'speed', 'status',
-      'visibility', 'zeroDataRetention'
+    VALUES = %w[
+      allowFallbackFromFast baseUrl byokCredentialIds caching description
+      disallowPromptTraining displayName has hipaaCompliant inferenceRegion modelSlug
+      models observabilityTags providerOnly providerOptions providerOrder
+      providerTimeouts selector selectorOptions serviceTier sort speed status
+      visibility zeroDataRetention
     ].freeze
     def self.from_value(value)
       value
@@ -570,7 +570,7 @@ module OctridevVercel
   module UserEventPayloadWithScopeDashboardScope
     DASHBOARD = 'dashboard'
     LOG_DRAINS = 'log-drains'
-    VALUES = ['dashboard', 'log-drains'].freeze
+    VALUES = %w[dashboard log-drains].freeze
     def self.from_value(value)
       value
     end
@@ -596,12 +596,12 @@ module OctridevVercel
     V0_CHATTER = 'V0Chatter'
     V0_VIEWER = 'V0Viewer'
     WORKFLOW_DECRYPTOR = 'WorkflowDecryptor'
-    VALUES = [
-      'AiGatewayBudgetManager', 'AiGatewayCredits', 'AiGatewaySettings', 'AiGatewayTranscriptsManager',
-      'AiGatewayTranscriptsViewer', 'AiGatewayUser', 'ConnectorManager', 'CreateProject',
-      'EnvVariableManager', 'EnvironmentManager', 'FullProductionDeployment', 'IntegrationManager',
-      'OrgAdmin', 'OrgViewer', 'UsageViewer', 'V0Builder', 'V0Chatter', 'V0Viewer',
-      'WorkflowDecryptor'
+    VALUES = %w[
+      AiGatewayBudgetManager AiGatewayCredits AiGatewaySettings AiGatewayTranscriptsManager
+      AiGatewayTranscriptsViewer AiGatewayUser ConnectorManager CreateProject
+      EnvVariableManager EnvironmentManager FullProductionDeployment IntegrationManager
+      OrgAdmin OrgViewer UsageViewer V0Builder V0Chatter V0Viewer
+      WorkflowDecryptor
     ].freeze
     def self.from_value(value)
       value
@@ -617,9 +617,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -635,9 +635,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value

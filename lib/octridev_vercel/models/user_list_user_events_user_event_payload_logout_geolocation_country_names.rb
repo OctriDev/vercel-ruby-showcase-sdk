@@ -9,8 +9,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en
@@ -70,8 +69,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en
@@ -221,9 +219,24 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[geolocation ip].freeze
 
-    attr_reader :created_by_parent_team_id, :expired, :geolocation, :ip, :leaked, :logout_source,
-                :origin, :reason, :req_id, :req_url, :revoked, :scope, :source, :team_id, :token_id,
-                :token_name, :token_type, :user_agent
+    attr_reader :created_by_parent_team_id,
+                :expired,
+                :geolocation,
+                :ip,
+                :leaked,
+                :logout_source,
+                :origin,
+                :reason,
+                :req_id,
+                :req_url,
+                :revoked,
+                :scope,
+                :source,
+                :team_id,
+                :token_id,
+                :token_name,
+                :token_type,
+                :user_agent
     # @return [String] The token's public ID.
     attr_reader :actor_token_id
 
@@ -250,8 +263,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en
@@ -311,8 +323,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en
@@ -372,8 +383,7 @@ module OctridevVercel
       en: 'en'
     }.freeze
     REQUIRED_FIELDS = %i[en].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :en

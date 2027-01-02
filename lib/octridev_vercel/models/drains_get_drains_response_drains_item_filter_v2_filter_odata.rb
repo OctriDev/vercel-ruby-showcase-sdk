@@ -45,6 +45,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -59,7 +60,7 @@ module OctridevVercel
   module GetDrainsResponseDrainsItemFilterV2FilterBasicDeploymentEnvironmentsItem
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -82,7 +83,7 @@ module OctridevVercel
     LAMBDA = 'lambda'
     REDIRECT = 'redirect'
     STATIC = 'static'
-    VALUES = ['build', 'edge', 'external', 'firewall', 'lambda', 'redirect', 'static'].freeze
+    VALUES = %w[build edge external firewall lambda redirect static].freeze
     def self.from_value(value)
       value
     end
@@ -193,8 +194,7 @@ module OctridevVercel
       ids: 'ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ids
@@ -302,6 +302,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -316,7 +317,7 @@ module OctridevVercel
   module GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeploymentEnvironmentsItem
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -339,7 +340,7 @@ module OctridevVercel
     LAMBDA = 'lambda'
     REDIRECT = 'redirect'
     STATIC = 'static'
-    VALUES = ['build', 'edge', 'external', 'firewall', 'lambda', 'redirect', 'static'].freeze
+    VALUES = %w[build edge external firewall lambda redirect static].freeze
     def self.from_value(value)
       value
     end
@@ -454,6 +455,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['access']]&.call
       return type.from_hash(hash) if type
 
@@ -482,7 +484,7 @@ module OctridevVercel
   module GetDrainsResponseDrainsItemProjectAccessAllManagedBy
     DRAIN = 'drain'
     INTEGRATION = 'integration'
-    VALUES = ['drain', 'integration'].freeze
+    VALUES = %w[drain integration].freeze
     def self.from_value(value)
       value
     end
@@ -505,7 +507,7 @@ module OctridevVercel
   module GetDrainsResponseDrainsItemProjectAccessSomeManagedBy
     DRAIN = 'drain'
     INTEGRATION = 'integration'
-    VALUES = ['drain', 'integration'].freeze
+    VALUES = %w[drain integration].freeze
     def self.from_value(value)
       value
     end
@@ -566,7 +568,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :external_resource_id, :integration_configuration_id, :integration_id, :kind,
+    attr_reader :external_resource_id,
+                :integration_configuration_id,
+                :integration_id,
+                :kind,
                 :resource_id
 
     def initialize(**attributes)
@@ -595,6 +600,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['kind']]&.call
       return type.from_hash(hash) if type
 
@@ -697,7 +703,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :external_resource_id, :integration_configuration_id, :integration_id, :kind,
+    attr_reader :external_resource_id,
+                :integration_configuration_id,
+                :integration_id,
+                :kind,
                 :resource_id
 
     def initialize(**attributes)

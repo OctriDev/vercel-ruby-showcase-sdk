@@ -129,8 +129,7 @@ module OctridevVercel
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[id login].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id
@@ -167,8 +166,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[id username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Vercel user ID
@@ -252,8 +250,7 @@ module OctridevVercel
       env: 'env'
     }.freeze
     REQUIRED_FIELDS = %i[env].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :env
@@ -283,8 +280,7 @@ module OctridevVercel
       use: 'use'
     }.freeze
     REQUIRED_FIELDS = %i[use].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :config, :src, :use
@@ -536,8 +532,13 @@ module OctridevVercel
       function_timeout secure_compute_fallback_region secure_compute_primary_region
     ].freeze
 
-    attr_reader :function_memory_type, :function_timeout, :function_type, :is_using_active_cpu,
-                :secure_compute_fallback_region, :secure_compute_primary_region, :version
+    attr_reader :function_memory_type,
+                :function_timeout,
+                :function_type,
+                :is_using_active_cpu,
+                :secure_compute_fallback_region,
+                :secure_compute_primary_region,
+                :version
     # @return [GetDeploymentResponseLambdasConfigResourceConfig] Build resource
     #   configuration snapshot for this deployment.
     attr_reader :resource_config
@@ -611,8 +612,7 @@ module OctridevVercel
       schedule: 'schedule'
     }.freeze
     REQUIRED_FIELDS = %i[path schedule].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :path, :schedule

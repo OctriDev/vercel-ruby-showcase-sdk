@@ -85,8 +85,12 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[avatar email_domain preview_deployment_suffix default_passport].freeze
 
-        attr_reader :email_domain, :saml, :default_expiration_settings, :deployment_policy,
-                    :nsnb_config, :default_project_jobs
+        attr_reader :email_domain,
+                    :saml,
+                    :default_expiration_settings,
+                    :deployment_policy,
+                    :nsnb_config,
+                    :default_project_jobs
         # @return [String] The hash value of an uploaded image, or `null` to clear the
         #   avatar.
         attr_reader :avatar
@@ -171,6 +175,7 @@ module OctridevVercel
       # A paginated list of teams.
       class ListTeamsResponse
         include ::Enumerable
+
         FIELDS = {
           pagination: 'pagination',
           teams: 'teams'
@@ -223,8 +228,7 @@ module OctridevVercel
           utm_term: 'utmTerm'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] UTM source
@@ -344,8 +348,7 @@ module OctridevVercel
           slug: 'slug'
         }.freeze
         REQUIRED_FIELDS = %i[id slug].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :slug
@@ -375,8 +378,7 @@ module OctridevVercel
           roles: 'roles'
         }.freeze
         REQUIRED_FIELDS = %i[roles].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Hash] Directory groups to role or access group mappings.
@@ -439,8 +441,7 @@ module OctridevVercel
           description: 'description'
         }.freeze
         REQUIRED_FIELDS = %i[slug description].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Idenitifier slug of the reason why the team is being
@@ -545,8 +546,7 @@ module OctridevVercel
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = %i[id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] ID of the team.

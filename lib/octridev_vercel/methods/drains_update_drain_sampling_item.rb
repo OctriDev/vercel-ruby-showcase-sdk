@@ -52,8 +52,7 @@ module OctridevVercel
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = %i[id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :id
@@ -115,8 +114,16 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[project_ids sampling transforms].freeze
 
-        attr_reader :name, :projects, :project_ids, :filter, :schemas, :delivery, :sampling,
-                    :transforms, :status, :source
+        attr_reader :name,
+                    :projects,
+                    :project_ids,
+                    :filter,
+                    :schemas,
+                    :delivery,
+                    :sampling,
+                    :transforms,
+                    :status,
+                    :source
 
         # @param clear [Array<Symbol>] The fields to send as null. Any other nil is left out.
         def initialize(clear: [], **attributes)
@@ -173,7 +180,7 @@ module OctridevVercel
       module CreateDrainProjects
         SOME = 'some'
         ALL = 'all'
-        VALUES = ['some', 'all'].freeze
+        VALUES = %w[some all].freeze
         def self.from_value(value)
           value
         end
@@ -190,7 +197,7 @@ module OctridevVercel
       module GetDrainsResponseDrainsObjectListWithItemIntegrationConfigurationUriItemSamplingItemEnv
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['preview', 'production'].freeze
+        VALUES = %w[preview production].freeze
         def self.from_value(value)
           value
         end
@@ -207,7 +214,7 @@ module OctridevVercel
       module UpdateDrainProjects
         SOME = 'some'
         ALL = 'all'
-        VALUES = ['some', 'all'].freeze
+        VALUES = %w[some all].freeze
         def self.from_value(value)
           value
         end
@@ -232,7 +239,7 @@ module OctridevVercel
       module GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriItemSamplingItemEnv
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['preview', 'production'].freeze
+        VALUES = %w[preview production].freeze
         def self.from_value(value)
           value
         end
@@ -242,7 +249,7 @@ module OctridevVercel
         DISABLED = 'disabled'
         ENABLED = 'enabled'
         ERRORED = 'errored'
-        VALUES = ['disabled', 'enabled', 'errored'].freeze
+        VALUES = %w[disabled enabled errored].freeze
         def self.from_value(value)
           value
         end
@@ -254,9 +261,9 @@ module OctridevVercel
         DISABLED_BY_OWNER = 'disabled-by-owner'
         FEATURE_NOT_AVAILABLE = 'feature-not-available'
         LIMITS_EXCEEDED = 'limits-exceeded'
-        VALUES = [
-          'account-plan-downgrade', 'disabled-by-admin', 'disabled-by-owner',
-          'feature-not-available', 'limits-exceeded'
+        VALUES = %w[
+          account-plan-downgrade disabled-by-admin disabled-by-owner
+          feature-not-available limits-exceeded
         ].freeze
         def self.from_value(value)
           value
@@ -266,7 +273,7 @@ module OctridevVercel
       module CreateDrainSamplingItemEnv
         PRODUCTION = 'production'
         PREVIEW = 'preview'
-        VALUES = ['production', 'preview'].freeze
+        VALUES = %w[production preview].freeze
         def self.from_value(value)
           value
         end
@@ -278,9 +285,9 @@ module OctridevVercel
         DISABLED_BY_OWNER = 'disabled-by-owner'
         FEATURE_NOT_AVAILABLE = 'feature-not-available'
         LIMITS_EXCEEDED = 'limits-exceeded'
-        VALUES = [
-          'account-plan-downgrade', 'disabled-by-admin', 'disabled-by-owner',
-          'feature-not-available', 'limits-exceeded'
+        VALUES = %w[
+          account-plan-downgrade disabled-by-admin disabled-by-owner
+          feature-not-available limits-exceeded
         ].freeze
         def self.from_value(value)
           value
@@ -290,7 +297,7 @@ module OctridevVercel
       module UpdateDrainStatus
         ENABLED = 'enabled'
         DISABLED = 'disabled'
-        VALUES = ['enabled', 'disabled'].freeze
+        VALUES = %w[enabled disabled].freeze
         def self.from_value(value)
           value
         end
@@ -299,7 +306,7 @@ module OctridevVercel
       module UpdateDrainSamplingItemEnv
         PRODUCTION = 'production'
         PREVIEW = 'preview'
-        VALUES = ['production', 'preview'].freeze
+        VALUES = %w[production preview].freeze
         def self.from_value(value)
           value
         end
@@ -309,7 +316,7 @@ module OctridevVercel
         DISABLED = 'disabled'
         ENABLED = 'enabled'
         ERRORED = 'errored'
-        VALUES = ['disabled', 'enabled', 'errored'].freeze
+        VALUES = %w[disabled enabled errored].freeze
         def self.from_value(value)
           value
         end

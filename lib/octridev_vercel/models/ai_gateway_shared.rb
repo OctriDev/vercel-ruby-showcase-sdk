@@ -48,9 +48,19 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :active, :alert_thresholds, :archived, :created_at, :current_byok_spend,
-                :current_spend, :include_byok_in_quota, :limit_amount, :name, :quota_entity_id,
-                :refresh_period, :scope_type, :updated_at
+    attr_reader :active,
+                :alert_thresholds,
+                :archived,
+                :created_at,
+                :current_byok_spend,
+                :current_spend,
+                :include_byok_in_quota,
+                :limit_amount,
+                :name,
+                :quota_entity_id,
+                :refresh_period,
+                :scope_type,
+                :updated_at
     # @return [String] The native Vercel id of the scoped entity. Team/project ids
     #   already carry their prefix, so this equals `quotaEntityId` (`team_…` /
     #   `prj_…`); for the api-key scope it is the api key id (the `api_key_id_`
@@ -110,7 +120,7 @@ module OctridevVercel
     MONTHLY = 'monthly'
     NONE = 'none'
     WEEKLY = 'weekly'
-    VALUES = ['daily', 'monthly', 'none', 'weekly'].freeze
+    VALUES = %w[daily monthly none weekly].freeze
     def self.from_value(value)
       value
     end
@@ -121,7 +131,7 @@ module OctridevVercel
     PROJECT = 'project'
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['api-key', 'project', 'team', 'user'].freeze
+    VALUES = %w[api-key project team user].freeze
     def self.from_value(value)
       value
     end
@@ -159,7 +169,12 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :active, :alert_thresholds, :created_at, :limit_amount, :refresh_period, :scope_type,
+    attr_reader :active,
+                :alert_thresholds,
+                :created_at,
+                :limit_amount,
+                :refresh_period,
+                :scope_type,
                 :updated_at
 
     def initialize(**attributes)
@@ -194,7 +209,7 @@ module OctridevVercel
     MONTHLY = 'monthly'
     NONE = 'none'
     WEEKLY = 'weekly'
-    VALUES = ['daily', 'monthly', 'none', 'weekly'].freeze
+    VALUES = %w[daily monthly none weekly].freeze
     def self.from_value(value)
       value
     end
@@ -205,7 +220,7 @@ module OctridevVercel
     PROJECT = 'project'
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['api-key', 'project', 'team', 'user'].freeze
+    VALUES = %w[api-key project team user].freeze
     def self.from_value(value)
       value
     end
@@ -213,6 +228,7 @@ module OctridevVercel
 
   class AiGatewayBudgetDefaultList
     include ::Enumerable
+
     FIELDS = {
       defaults: 'defaults'
     }.freeze
@@ -260,8 +276,7 @@ module OctridevVercel
       user: 'user'
     }.freeze
     REQUIRED_FIELDS = %i[api_key project team user].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :api_key, :project, :team, :user
@@ -286,6 +301,7 @@ module OctridevVercel
 
   class AiGatewayBudgetList
     include ::Enumerable
+
     FIELDS = {
       budgets: 'budgets',
       default_covered_counts: 'defaultCoveredCounts',
@@ -341,8 +357,7 @@ module OctridevVercel
       question: 'question'
     }.freeze
     REQUIRED_FIELDS = %i[confidence_below].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :confidence_below, :question
@@ -371,8 +386,7 @@ module OctridevVercel
       question: 'question'
     }.freeze
     REQUIRED_FIELDS = %i[probability_between].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :probability_between, :question
@@ -542,12 +556,14 @@ module OctridevVercel
   module AiGatewayProviderOptionBag
     def self.from_hash(value)
       return nil if value.nil?
+
       value
     end
   end
 
   class AiGatewayRouterList
     include ::Enumerable
+
     FIELDS = {
       routers: 'routers'
     }.freeze
@@ -589,6 +605,7 @@ module OctridevVercel
   module AiGatewayRouterSelectorOptionBag
     def self.from_hash(value)
       return nil if value.nil?
+
       value
     end
   end
@@ -599,8 +616,7 @@ module OctridevVercel
       rewrite_model: 'rewriteModel'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :reason, :rewrite_model
@@ -628,8 +644,7 @@ module OctridevVercel
       model: 'model'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :model

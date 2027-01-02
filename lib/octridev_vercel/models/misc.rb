@@ -12,8 +12,7 @@ module OctridevVercel
       total: 'total'
     }.freeze
     REQUIRED_FIELDS = %i[remaining reset reset_ms total].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :remaining, :reset, :reset_ms, :total
@@ -41,8 +40,7 @@ module OctridevVercel
       value_in: 'value_in'
     }.freeze
     REQUIRED_FIELDS = %i[value_in].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :value_in
@@ -72,8 +70,7 @@ module OctridevVercel
       fields: 'fields'
     }.freeze
     REQUIRED_FIELDS = %i[value label].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :value, :label, :fields
@@ -143,8 +140,7 @@ module OctridevVercel
       value_in: 'value_in'
     }.freeze
     REQUIRED_FIELDS = %i[value_in].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :value_in
@@ -174,8 +170,7 @@ module OctridevVercel
       fields: 'fields'
     }.freeze
     REQUIRED_FIELDS = %i[value label].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :value, :label, :fields
@@ -245,8 +240,7 @@ module OctridevVercel
       value_in: 'value_in'
     }.freeze
     REQUIRED_FIELDS = %i[value_in].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :value_in
@@ -312,8 +306,7 @@ module OctridevVercel
       value_in: 'value_in'
     }.freeze
     REQUIRED_FIELDS = %i[value_in].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :value_in
@@ -383,6 +376,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 

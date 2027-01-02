@@ -46,8 +46,7 @@ module OctridevVercel
       integration_id: 'integrationId'
     }.freeze
     REQUIRED_FIELDS = %i[configuration_id integration_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :configuration_id, :integration_id
@@ -148,6 +147,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 

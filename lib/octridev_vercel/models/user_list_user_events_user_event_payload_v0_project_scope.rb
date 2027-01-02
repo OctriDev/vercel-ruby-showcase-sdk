@@ -7,7 +7,7 @@ module OctridevVercel
   module UserEventPayloadV0ProjectScope
     ACCOUNT = 'account'
     PROJECT_ONLY = 'project-only'
-    VALUES = ['account', 'project-only'].freeze
+    VALUES = %w[account project-only].freeze
     def self.from_value(value)
       value
     end
@@ -17,7 +17,7 @@ module OctridevVercel
     PROJECT = 'project'
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['project', 'team', 'user'].freeze
+    VALUES = %w[project team user].freeze
     def self.from_value(value)
       value
     end
@@ -60,7 +60,7 @@ module OctridevVercel
   module UserEventPayloadLogoutLogoutSource
     V0 = 'v0'
     VERCEL = 'vercel'
-    VALUES = ['v0', 'vercel'].freeze
+    VALUES = %w[v0 vercel].freeze
     def self.from_value(value)
       value
     end
@@ -84,9 +84,9 @@ module OctridevVercel
     SAML = 'saml'
     SMS = 'sms'
     TOKEN_EXCHANGE_OIDC = 'token-exchange-oidc'
-    VALUES = [
-      'app', 'apple', 'bitbucket', 'chatgpt', 'email', 'emu', 'github', 'github-webhook', 'gitlab',
-      'google', 'invite', 'manual', 'otp', 'passkey', 'saml', 'sms', 'token-exchange-oidc'
+    VALUES = %w[
+      app apple bitbucket chatgpt email emu github github-webhook gitlab
+      google invite manual otp passkey saml sms token-exchange-oidc
     ].freeze
     def self.from_value(value)
       value
@@ -114,7 +114,7 @@ module OctridevVercel
     PROJECT = 'project'
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['project', 'team', 'user'].freeze
+    VALUES = %w[project team user].freeze
     def self.from_value(value)
       value
     end
@@ -142,9 +142,9 @@ module OctridevVercel
     NAMESPACE_PRUNED = 'NAMESPACE_PRUNED'
     UNAFFECTED_PROJECT = 'UNAFFECTED_PROJECT'
     UNVERIFIED_COMMIT = 'UNVERIFIED_COMMIT'
-    VALUES = [
-      'EARLY_IGNORE_STEP', 'IGNORE_STEP', 'NAMESPACE_PRUNED', 'UNAFFECTED_PROJECT',
-      'UNVERIFIED_COMMIT'
+    VALUES = %w[
+      EARLY_IGNORE_STEP IGNORE_STEP NAMESPACE_PRUNED UNAFFECTED_PROJECT
+      UNVERIFIED_COMMIT
     ].freeze
     def self.from_value(value)
       value
@@ -166,9 +166,9 @@ module OctridevVercel
     NAMESPACE_PRUNED = 'NAMESPACE_PRUNED'
     UNAFFECTED_PROJECT = 'UNAFFECTED_PROJECT'
     UNVERIFIED_COMMIT = 'UNVERIFIED_COMMIT'
-    VALUES = [
-      'EARLY_IGNORE_STEP', 'IGNORE_STEP', 'NAMESPACE_PRUNED', 'UNAFFECTED_PROJECT',
-      'UNVERIFIED_COMMIT'
+    VALUES = %w[
+      EARLY_IGNORE_STEP IGNORE_STEP NAMESPACE_PRUNED UNAFFECTED_PROJECT
+      UNVERIFIED_COMMIT
     ].freeze
     def self.from_value(value)
       value
@@ -178,7 +178,7 @@ module OctridevVercel
   module UserEventPayloadWithActionRemovedAction
     CREATED = 'created'
     REMOVED = 'removed'
-    VALUES = ['created', 'removed'].freeze
+    VALUES = %w[created removed].freeze
     def self.from_value(value)
       value
     end
@@ -295,7 +295,7 @@ module OctridevVercel
     OFFLINE_ACCESS = 'offline_access'
     OPENID = 'openid'
     PROFILE = 'profile'
-    VALUES = ['email', 'offline_access', 'openid', 'profile'].freeze
+    VALUES = %w[email offline_access openid profile].freeze
     def self.from_value(value)
       value
     end
@@ -412,7 +412,7 @@ module OctridevVercel
     OFFLINE_ACCESS = 'offline_access'
     OPENID = 'openid'
     PROFILE = 'profile'
-    VALUES = ['email', 'offline_access', 'openid', 'profile'].freeze
+    VALUES = %w[email offline_access openid profile].freeze
     def self.from_value(value)
       value
     end

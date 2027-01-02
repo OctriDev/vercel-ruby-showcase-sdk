@@ -49,8 +49,7 @@ module OctridevVercel
       secret_last_four_chars: 'secretLastFourChars'
     }.freeze
     REQUIRED_FIELDS = %i[app_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :app_id, :app_name, :secret_last_four_chars
@@ -80,8 +79,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The App's ID.
@@ -174,8 +172,11 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[attack_mode_active_until prev_attack_mode_active_until].freeze
 
-    attr_reader :attack_mode_active_until, :attack_mode_enabled, :prev_attack_mode_active_until,
-                :prev_attack_mode_enabled, :project_id
+    attr_reader :attack_mode_active_until,
+                :attack_mode_enabled,
+                :prev_attack_mode_active_until,
+                :prev_attack_mode_enabled,
+                :project_id
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -234,8 +235,7 @@ module OctridevVercel
       avatar: 'avatar'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :avatar
@@ -266,8 +266,7 @@ module OctridevVercel
       refund_reason: 'refundReason'
     }.freeze
     REQUIRED_FIELDS = %i[amount invoice_id line_item_count refund_reason].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :amount, :invoice_id, :line_item_count, :refund_reason
@@ -330,8 +329,7 @@ module OctridevVercel
       subscription_id: 'subscriptionId'
     }.freeze
     REQUIRED_FIELDS = %i[subscription_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :subscription_id
@@ -360,8 +358,7 @@ module OctridevVercel
       subscription_id: 'subscriptionId'
     }.freeze
     REQUIRED_FIELDS = %i[payment_method_id subscription_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :payment_method_id, :subscription_id
@@ -391,8 +388,7 @@ module OctridevVercel
       payment_method_id: 'paymentMethodId'
     }.freeze
     REQUIRED_FIELDS = %i[payment_method_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :brand, :last4, :payment_method_id
@@ -453,8 +449,7 @@ module OctridevVercel
       plan_slug: 'planSlug'
     }.freeze
     REQUIRED_FIELDS = %i[plan_slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :subscription_id, :plan_slug
@@ -659,8 +654,7 @@ module OctridevVercel
       product_aliases: 'productAliases'
     }.freeze
     REQUIRED_FIELDS = %i[product_aliases].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :subscription_id, :product_aliases

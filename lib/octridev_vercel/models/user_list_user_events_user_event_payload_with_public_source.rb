@@ -46,8 +46,7 @@ module OctridevVercel
       expiration_production: 'expirationProduction'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :expiration, :expiration_canceled, :expiration_errored, :expiration_production
@@ -78,8 +77,7 @@ module OctridevVercel
       expiration_production: 'expirationProduction'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :expiration, :expiration_canceled, :expiration_errored, :expiration_production
@@ -145,8 +143,7 @@ module OctridevVercel
       skew_protection_boundary_at: 'skewProtectionBoundaryAt'
     }.freeze
     REQUIRED_FIELDS = %i[skew_protection_boundary_at].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :skew_protection_boundary_at
@@ -174,8 +171,7 @@ module OctridevVercel
       skew_protection_boundary_at: 'skewProtectionBoundaryAt'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :skew_protection_boundary_at
@@ -241,8 +237,7 @@ module OctridevVercel
       skew_protection_max_age: 'skewProtectionMaxAge'
     }.freeze
     REQUIRED_FIELDS = %i[skew_protection_max_age].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :skew_protection_max_age
@@ -270,8 +265,7 @@ module OctridevVercel
       skew_protection_max_age: 'skewProtectionMaxAge'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :skew_protection_max_age
@@ -337,8 +331,7 @@ module OctridevVercel
       skew_protection_allowed_domains: 'skewProtectionAllowedDomains'
     }.freeze
     REQUIRED_FIELDS = %i[skew_protection_allowed_domains].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :skew_protection_allowed_domains
@@ -366,8 +359,7 @@ module OctridevVercel
       skew_protection_allowed_domains: 'skewProtectionAllowedDomains'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :skew_protection_allowed_domains
@@ -450,7 +442,8 @@ module OctridevVercel
       april2026_security_incident_migration_applied_from cve55182_migration_applied_from
     ].freeze
 
-    attr_reader :april2026_security_incident_migration_applied_from, :cve55182_migration_applied_from,
+    attr_reader :april2026_security_incident_migration_applied_from,
+                :cve55182_migration_applied_from,
                 :deployment_type
 
     def initialize(**attributes)
@@ -493,7 +486,8 @@ module OctridevVercel
       april2026_security_incident_migration_applied_from cve55182_migration_applied_from
     ].freeze
 
-    attr_reader :april2026_security_incident_migration_applied_from, :cve55182_migration_applied_from,
+    attr_reader :april2026_security_incident_migration_applied_from,
+                :cve55182_migration_applied_from,
                 :deployment_type
 
     def initialize(**attributes)
@@ -522,8 +516,7 @@ module OctridevVercel
       sso_protection: 'ssoProtection'
     }.freeze
     REQUIRED_FIELDS = %i[old_sso_protection sso_protection].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[old_sso_protection sso_protection].freeze
 
     attr_reader :old_sso_protection, :project_id, :project_name, :sso_protection

@@ -8,6 +8,7 @@ module OctridevVercel
     module AccessGroups
       class ListAccessGroupProjectsResponse
         include ::Enumerable
+
         FIELDS = {
           pagination: 'pagination',
           projects: 'projects'
@@ -237,7 +238,7 @@ module OctridevVercel
         PROJECT_DEVELOPER = 'PROJECT_DEVELOPER'
         PROJECT_GUEST = 'PROJECT_GUEST'
         PROJECT_VIEWER = 'PROJECT_VIEWER'
-        VALUES = ['ADMIN', 'PROJECT_DEVELOPER', 'PROJECT_GUEST', 'PROJECT_VIEWER'].freeze
+        VALUES = %w[ADMIN PROJECT_DEVELOPER PROJECT_GUEST PROJECT_VIEWER].freeze
         def self.from_value(value)
           value
         end
@@ -265,7 +266,7 @@ module OctridevVercel
         PROJECT_DEVELOPER = 'PROJECT_DEVELOPER'
         PROJECT_GUEST = 'PROJECT_GUEST'
         PROJECT_VIEWER = 'PROJECT_VIEWER'
-        VALUES = ['ADMIN', 'PROJECT_DEVELOPER', 'PROJECT_GUEST', 'PROJECT_VIEWER'].freeze
+        VALUES = %w[ADMIN PROJECT_DEVELOPER PROJECT_GUEST PROJECT_VIEWER].freeze
         def self.from_value(value)
           value
         end
@@ -291,12 +292,12 @@ module OctridevVercel
         V0_CHATTER = 'V0Chatter'
         V0_VIEWER = 'V0Viewer'
         WORKFLOW_DECRYPTOR = 'WorkflowDecryptor'
-        VALUES = [
-          'AiGatewayBudgetManager', 'AiGatewayCredits', 'AiGatewaySettings',
-          'AiGatewayTranscriptsManager', 'AiGatewayTranscriptsViewer', 'AiGatewayUser',
-          'ConnectorManager', 'CreateProject', 'EnvVariableManager', 'EnvironmentManager',
-          'FullProductionDeployment', 'IntegrationManager', 'OrgAdmin', 'OrgViewer', 'UsageViewer',
-          'V0Builder', 'V0Chatter', 'V0Viewer', 'WorkflowDecryptor'
+        VALUES = %w[
+          AiGatewayBudgetManager AiGatewayCredits AiGatewaySettings
+          AiGatewayTranscriptsManager AiGatewayTranscriptsViewer AiGatewayUser
+          ConnectorManager CreateProject EnvVariableManager EnvironmentManager
+          FullProductionDeployment IntegrationManager OrgAdmin OrgViewer UsageViewer
+          V0Builder V0Chatter V0Viewer WorkflowDecryptor
         ].freeze
         def self.from_value(value)
           value
@@ -308,7 +309,7 @@ module OctridevVercel
         PROJECT_DEVELOPER = 'PROJECT_DEVELOPER'
         PROJECT_GUEST = 'PROJECT_GUEST'
         PROJECT_VIEWER = 'PROJECT_VIEWER'
-        VALUES = ['ADMIN', 'PROJECT_DEVELOPER', 'PROJECT_GUEST', 'PROJECT_VIEWER'].freeze
+        VALUES = %w[ADMIN PROJECT_DEVELOPER PROJECT_GUEST PROJECT_VIEWER].freeze
         def self.from_value(value)
           value
         end
@@ -332,9 +333,9 @@ module OctridevVercel
         SECURITY = 'SECURITY'
         VIEWER = 'VIEWER'
         VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-        VALUES = [
-          'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-          'VIEWER_FOR_PLUS'
+        VALUES = %w[
+          BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+          VIEWER_FOR_PLUS
         ].freeze
         def self.from_value(value)
           value
@@ -354,7 +355,7 @@ module OctridevVercel
         PROJECT_DEVELOPER = 'PROJECT_DEVELOPER'
         PROJECT_GUEST = 'PROJECT_GUEST'
         PROJECT_VIEWER = 'PROJECT_VIEWER'
-        VALUES = ['ADMIN', 'PROJECT_DEVELOPER', 'PROJECT_GUEST', 'PROJECT_VIEWER'].freeze
+        VALUES = %w[ADMIN PROJECT_DEVELOPER PROJECT_GUEST PROJECT_VIEWER].freeze
         def self.from_value(value)
           value
         end
@@ -372,7 +373,7 @@ module OctridevVercel
         ADMIN = 'ADMIN'
         PROJECT_VIEWER = 'PROJECT_VIEWER'
         PROJECT_DEVELOPER = 'PROJECT_DEVELOPER'
-        VALUES = ['ADMIN', 'PROJECT_VIEWER', 'PROJECT_DEVELOPER'].freeze
+        VALUES = %w[ADMIN PROJECT_VIEWER PROJECT_DEVELOPER].freeze
         def self.from_value(value)
           value
         end
@@ -382,7 +383,7 @@ module OctridevVercel
         ADMIN = 'ADMIN'
         PROJECT_VIEWER = 'PROJECT_VIEWER'
         PROJECT_DEVELOPER = 'PROJECT_DEVELOPER'
-        VALUES = ['ADMIN', 'PROJECT_VIEWER', 'PROJECT_DEVELOPER'].freeze
+        VALUES = %w[ADMIN PROJECT_VIEWER PROJECT_DEVELOPER].freeze
         def self.from_value(value)
           value
         end
@@ -392,7 +393,7 @@ module OctridevVercel
         ADMIN = 'ADMIN'
         PROJECT_VIEWER = 'PROJECT_VIEWER'
         PROJECT_DEVELOPER = 'PROJECT_DEVELOPER'
-        VALUES = ['ADMIN', 'PROJECT_VIEWER', 'PROJECT_DEVELOPER'].freeze
+        VALUES = %w[ADMIN PROJECT_VIEWER PROJECT_DEVELOPER].freeze
         def self.from_value(value)
           value
         end
@@ -402,7 +403,7 @@ module OctridevVercel
         ADMIN = 'ADMIN'
         PROJECT_VIEWER = 'PROJECT_VIEWER'
         PROJECT_DEVELOPER = 'PROJECT_DEVELOPER'
-        VALUES = ['ADMIN', 'PROJECT_VIEWER', 'PROJECT_DEVELOPER'].freeze
+        VALUES = %w[ADMIN PROJECT_VIEWER PROJECT_DEVELOPER].freeze
         def self.from_value(value)
           value
         end

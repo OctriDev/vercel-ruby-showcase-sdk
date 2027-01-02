@@ -73,9 +73,9 @@ module OctridevVercel
     COUNTRY = 'country'
     COMPANY_NAME = 'companyName'
     FAX = 'fax'
-    VALUES = [
-      'firstName', 'lastName', 'email', 'phone', 'address1', 'address2', 'city', 'state', 'zip',
-      'country', 'companyName', 'fax'
+    VALUES = %w[
+      firstName lastName email phone address1 address2 city state zip
+      country companyName fax
     ].freeze
     def self.from_value(value)
       value
@@ -102,7 +102,7 @@ module OctridevVercel
     FAILED = 'failed'
     REFUNDED = 'refunded'
     REFUND_FAILED = 'refund-failed'
-    VALUES = ['pending', 'completed', 'failed', 'refunded', 'refund-failed'].freeze
+    VALUES = %w[pending completed failed refunded refund-failed].freeze
     def self.from_value(value)
       value
     end
@@ -146,8 +146,7 @@ module OctridevVercel
       ends_at: 'endsAt'
     }.freeze
     REQUIRED_FIELDS = %i[tld_name ends_at].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :tld_name, :ends_at
@@ -244,8 +243,7 @@ module OctridevVercel
       actual_price: 'actualPrice'
     }.freeze
     REQUIRED_FIELDS = %i[expected_price].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :expected_price, :actual_price
@@ -342,8 +340,7 @@ module OctridevVercel
       domain_names: 'domainNames'
     }.freeze
     REQUIRED_FIELDS = %i[message domain_names].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :message, :domain_names
@@ -440,8 +437,7 @@ module OctridevVercel
       details: 'details'
     }.freeze
     REQUIRED_FIELDS = %i[code].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[details].freeze
 
     attr_reader :code, :details

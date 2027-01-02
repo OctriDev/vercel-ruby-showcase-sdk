@@ -32,8 +32,14 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :job_definition_id, :job_name, :job_run_attempt, :task_definition_id, :task_name,
-                    :task_run_attempt, :conclusion, :lines
+        attr_reader :job_definition_id,
+                    :job_name,
+                    :job_run_attempt,
+                    :task_definition_id,
+                    :task_name,
+                    :task_run_attempt,
+                    :conclusion,
+                    :lines
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -91,6 +97,7 @@ module OctridevVercel
 
       class SearchVercelCiLogsResponse
         include ::Enumerable
+
         FIELDS = {
           invocations: 'invocations',
           has_more: 'hasMore'
@@ -140,8 +147,7 @@ module OctridevVercel
           message: 'message'
         }.freeze
         REQUIRED_FIELDS = %i[level timestamp message].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :level, :timestamp, :message
@@ -166,6 +172,7 @@ module OctridevVercel
 
       class GetVercelCiJobRunLogsResponse
         include ::Enumerable
+
         FIELDS = {
           lines: 'lines'
         }.freeze
@@ -211,8 +218,7 @@ module OctridevVercel
           message: 'message'
         }.freeze
         REQUIRED_FIELDS = %i[level timestamp message].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :level, :timestamp, :message
@@ -237,6 +243,7 @@ module OctridevVercel
 
       class GetVercelCiTaskRunLogsResponse
         include ::Enumerable
+
         FIELDS = {
           lines: 'lines'
         }.freeze

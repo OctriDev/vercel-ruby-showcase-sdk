@@ -45,8 +45,7 @@ module OctridevVercel
           targets: 'targets'
         }.freeze
         REQUIRED_FIELDS = %i[targets].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :targets
@@ -74,8 +73,7 @@ module OctridevVercel
           targets: 'targets'
         }.freeze
         REQUIRED_FIELDS = %i[targets].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :targets
@@ -103,8 +101,7 @@ module OctridevVercel
           targets: 'targets'
         }.freeze
         REQUIRED_FIELDS = %i[targets].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :targets
@@ -132,8 +129,7 @@ module OctridevVercel
           targets: 'targets'
         }.freeze
         REQUIRED_FIELDS = %i[targets].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :targets
@@ -252,8 +248,7 @@ module OctridevVercel
           message: 'message'
         }.freeze
         REQUIRED_FIELDS = %i[code message].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :code, :message
@@ -321,8 +316,7 @@ module OctridevVercel
           use: 'use'
         }.freeze
         REQUIRED_FIELDS = %i[use].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :dest, :src, :use
@@ -354,8 +348,7 @@ module OctridevVercel
           username: 'username'
         }.freeze
         REQUIRED_FIELDS = %i[email uid username].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :email, :github_login, :gitlab_login, :uid, :username
@@ -395,12 +388,22 @@ module OctridevVercel
           sub: 'sub'
         }.freeze
         REQUIRED_FIELDS = %i[aud environment iss owner owner_id project project_id scope sub].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :aud, :custom_environment_id, :deployment_id, :environment, :iss, :mfe_group_ids,
-                    :owner, :owner_id, :plan, :project, :project_id, :scope, :sub
+        attr_reader :aud,
+                    :custom_environment_id,
+                    :deployment_id,
+                    :environment,
+                    :iss,
+                    :mfe_group_ids,
+                    :owner,
+                    :owner_id,
+                    :plan,
+                    :project,
+                    :project_id,
+                    :scope,
+                    :sub
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -519,12 +522,39 @@ module OctridevVercel
           alias_assigned alias_error alias_final creator monorepo_manager target team_id
         ].freeze
 
-        attr_reader :alias_, :alias_assigned, :alias_error, :alias_final, :automatic_aliases,
-                    :branch_matcher, :building_at, :builds, :checks_conclusion, :checks_state,
-                    :connect_builds_enabled, :connect_configuration_id, :created_at, :created_in,
-                    :creator, :deleted_at, :deployment_hostname, :forced, :id, :meta,
-                    :monorepo_manager, :name, :oidc_token_claims, :plan, :private, :ready_at,
-                    :ready_state, :ready_substate, :requested_at, :target, :team_id, :type, :url,
+        attr_reader :alias_,
+                    :alias_assigned,
+                    :alias_error,
+                    :alias_final,
+                    :automatic_aliases,
+                    :branch_matcher,
+                    :building_at,
+                    :builds,
+                    :checks_conclusion,
+                    :checks_state,
+                    :connect_builds_enabled,
+                    :connect_configuration_id,
+                    :created_at,
+                    :created_in,
+                    :creator,
+                    :deleted_at,
+                    :deployment_hostname,
+                    :forced,
+                    :id,
+                    :meta,
+                    :monorepo_manager,
+                    :name,
+                    :oidc_token_claims,
+                    :plan,
+                    :private,
+                    :ready_at,
+                    :ready_state,
+                    :ready_substate,
+                    :requested_at,
+                    :target,
+                    :team_id,
+                    :type,
+                    :url,
                     :with_cache
         # @return
         #   [GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItemPreviewCommentsEnabled]

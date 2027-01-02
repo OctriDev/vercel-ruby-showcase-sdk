@@ -55,7 +55,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :integration_configuration_id, :integration_id, :integration_product_id, :store_id,
+    attr_reader :integration_configuration_id,
+                :integration_id,
+                :integration_product_id,
+                :store_id,
                 :type
 
     def initialize(**attributes)
@@ -132,6 +135,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -388,8 +392,7 @@ module OctridevVercel
       status: 'status'
     }.freeze
     REQUIRED_FIELDS = %i[src status].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :expiry, :src, :status
@@ -417,8 +420,7 @@ module OctridevVercel
       eq: 'eq'
     }.freeze
     REQUIRED_FIELDS = %i[eq].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq
@@ -486,8 +488,7 @@ module OctridevVercel
       eq: 'eq'
     }.freeze
     REQUIRED_FIELDS = %i[eq].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :eq
@@ -674,8 +675,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id name ref url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref, :url
@@ -726,8 +726,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :deploy_hooks, :git_credential_id, :org, :production_branch, :repo,
-                :repo_id, :sourceless, :type, :updated_at
+    attr_reader :created_at,
+                :deploy_hooks,
+                :git_credential_id,
+                :org,
+                :production_branch,
+                :repo,
+                :repo_id,
+                :sourceless,
+                :type,
+                :updated_at
     # @return [Float] A new field, should be included in all new project links, is
     #   being added just in time when a deployment is created. This is needed for
     #   Protected Git scopes.

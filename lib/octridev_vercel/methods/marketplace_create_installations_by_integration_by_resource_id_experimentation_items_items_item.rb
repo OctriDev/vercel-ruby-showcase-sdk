@@ -26,7 +26,14 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :id, :slug, :origin, :category, :name, :description, :is_archived, :created_at,
+        attr_reader :id,
+                    :slug,
+                    :origin,
+                    :category,
+                    :name,
+                    :description,
+                    :is_archived,
+                    :created_at,
                     :updated_at
 
         def initialize(**attributes)
@@ -100,7 +107,13 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :slug, :origin, :name, :category, :description, :is_archived, :created_at,
+        attr_reader :slug,
+                    :origin,
+                    :name,
+                    :category,
+                    :description,
+                    :is_archived,
+                    :created_at,
                     :updated_at
 
         def initialize(**attributes)
@@ -202,8 +215,7 @@ module OctridevVercel
           data: 'data'
         }.freeze
         REQUIRED_FIELDS = %i[data].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :data
@@ -267,7 +279,7 @@ module OctridevVercel
       module HeadInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose
         EXPERIMENTATION = 'experimentation'
         FLAGS = 'flags'
-        VALUES = ['experimentation', 'flags'].freeze
+        VALUES = %w[experimentation flags].freeze
         def self.from_value(value)
           value
         end
@@ -281,8 +293,8 @@ module OctridevVercel
         RESUMED = 'resumed'
         UNINSTALLED = 'uninstalled'
         ERROR = 'error'
-        VALUES = [
-          'ready', 'pending', 'onboarding', 'suspended', 'resumed', 'uninstalled', 'error'
+        VALUES = %w[
+          ready pending onboarding suspended resumed uninstalled error
         ].freeze
         def self.from_value(value)
           value
@@ -306,8 +318,8 @@ module OctridevVercel
         RESUMED = 'resumed'
         SUSPENDED = 'suspended'
         UNINSTALLED = 'uninstalled'
-        VALUES = [
-          'error', 'onboarding', 'pending', 'ready', 'resumed', 'suspended', 'uninstalled'
+        VALUES = %w[
+          error onboarding pending ready resumed suspended uninstalled
         ].freeze
         def self.from_value(value)
           value
@@ -318,7 +330,7 @@ module OctridevVercel
         DEVELOPMENT = 'development'
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['development', 'preview', 'production'].freeze
+        VALUES = %w[development preview production].freeze
         def self.from_value(value)
           value
         end
@@ -328,7 +340,7 @@ module OctridevVercel
         OWNED = 'owned'
         LINKED = 'linked'
         SANDBOX = 'sandbox'
-        VALUES = ['owned', 'linked', 'sandbox'].freeze
+        VALUES = %w[owned linked sandbox].freeze
         def self.from_value(value)
           value
         end
@@ -337,7 +349,7 @@ module OctridevVercel
       module UpdateResourceBillingPlanType
         PREPAYMENT = 'prepayment'
         SUBSCRIPTION = 'subscription'
-        VALUES = ['prepayment', 'subscription'].freeze
+        VALUES = %w[prepayment subscription].freeze
         def self.from_value(value)
           value
         end
@@ -346,7 +358,7 @@ module OctridevVercel
       module CreateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsItemsItemCategory
         EXPERIMENT = 'experiment'
         FLAG = 'flag'
-        VALUES = ['experiment', 'flag'].freeze
+        VALUES = %w[experiment flag].freeze
         def self.from_value(value)
           value
         end
@@ -356,7 +368,7 @@ module OctridevVercel
         INFO = 'info'
         WARN = 'warn'
         ERROR = 'error'
-        VALUES = ['info', 'warn', 'error'].freeze
+        VALUES = %w[info warn error].freeze
         def self.from_value(value)
           value
         end
@@ -379,8 +391,8 @@ module OctridevVercel
         RESUMED = 'resumed'
         UNINSTALLED = 'uninstalled'
         ERROR = 'error'
-        VALUES = [
-          'ready', 'pending', 'onboarding', 'suspended', 'resumed', 'uninstalled', 'error'
+        VALUES = %w[
+          ready pending onboarding suspended resumed uninstalled error
         ].freeze
         def self.from_value(value)
           value
@@ -391,7 +403,7 @@ module OctridevVercel
         DEVELOPMENT = 'development'
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['development', 'preview', 'production'].freeze
+        VALUES = %w[development preview production].freeze
         def self.from_value(value)
           value
         end
@@ -400,7 +412,7 @@ module OctridevVercel
       module ReplaceInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose
         EXPERIMENTATION = 'experimentation'
         FLAGS = 'flags'
-        VALUES = ['experimentation', 'flags'].freeze
+        VALUES = %w[experimentation flags].freeze
         def self.from_value(value)
           value
         end
@@ -440,8 +452,8 @@ module OctridevVercel
         RESUMED = 'resumed'
         SUSPENDED = 'suspended'
         UNINSTALLED = 'uninstalled'
-        VALUES = [
-          'error', 'onboarding', 'pending', 'ready', 'resumed', 'suspended', 'uninstalled'
+        VALUES = %w[
+          error onboarding pending ready resumed suspended uninstalled
         ].freeze
         def self.from_value(value)
           value
@@ -451,7 +463,7 @@ module OctridevVercel
       module GetMemberResponseRole
         ADMIN = 'ADMIN'
         USER = 'USER'
-        VALUES = ['ADMIN', 'USER'].freeze
+        VALUES = %w[ADMIN USER].freeze
         def self.from_value(value)
           value
         end
@@ -469,7 +481,7 @@ module OctridevVercel
       module UpdateInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationItemsByItemIdCategory
         EXPERIMENT = 'experiment'
         FLAG = 'flag'
-        VALUES = ['experiment', 'flag'].freeze
+        VALUES = %w[experiment flag].freeze
         def self.from_value(value)
           value
         end
@@ -479,7 +491,7 @@ module OctridevVercel
         TOTAL = 'total'
         INTERVAL = 'interval'
         RATE = 'rate'
-        VALUES = ['total', 'interval', 'rate'].freeze
+        VALUES = %w[total interval rate].freeze
         def self.from_value(value)
           value
         end
@@ -493,8 +505,8 @@ module OctridevVercel
         RESUMED = 'resumed'
         UNINSTALLED = 'uninstalled'
         ERROR = 'error'
-        VALUES = [
-          'ready', 'pending', 'onboarding', 'suspended', 'resumed', 'uninstalled', 'error'
+        VALUES = %w[
+          ready pending onboarding suspended resumed uninstalled error
         ].freeze
         def self.from_value(value)
           value
@@ -505,7 +517,7 @@ module OctridevVercel
         ERROR = 'error'
         INFO = 'info'
         WARN = 'warn'
-        VALUES = ['error', 'info', 'warn'].freeze
+        VALUES = %w[error info warn].freeze
         def self.from_value(value)
           value
         end
@@ -542,7 +554,7 @@ module OctridevVercel
         OWNED = 'owned'
         LINKED = 'linked'
         SANDBOX = 'sandbox'
-        VALUES = ['owned', 'linked', 'sandbox'].freeze
+        VALUES = %w[owned linked sandbox].freeze
         def self.from_value(value)
           value
         end

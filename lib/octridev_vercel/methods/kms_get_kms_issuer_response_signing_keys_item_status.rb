@@ -10,7 +10,7 @@ module OctridevVercel
         ACTIVE = 'active'
         PENDING = 'pending'
         REVOKING = 'revoking'
-        VALUES = ['active', 'pending', 'revoking'].freeze
+        VALUES = %w[active pending revoking].freeze
         def self.from_value(value)
           value
         end
@@ -26,8 +26,8 @@ module OctridevVercel
         RS256 = 'RS256'
         RS384 = 'RS384'
         RS512 = 'RS512'
-        VALUES = [
-          'ES256', 'ES384', 'ES512', 'PS256', 'PS384', 'PS512', 'RS256', 'RS384', 'RS512'
+        VALUES = %w[
+          ES256 ES384 ES512 PS256 PS384 PS512 RS256 RS384 RS512
         ].freeze
         def self.from_value(value)
           value
@@ -38,7 +38,7 @@ module OctridevVercel
         ACTIVE = 'active'
         PENDING = 'pending'
         REVOKING = 'revoking'
-        VALUES = ['active', 'pending', 'revoking'].freeze
+        VALUES = %w[active pending revoking].freeze
         def self.from_value(value)
           value
         end
@@ -47,7 +47,7 @@ module OctridevVercel
       module CreateKmsIssuerResponseOrigin
         EXTERNAL = 'external'
         VERCEL = 'vercel'
-        VALUES = ['external', 'vercel'].freeze
+        VALUES = %w[external vercel].freeze
         def self.from_value(value)
           value
         end
@@ -63,8 +63,8 @@ module OctridevVercel
         RS256 = 'RS256'
         RS384 = 'RS384'
         RS512 = 'RS512'
-        VALUES = [
-          'ES256', 'ES384', 'ES512', 'PS256', 'PS384', 'PS512', 'RS256', 'RS384', 'RS512'
+        VALUES = %w[
+          ES256 ES384 ES512 PS256 PS384 PS512 RS256 RS384 RS512
         ].freeze
         def self.from_value(value)
           value
@@ -74,7 +74,7 @@ module OctridevVercel
       module ListKmsIssuersResponseIssuersItemOrigin
         EXTERNAL = 'external'
         VERCEL = 'vercel'
-        VALUES = ['external', 'vercel'].freeze
+        VALUES = %w[external vercel].freeze
         def self.from_value(value)
           value
         end
@@ -84,7 +84,7 @@ module OctridevVercel
         ACTIVE = 'active'
         PENDING = 'pending'
         REVOKING = 'revoking'
-        VALUES = ['active', 'pending', 'revoking'].freeze
+        VALUES = %w[active pending revoking].freeze
         def self.from_value(value)
           value
         end
@@ -93,7 +93,7 @@ module OctridevVercel
       module GetKmsIssuerResponseOrigin
         EXTERNAL = 'external'
         VERCEL = 'vercel'
-        VALUES = ['external', 'vercel'].freeze
+        VALUES = %w[external vercel].freeze
         def self.from_value(value)
           value
         end
@@ -103,7 +103,7 @@ module OctridevVercel
         ACTIVE = 'active'
         PENDING = 'pending'
         REVOKING = 'revoking'
-        VALUES = ['active', 'pending', 'revoking'].freeze
+        VALUES = %w[active pending revoking].freeze
         def self.from_value(value)
           value
         end
@@ -119,8 +119,8 @@ module OctridevVercel
         ES256 = 'ES256'
         ES384 = 'ES384'
         ES512 = 'ES512'
-        VALUES = [
-          'RS256', 'RS384', 'RS512', 'PS256', 'PS384', 'PS512', 'ES256', 'ES384', 'ES512'
+        VALUES = %w[
+          RS256 RS384 RS512 PS256 PS384 PS512 ES256 ES384 ES512
         ].freeze
         def self.from_value(value)
           value
@@ -131,7 +131,7 @@ module OctridevVercel
         ACTIVE = 'active'
         PENDING = 'pending'
         REVOKING = 'revoking'
-        VALUES = ['active', 'pending', 'revoking'].freeze
+        VALUES = %w[active pending revoking].freeze
         def self.from_value(value)
           value
         end

@@ -9,7 +9,7 @@ module OctridevVercel
       module ImportResourceBillingPlanType
         PREPAYMENT = 'prepayment'
         SUBSCRIPTION = 'subscription'
-        VALUES = ['prepayment', 'subscription'].freeze
+        VALUES = %w[prepayment subscription].freeze
         def self.from_value(value)
           value
         end
@@ -18,7 +18,7 @@ module OctridevVercel
       module UpdateInstallationBillingPlanType
         PREPAYMENT = 'prepayment'
         SUBSCRIPTION = 'subscription'
-        VALUES = ['prepayment', 'subscription'].freeze
+        VALUES = %w[prepayment subscription].freeze
         def self.from_value(value)
           value
         end
@@ -34,9 +34,9 @@ module OctridevVercel
         REFUND_REQUESTED = 'refund_requested'
         REFUNDED = 'refunded'
         SCHEDULED = 'scheduled'
-        VALUES = [
-          'draft', 'invoiced', 'notpaid', 'overdue', 'paid', 'pending', 'refund_requested',
-          'refunded', 'scheduled'
+        VALUES = %w[
+          draft invoiced notpaid overdue paid pending refund_requested
+          refunded scheduled
         ].freeze
         def self.from_value(value)
           value
@@ -64,7 +64,7 @@ module OctridevVercel
         ERROR = 'error'
         INFO = 'info'
         WARN = 'warn'
-        VALUES = ['error', 'info', 'warn'].freeze
+        VALUES = %w[error info warn].freeze
         def self.from_value(value)
           value
         end
@@ -74,7 +74,7 @@ module OctridevVercel
         PAID = 'paid'
         NOTPAID = 'notpaid'
         OVERDUE = 'overdue'
-        VALUES = ['paid', 'notpaid', 'overdue'].freeze
+        VALUES = %w[paid notpaid overdue].freeze
         def self.from_value(value)
           value
         end
@@ -83,7 +83,7 @@ module OctridevVercel
       module GetInstallationsByIntegrationConfigurationIdResourcesByResourceIdExperimentationGlobalConfigResponsePurpose
         EXPERIMENTATION = 'experimentation'
         FLAGS = 'flags'
-        VALUES = ['experimentation', 'flags'].freeze
+        VALUES = %w[experimentation flags].freeze
         def self.from_value(value)
           value
         end

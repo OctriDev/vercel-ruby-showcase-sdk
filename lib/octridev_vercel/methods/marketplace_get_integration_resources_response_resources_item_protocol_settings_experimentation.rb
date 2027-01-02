@@ -25,8 +25,11 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :edge_config_id, :edge_config_syncing_enabled, :edge_config_token_id,
-                    :global_config_id, :global_config_syncing_enabled
+        attr_reader :edge_config_id,
+                    :edge_config_syncing_enabled,
+                    :edge_config_token_id,
+                    :global_config_id,
+                    :global_config_syncing_enabled
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -154,6 +157,7 @@ module OctridevVercel
 
       class GetIntegrationResourcesResponse
         include ::Enumerable
+
         FIELDS = {
           resources: 'resources'
         }.freeze
@@ -198,8 +202,7 @@ module OctridevVercel
           role: 'role'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :environment, :role
@@ -403,8 +406,7 @@ module OctridevVercel
           global_config_id: 'globalConfigId'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :edge_config_id, :global_config_id
@@ -546,8 +548,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[label].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label, :value

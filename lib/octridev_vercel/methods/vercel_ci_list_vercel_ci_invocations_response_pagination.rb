@@ -11,8 +11,7 @@ module OctridevVercel
           next_cursor: 'nextCursor'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :next_cursor
@@ -37,6 +36,7 @@ module OctridevVercel
 
       class ListVercelCiInvocationsResponse
         include ::Enumerable
+
         FIELDS = {
           invocations: 'invocations',
           repositories: 'repositories',
@@ -86,8 +86,7 @@ module OctridevVercel
           count: 'count'
         }.freeze
         REQUIRED_FIELDS = %i[name count].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :name, :count
@@ -112,6 +111,7 @@ module OctridevVercel
 
       class ListVercelCiBranchesResponse
         include ::Enumerable
+
         FIELDS = {
           branches: 'branches'
         }.freeze
@@ -156,8 +156,7 @@ module OctridevVercel
           repo: 'repo'
         }.freeze
         REQUIRED_FIELDS = %i[owner repo].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :owner, :repo
@@ -281,8 +280,7 @@ module OctridevVercel
           config_path: 'configPath'
         }.freeze
         REQUIRED_FIELDS = %i[name config_path].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :name, :config_path
@@ -345,8 +343,7 @@ module OctridevVercel
           changed_task_names: 'changedTaskNames'
         }.freeze
         REQUIRED_FIELDS = %i[url changed_task_names].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :url, :changed_task_names
@@ -376,8 +373,7 @@ module OctridevVercel
           recommendation_reasons: 'recommendationReasons'
         }.freeze
         REQUIRED_FIELDS = %i[name config_path recommendation_reasons].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :name, :config_path, :recommendation_reasons
@@ -405,8 +401,7 @@ module OctridevVercel
           next_cursor: 'nextCursor'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :next_cursor
@@ -431,6 +426,7 @@ module OctridevVercel
 
       class ListVercelCiTaskAnalysisTasksResponse
         include ::Enumerable
+
         FIELDS = {
           tasks: 'tasks',
           pagination: 'pagination'
@@ -478,8 +474,7 @@ module OctridevVercel
           reason: 'reason'
         }.freeze
         REQUIRED_FIELDS = %i[reason].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :reason
@@ -507,8 +502,7 @@ module OctridevVercel
           started_at: 'startedAt'
         }.freeze
         REQUIRED_FIELDS = %i[started_at].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :started_at
@@ -536,8 +530,7 @@ module OctridevVercel
           reason: 'reason'
         }.freeze
         REQUIRED_FIELDS = %i[reason].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :reason

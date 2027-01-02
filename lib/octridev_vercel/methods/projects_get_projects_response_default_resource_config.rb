@@ -65,11 +65,20 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :build_machine_elastic_last_updated, :build_machine_elastic_reason,
-                    :build_machine_elastic_transition, :build_machine_selection, :build_machine_type,
-                    :build_queue, :elastic_concurrency_enabled, :enable_functions_beta, :fluid,
-                    :function_default_memory_type, :function_default_regions,
-                    :function_default_timeout, :function_zero_config_failover, :is_nsnb_disabled
+        attr_reader :build_machine_elastic_last_updated,
+                    :build_machine_elastic_reason,
+                    :build_machine_elastic_transition,
+                    :build_machine_selection,
+                    :build_machine_type,
+                    :build_queue,
+                    :elastic_concurrency_enabled,
+                    :enable_functions_beta,
+                    :fluid,
+                    :function_default_memory_type,
+                    :function_default_regions,
+                    :function_default_timeout,
+                    :function_zero_config_failover,
+                    :is_nsnb_disabled
         # @return [GetProjectsResponseDefaultResourceConfigElasticBuildMachine]
         #   Server-owned Elastic assignment; responses may fall back to the legacy
         #   label. Not accepted as input. Memory is measured in MiB.
@@ -105,8 +114,7 @@ module OctridevVercel
           expiration_days_production: 'expirationDaysProduction'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Float] Minimum number of production deployments to keep for this
@@ -401,9 +409,23 @@ module OctridevVercel
           internal_content_hint updated_by
         ].freeze
 
-        attr_reader :comment, :configuration_id, :content_hint, :created_at, :created_by,
-                    :custom_environment_ids, :decrypted, :edge_config_id, :edge_config_token_id,
-                    :git_branch, :id, :key, :target, :type, :updated_at, :updated_by, :value,
+        attr_reader :comment,
+                    :configuration_id,
+                    :content_hint,
+                    :created_at,
+                    :created_by,
+                    :custom_environment_ids,
+                    :decrypted,
+                    :edge_config_id,
+                    :edge_config_token_id,
+                    :git_branch,
+                    :id,
+                    :key,
+                    :target,
+                    :type,
+                    :updated_at,
+                    :updated_by,
+                    :value,
                     :vsm_value
         # @return [GetProjectsResponseEnvItemInternalContentHint] Similar to
         #   `contentHints`, but should not be exposed to the user.

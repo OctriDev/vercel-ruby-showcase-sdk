@@ -34,8 +34,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :deploy_hooks, :git_credential_id, :org, :production_branch, :repo,
-                :repo_id, :sourceless, :type, :updated_at
+    attr_reader :created_at,
+                :deploy_hooks,
+                :git_credential_id,
+                :org,
+                :production_branch,
+                :repo,
+                :repo_id,
+                :sourceless,
+                :type,
+                :updated_at
     # @return [Float] A new field, should be included in all new project links, is
     #   being added just in time when a deployment is created. This is needed for
     #   Protected Git scopes.
@@ -68,8 +76,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id name ref url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref, :url
@@ -122,8 +129,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :deploy_hooks, :git_credential_id, :org, :production_branch, :repo,
-                :repo_id, :sourceless, :type, :updated_at
+    attr_reader :created_at,
+                :deploy_hooks,
+                :git_credential_id,
+                :org,
+                :production_branch,
+                :repo,
+                :repo_id,
+                :sourceless,
+                :type,
+                :updated_at
     # @return [Float] A new field, should be included in all new project links, is
     #   being added just in time when a deployment is created. This is needed for
     #   Protected Git scopes.
@@ -156,8 +171,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id name ref url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref, :url
@@ -211,8 +225,17 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :deploy_hooks, :git_credential_id, :host, :org, :production_branch, :repo,
-                :repo_id, :sourceless, :type, :updated_at
+    attr_reader :created_at,
+                :deploy_hooks,
+                :git_credential_id,
+                :host,
+                :org,
+                :production_branch,
+                :repo,
+                :repo_id,
+                :sourceless,
+                :type,
+                :updated_at
     # @return [Float] A new field, should be included in all new project links, is
     #   being added just in time when a deployment is created. This is needed for
     #   Protected Git scopes.
@@ -245,8 +268,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id name ref url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref, :url
@@ -304,9 +326,18 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :deploy_hooks, :git_credential_id, :production_branch, :project_id,
-                :project_name, :project_namespace, :project_name_with_namespace, :project_url,
-                :sourceless, :type, :updated_at
+    attr_reader :created_at,
+                :deploy_hooks,
+                :git_credential_id,
+                :production_branch,
+                :project_id,
+                :project_name,
+                :project_namespace,
+                :project_name_with_namespace,
+                :project_url,
+                :sourceless,
+                :type,
+                :updated_at
     # @return [Float] A new field, should be included in all new project links, is
     #   being added just in time when a deployment is created. This is needed for
     #   Protected Git scopes. This is the id of the top level group that a namespace
@@ -340,8 +371,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id name ref url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref, :url
@@ -397,8 +427,18 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :deploy_hooks, :git_credential_id, :name, :owner, :production_branch,
-                :slug, :sourceless, :type, :updated_at, :uuid, :workspace_uuid
+    attr_reader :created_at,
+                :deploy_hooks,
+                :git_credential_id,
+                :name,
+                :owner,
+                :production_branch,
+                :slug,
+                :sourceless,
+                :type,
+                :updated_at,
+                :uuid,
+                :workspace_uuid
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -427,8 +467,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id name ref url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref, :url
@@ -482,8 +521,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :deploy_hooks, :git_credential_id, :org, :production_branch, :repo,
-                :repo_id, :sourceless, :type, :updated_at
+    attr_reader :created_at,
+                :deploy_hooks,
+                :git_credential_id,
+                :org,
+                :production_branch,
+                :repo,
+                :repo_id,
+                :sourceless,
+                :type,
+                :updated_at
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -512,8 +559,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id name ref url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref, :url
@@ -567,8 +613,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :deploy_hooks, :git_credential_id, :org, :production_branch, :repo,
-                :repo_id, :sourceless, :type, :updated_at
+    attr_reader :created_at,
+                :deploy_hooks,
+                :git_credential_id,
+                :org,
+                :production_branch,
+                :repo,
+                :repo_id,
+                :sourceless,
+                :type,
+                :updated_at
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -597,8 +651,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id name ref url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :id, :name, :ref, :url
@@ -653,8 +706,14 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :deploy_hooks, :git_credential_id, :production_branch, :repo, :sourceless,
-                :type, :updated_at
+    attr_reader :created_at,
+                :deploy_hooks,
+                :git_credential_id,
+                :production_branch,
+                :repo,
+                :sourceless,
+                :type,
+                :updated_at
     # @return [String] Owner (namespace) slug, e.g. `acme`.
     attr_reader :owner
     # @return [String] Origin namespace id (`ns_…`) of the owner.
@@ -694,6 +753,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 

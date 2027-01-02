@@ -98,8 +98,20 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[geolocation].freeze
 
-    attr_reader :env, :factors, :geolocation, :os, :sso_type, :user_agent, :username, :via_apple,
-                :via_bitbucket, :via_github, :via_gitlab, :via_google, :via_otp, :via_passkey,
+    attr_reader :env,
+                :factors,
+                :geolocation,
+                :os,
+                :sso_type,
+                :user_agent,
+                :username,
+                :via_apple,
+                :via_bitbucket,
+                :via_github,
+                :via_gitlab,
+                :via_google,
+                :via_otp,
+                :via_passkey,
                 :via_saml_sso
 
     def initialize(**attributes)
@@ -132,11 +144,14 @@ module OctridevVercel
     REQUIRED_FIELDS = %i[
       bitbucket_email bitbucket_login bitbucket_name email zeit_account zeit_account_type
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :bitbucket_email, :bitbucket_login, :bitbucket_name, :email, :zeit_account,
+    attr_reader :bitbucket_email,
+                :bitbucket_login,
+                :bitbucket_name,
+                :email,
+                :zeit_account,
                 :zeit_account_type
 
     def initialize(**attributes)
@@ -165,8 +180,7 @@ module OctridevVercel
       zeit_account_type: 'zeitAccountType'
     }.freeze
     REQUIRED_FIELDS = %i[email github_login zeit_account zeit_account_type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email, :github_login, :zeit_account, :zeit_account_type
@@ -201,8 +215,7 @@ module OctridevVercel
     REQUIRED_FIELDS = %i[
       email gitlab_email gitlab_login gitlab_name zeit_account zeit_account_type
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email, :gitlab_email, :gitlab_login, :gitlab_name, :zeit_account, :zeit_account_type
@@ -231,8 +244,7 @@ module OctridevVercel
       spend_limit_in_dollars: 'spendLimitInDollars'
     }.freeze
     REQUIRED_FIELDS = %i[sample_rate_percent spend_limit_in_dollars].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[sample_rate_percent spend_limit_in_dollars].freeze
 
     attr_reader :sample_rate_percent, :spend_limit_in_dollars
@@ -272,7 +284,11 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[sample_rate_percent spend_limit_in_dollars].freeze
 
-    attr_reader :analytics_id, :previous, :project_id, :project_name, :sample_rate_percent,
+    attr_reader :analytics_id,
+                :previous,
+                :project_id,
+                :project_name,
+                :sample_rate_percent,
                 :spend_limit_in_dollars
 
     def initialize(**attributes)

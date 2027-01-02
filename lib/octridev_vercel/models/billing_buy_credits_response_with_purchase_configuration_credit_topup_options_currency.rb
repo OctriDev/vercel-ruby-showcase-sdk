@@ -10,9 +10,9 @@ module OctridevVercel
     COPPER_TEST_UNITS = 'copper_test_units'
     V0_USER_CREDITS = 'v0_user_credits'
     VERCEL_AGENT_CREDITS = 'vercel_agent_credits'
-    VALUES = [
-      'ai_credits', 'ai_gateway_credits', 'copper_test_units', 'v0_user_credits',
-      'vercel_agent_credits'
+    VALUES = %w[
+      ai_credits ai_gateway_credits copper_test_units v0_user_credits
+      vercel_agent_credits
     ].freeze
     def self.from_value(value)
       value
@@ -37,7 +37,7 @@ module OctridevVercel
     PURCHASE = 'purchase'
     RENEWAL = 'renewal'
     TRANSFER = 'transfer'
-    VALUES = ['purchase', 'renewal', 'transfer'].freeze
+    VALUES = %w[purchase renewal transfer].freeze
     def self.from_value(value)
       value
     end
@@ -69,7 +69,7 @@ module OctridevVercel
   module BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDatePreset
     END_OF_SUBSCRIPTION_TERM = 'end_of_subscription_term'
     IMMEDIATE = 'immediate'
-    VALUES = ['end_of_subscription_term', 'immediate'].freeze
+    VALUES = %w[end_of_subscription_term immediate].freeze
     def self.from_value(value)
       value
     end
@@ -166,7 +166,7 @@ module OctridevVercel
   module BuyCreditsResponseWithPurchaseIntentPurchaseIntentCurrency
     MIU = 'miu'
     USD = 'usd'
-    VALUES = ['miu', 'usd'].freeze
+    VALUES = %w[miu usd].freeze
     def self.from_value(value)
       value
     end
@@ -190,10 +190,10 @@ module OctridevVercel
     STRIPE_INVOICE_ELEMENTS = 'stripe_invoice_elements'
     STRIPE_INVOICE_IMMEDIATE = 'stripe_invoice_immediate'
     TACKLE_AWS_MARKETPLACE = 'tackle_aws_marketplace'
-    VALUES = [
-      'apple_in_app_purchase', 'orb_ledger', 'stripe_elements', 'stripe_hosted',
-      'stripe_invoice_deferred', 'stripe_invoice_elements', 'stripe_invoice_immediate',
-      'tackle_aws_marketplace'
+    VALUES = %w[
+      apple_in_app_purchase orb_ledger stripe_elements stripe_hosted
+      stripe_invoice_deferred stripe_invoice_elements stripe_invoice_immediate
+      tackle_aws_marketplace
     ].freeze
     def self.from_value(value)
       value
@@ -204,7 +204,7 @@ module OctridevVercel
     FAILED = 'failed'
     PENDING = 'pending'
     SUCCEEDED = 'succeeded'
-    VALUES = ['failed', 'pending', 'succeeded'].freeze
+    VALUES = %w[failed pending succeeded].freeze
     def self.from_value(value)
       value
     end
@@ -213,7 +213,7 @@ module OctridevVercel
   module BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputEffectiveBehavior
     END_OF_TERM = 'end_of_term'
     IMMEDIATE = 'immediate'
-    VALUES = ['end_of_term', 'immediate'].freeze
+    VALUES = %w[end_of_term immediate].freeze
     def self.from_value(value)
       value
     end
@@ -222,7 +222,7 @@ module OctridevVercel
   module BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOutputPricingSource
     COPPER = 'copper'
     ORB = 'orb'
-    VALUES = ['copper', 'orb'].freeze
+    VALUES = %w[copper orb].freeze
     def self.from_value(value)
       value
     end
@@ -245,7 +245,7 @@ module OctridevVercel
   module BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputEffectiveBehavior
     END_OF_TERM = 'end_of_term'
     IMMEDIATE = 'immediate'
-    VALUES = ['end_of_term', 'immediate'].freeze
+    VALUES = %w[end_of_term immediate].freeze
     def self.from_value(value)
       value
     end
@@ -254,7 +254,7 @@ module OctridevVercel
   module BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputPricingSource
     COPPER = 'copper'
     ORB = 'orb'
-    VALUES = ['copper', 'orb'].freeze
+    VALUES = %w[copper orb].freeze
     def self.from_value(value)
       value
     end
@@ -277,7 +277,7 @@ module OctridevVercel
   module BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputEffectiveBehavior
     END_OF_TERM = 'end_of_term'
     IMMEDIATE = 'immediate'
-    VALUES = ['end_of_term', 'immediate'].freeze
+    VALUES = %w[end_of_term immediate].freeze
     def self.from_value(value)
       value
     end
@@ -286,7 +286,7 @@ module OctridevVercel
   module BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutputPricingSource
     COPPER = 'copper'
     ORB = 'orb'
-    VALUES = ['copper', 'orb'].freeze
+    VALUES = %w[copper orb].freeze
     def self.from_value(value)
       value
     end
@@ -309,7 +309,7 @@ module OctridevVercel
   module BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOutputEffectiveBehavior
     END_OF_TERM = 'end_of_term'
     IMMEDIATE = 'immediate'
-    VALUES = ['end_of_term', 'immediate'].freeze
+    VALUES = %w[end_of_term immediate].freeze
     def self.from_value(value)
       value
     end
@@ -318,7 +318,7 @@ module OctridevVercel
   module BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityOutputPricingSource
     COPPER = 'copper'
     ORB = 'orb'
-    VALUES = ['copper', 'orb'].freeze
+    VALUES = %w[copper orb].freeze
     def self.from_value(value)
       value
     end
@@ -359,7 +359,7 @@ module OctridevVercel
     FAILED = 'failed'
     PENDING = 'pending'
     RUNNING = 'running'
-    VALUES = ['canceled', 'failed', 'pending', 'running'].freeze
+    VALUES = %w[canceled failed pending running].freeze
     def self.from_value(value)
       value
     end
@@ -385,7 +385,7 @@ module OctridevVercel
     FAILED = 'failed'
     PENDING = 'pending'
     SUCCEEDED = 'succeeded'
-    VALUES = ['failed', 'pending', 'succeeded'].freeze
+    VALUES = %w[failed pending succeeded].freeze
     def self.from_value(value)
       value
     end

@@ -7,7 +7,7 @@ module OctridevVercel
   module GetDomainConfigStrict
     TRUE = 'true'
     FALSE = 'false'
-    VALUES = ['true', 'false'].freeze
+    VALUES = %w[true false].freeze
     def self.from_value(value)
       value
     end
@@ -150,7 +150,7 @@ module OctridevVercel
     AUTO = 'auto'
     DISABLED = 'disabled'
     ENABLED = 'enabled'
-    VALUES = ['auto', 'disabled', 'enabled'].freeze
+    VALUES = %w[auto disabled enabled].freeze
     def self.from_value(value)
       value
     end

@@ -50,7 +50,7 @@ module OctridevVercel
   module TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider
     BITBUCKET = 'bitbucket'
     GITHUB = 'github'
-    VALUES = ['bitbucket', 'github'].freeze
+    VALUES = %w[bitbucket github].freeze
     def self.from_value(value)
       value
     end
@@ -69,8 +69,7 @@ module OctridevVercel
       entitlement: 'entitlement'
     }.freeze
     REQUIRED_FIELDS = %i[entitlement].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :entitlement
@@ -115,8 +114,17 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :commit_id, :dsync_connected_at, :dsync_user_id, :git_user_id, :git_user_login,
-                :idp_user_id, :origin, :repo_id, :repo_path, :sso_connected_at, :sso_user_id
+    attr_reader :commit_id,
+                :dsync_connected_at,
+                :dsync_user_id,
+                :git_user_id,
+                :git_user_login,
+                :idp_user_id,
+                :origin,
+                :repo_id,
+                :repo_path,
+                :sso_connected_at,
+                :sso_user_id
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -179,9 +187,19 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :access_requested_at, :confirmed, :created, :created_at, :entitlements,
-                :is_org_backing_team_membership, :joined_from, :organization_id, :role, :team_id,
-                :team_permissions, :team_roles, :uid
+    attr_reader :access_requested_at,
+                :confirmed,
+                :created,
+                :created_at,
+                :entitlements,
+                :is_org_backing_team_membership,
+                :joined_from,
+                :organization_id,
+                :role,
+                :team_id,
+                :team_permissions,
+                :team_roles,
+                :uid
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -371,6 +389,7 @@ module OctridevVercel
   # missing privileges to read the full Team data.
   class TeamLimited
     include ListTeamsResponseTeamsItem
+
     FIELDS = {
       avatar: 'avatar',
       created_at: 'createdAt',
@@ -470,7 +489,7 @@ module OctridevVercel
     INVALIDATED = 'invalidated'
     MFA = 'mfa'
     SCOPE = 'scope'
-    VALUES = ['invalidated', 'mfa', 'scope'].freeze
+    VALUES = %w[invalidated mfa scope].freeze
     def self.from_value(value)
       value
     end
@@ -513,11 +532,11 @@ module OctridevVercel
     ORGANIZATION_TEAMS = 'organization-teams'
     SAML = 'saml'
     TEAMS = 'teams'
-    VALUES = [
-      'account-update', 'bitbucket', 'dsync', 'feedback', 'github', 'gitlab', 'import', 'link', 'mail',
-      'nsnb-auto-approve', 'nsnb-hobby-upgrade', 'nsnb-invite', 'nsnb-redeploy',
-      'nsnb-redeploy-attribution-card', 'nsnb-request-access', 'nsnb-viewer-upgrade',
-      'organization-teams', 'saml', 'teams'
+    VALUES = %w[
+      account-update bitbucket dsync feedback github gitlab import link mail
+      nsnb-auto-approve nsnb-hobby-upgrade nsnb-invite nsnb-redeploy
+      nsnb-redeploy-attribution-card nsnb-request-access nsnb-viewer-upgrade
+      organization-teams saml teams
     ].freeze
     def self.from_value(value)
       value
@@ -533,9 +552,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -562,12 +581,12 @@ module OctridevVercel
     V0_CHATTER = 'V0Chatter'
     V0_VIEWER = 'V0Viewer'
     WORKFLOW_DECRYPTOR = 'WorkflowDecryptor'
-    VALUES = [
-      'AiGatewayBudgetManager', 'AiGatewayCredits', 'AiGatewaySettings', 'AiGatewayTranscriptsManager',
-      'AiGatewayTranscriptsViewer', 'AiGatewayUser', 'ConnectorManager', 'CreateProject',
-      'EnvVariableManager', 'EnvironmentManager', 'FullProductionDeployment', 'IntegrationManager',
-      'OrgAdmin', 'OrgViewer', 'UsageViewer', 'V0Builder', 'V0Chatter', 'V0Viewer',
-      'WorkflowDecryptor'
+    VALUES = %w[
+      AiGatewayBudgetManager AiGatewayCredits AiGatewaySettings AiGatewayTranscriptsManager
+      AiGatewayTranscriptsViewer AiGatewayUser ConnectorManager CreateProject
+      EnvVariableManager EnvironmentManager FullProductionDeployment IntegrationManager
+      OrgAdmin OrgViewer UsageViewer V0Builder V0Chatter V0Viewer
+      WorkflowDecryptor
     ].freeze
     def self.from_value(value)
       value
@@ -583,9 +602,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -595,7 +614,7 @@ module OctridevVercel
   module TeamLimitedSamlConnectionSyncState
     ACTIVE = 'ACTIVE'
     SETUP = 'SETUP'
-    VALUES = ['ACTIVE', 'SETUP'].freeze
+    VALUES = %w[ACTIVE SETUP].freeze
     def self.from_value(value)
       value
     end
@@ -604,7 +623,7 @@ module OctridevVercel
   module TeamLimitedSamlDirectorySyncState
     ACTIVE = 'ACTIVE'
     SETUP = 'SETUP'
-    VALUES = ['ACTIVE', 'SETUP'].freeze
+    VALUES = %w[ACTIVE SETUP].freeze
     def self.from_value(value)
       value
     end
@@ -624,8 +643,7 @@ module OctridevVercel
       targets: 'targets'
     }.freeze
     REQUIRED_FIELDS = %i[targets].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :targets
@@ -653,8 +671,7 @@ module OctridevVercel
       targets: 'targets'
     }.freeze
     REQUIRED_FIELDS = %i[targets].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :targets

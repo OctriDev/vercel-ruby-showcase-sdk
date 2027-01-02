@@ -98,11 +98,11 @@ module OctridevVercel
     V0 = 'v0'
     VERCEL_APP = 'vercel-app'
     WORKFLOW = 'workflow'
-    VALUES = [
-      'account', 'ai', 'ai-gateway', 'billing', 'connect', 'deployment', 'domain', 'edge',
-      'env-variable', 'feature-flags', 'firewall', 'integration', 'microfrontends', 'network',
-      'observability', 'other', 'project', 'security', 'storage', 'team', 'v0', 'vercel-app',
-      'workflow'
+    VALUES = %w[
+      account ai ai-gateway billing connect deployment domain edge
+      env-variable feature-flags firewall integration microfrontends network
+      observability other project security storage team v0 vercel-app
+      workflow
     ].freeze
     def self.from_value(value)
       value
@@ -162,8 +162,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[avatar email uid username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :avatar, :email, :slug, :uid, :username
@@ -320,11 +319,11 @@ module OctridevVercel
     V0 = 'v0'
     VERCEL_APP = 'vercel-app'
     WORKFLOW = 'workflow'
-    VALUES = [
-      'account', 'ai', 'ai-gateway', 'billing', 'connect', 'deployment', 'domain', 'edge',
-      'env-variable', 'feature-flags', 'firewall', 'integration', 'microfrontends', 'network',
-      'observability', 'other', 'project', 'security', 'storage', 'team', 'v0', 'vercel-app',
-      'workflow'
+    VALUES = %w[
+      account ai ai-gateway billing connect deployment domain edge
+      env-variable feature-flags firewall integration microfrontends network
+      observability other project security storage team v0 vercel-app
+      workflow
     ].freeze
     def self.from_value(value)
       value
@@ -355,11 +354,11 @@ module OctridevVercel
     STORE = 'store'
     SYSTEM = 'system'
     TARGET = 'target'
-    VALUES = [
-      'app', 'author', 'bitbucket_login', 'bold', 'deployment_host', 'deployment_inspector',
-      'dns_record', 'edge-config', 'env_var_name', 'flag', 'flags-segment', 'flags-settings',
-      'git_link', 'github_login', 'gitlab_login', 'hook_name', 'integration', 'link', 'project_name',
-      'scaling_rules', 'store', 'system', 'target'
+    VALUES = %w[
+      app author bitbucket_login bold deployment_host deployment_inspector
+      dns_record edge-config env_var_name flag flags-segment flags-settings
+      git_link github_login gitlab_login hook_name integration link project_name
+      scaling_rules store system target
     ].freeze
     def self.from_value(value)
       value

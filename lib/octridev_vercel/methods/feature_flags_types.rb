@@ -11,8 +11,7 @@ module OctridevVercel
           next_: 'next'
         }.freeze
         REQUIRED_FIELDS = %i[next_].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[next_].freeze
 
         attr_reader :next_
@@ -37,6 +36,7 @@ module OctridevVercel
 
       class ListFlagsV2Response
         include ::Enumerable
+
         FIELDS = {
           pagination: 'pagination',
           data: 'data'
@@ -82,8 +82,7 @@ module OctridevVercel
           next_: 'next'
         }.freeze
         REQUIRED_FIELDS = %i[next_].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[next_].freeze
 
         attr_reader :next_
@@ -108,6 +107,7 @@ module OctridevVercel
 
       class ListFlagsResponse
         include ::Enumerable
+
         FIELDS = {
           data: 'data',
           pagination: 'pagination'
@@ -156,8 +156,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[id value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :value
@@ -262,8 +261,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[id value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[value].freeze
 
         attr_reader :description, :id, :label, :value
@@ -337,9 +335,25 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :created_at, :created_by, :description, :environments, :id, :kind,
-                    :maintainer_ids, :owner_id, :permanent, :project_id, :revision, :seed,
-                    :seen_in_production, :slug, :state, :tags, :type_name, :updated_at, :updated_by,
+        attr_reader :created_at,
+                    :created_by,
+                    :description,
+                    :environments,
+                    :id,
+                    :kind,
+                    :maintainer_ids,
+                    :owner_id,
+                    :permanent,
+                    :project_id,
+                    :revision,
+                    :seed,
+                    :seen_in_production,
+                    :slug,
+                    :state,
+                    :tags,
+                    :type_name,
+                    :updated_at,
+                    :updated_by,
                     :variants
 
         def initialize(**attributes)
@@ -368,8 +382,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[id value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :value
@@ -470,8 +483,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[id value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[value].freeze
 
         attr_reader :description, :id, :label, :value
@@ -545,9 +557,25 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :created_at, :created_by, :description, :environments, :id, :kind,
-                    :maintainer_ids, :owner_id, :permanent, :project_id, :revision, :seed,
-                    :seen_in_production, :slug, :state, :tags, :type_name, :updated_at, :updated_by,
+        attr_reader :created_at,
+                    :created_by,
+                    :description,
+                    :environments,
+                    :id,
+                    :kind,
+                    :maintainer_ids,
+                    :owner_id,
+                    :permanent,
+                    :project_id,
+                    :revision,
+                    :seed,
+                    :seen_in_production,
+                    :slug,
+                    :state,
+                    :tags,
+                    :type_name,
+                    :updated_at,
+                    :updated_by,
                     :variants
 
         def initialize(**attributes)

@@ -61,8 +61,13 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[projects_metadata].freeze
 
-        attr_reader :client_id, :configuration_id, :created_from, :integration_configuration_uri,
-                    :integration_icon, :integration_website, :projects_metadata
+        attr_reader :client_id,
+                    :configuration_id,
+                    :created_from,
+                    :integration_configuration_uri,
+                    :integration_icon,
+                    :integration_website,
+                    :projects_metadata
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -320,7 +325,7 @@ module OctridevVercel
       module ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpEncoding
         JSON = 'json'
         PROTO = 'proto'
-        VALUES = ['json', 'proto'].freeze
+        VALUES = %w[json proto].freeze
         def self.from_value(value)
           value
         end
@@ -360,7 +365,7 @@ module OctridevVercel
       module ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSamplingItemEnv
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['preview', 'production'].freeze
+        VALUES = %w[preview production].freeze
         def self.from_value(value)
           value
         end
@@ -369,7 +374,7 @@ module OctridevVercel
       module ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemDeliveryHttpCompression
         GZIP = 'gzip'
         NONE = 'none'
-        VALUES = ['gzip', 'none'].freeze
+        VALUES = %w[gzip none].freeze
         def self.from_value(value)
           value
         end
@@ -382,7 +387,7 @@ module OctridevVercel
         EDGE = 'edge'
         EXTERNAL = 'external'
         FIREWALL = 'firewall'
-        VALUES = ['static', 'lambda', 'build', 'edge', 'external', 'firewall'].freeze
+        VALUES = %w[static lambda build edge external firewall].freeze
         def self.from_value(value)
           value
         end
@@ -477,17 +482,17 @@ module OctridevVercel
         VUEPRESS = 'vuepress'
         XMCP = 'xmcp'
         ZOLA = 'zola'
-        VALUES = [
-          'actix-web', 'angular', 'ash', 'astro', 'axum', 'blitzjs', 'brunch', 'bun', 'container',
-          'create-react-app', 'django', 'docusaurus', 'docusaurus-2', 'dojo', 'eleventy', 'elysia',
-          'ember', 'eve', 'express', 'factory-eve', 'fastapi', 'fasthtml', 'fastify', 'flask',
-          'gatsby', 'go', 'gridsome', 'h3', 'hexo', 'hono', 'hugo', 'hydrogen', 'ionic-angular',
-          'ionic-react', 'jekyll', 'koa', 'mastra', 'middleman', 'nestjs', 'nextjs', 'nitro', 'node',
-          'nuxtjs', 'parcel', 'polymer', 'preact', 'python', 'react-router', 'redwoodjs', 'remix',
-          'ruby', 'rust', 'saber', 'sanity', 'sanity-v2', 'sapper', 'scully', 'services',
-          'solidstart', 'solidstart-1', 'stencil', 'storybook', 'svelte', 'sveltekit', 'sveltekit-1',
-          'tanstack-start', 'tanstack-start-lovable', 'umijs', 'vite', 'vitepress', 'vue',
-          'vuepress', 'xmcp', 'zola'
+        VALUES = %w[
+          actix-web angular ash astro axum blitzjs brunch bun container
+          create-react-app django docusaurus docusaurus-2 dojo eleventy elysia
+          ember eve express factory-eve fastapi fasthtml fastify flask
+          gatsby go gridsome h3 hexo hono hugo hydrogen ionic-angular
+          ionic-react jekyll koa mastra middleman nestjs nextjs nitro node
+          nuxtjs parcel polymer preact python react-router redwoodjs remix
+          ruby rust saber sanity sanity-v2 sapper scully services
+          solidstart solidstart-1 stencil storybook svelte sveltekit sveltekit-1
+          tanstack-start tanstack-start-lovable umijs vite vitepress vue
+          vuepress xmcp zola
         ].freeze
         def self.from_value(value)
           value
@@ -506,7 +511,7 @@ module OctridevVercel
       module CreateLogDrainResponseEnvironmentsItem
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['preview', 'production'].freeze
+        VALUES = %w[preview production].freeze
         def self.from_value(value)
           value
         end
@@ -537,7 +542,7 @@ module OctridevVercel
       module ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemDeliveryS3Encoding
         JSON = 'json'
         NDJSON = 'ndjson'
-        VALUES = ['json', 'ndjson'].freeze
+        VALUES = %w[json ndjson].freeze
         def self.from_value(value)
           value
         end
@@ -546,7 +551,7 @@ module OctridevVercel
       module CreateConfigurableLogDrainDeliveryFormat
         JSON = 'json'
         NDJSON = 'ndjson'
-        VALUES = ['json', 'ndjson'].freeze
+        VALUES = %w[json ndjson].freeze
         def self.from_value(value)
           value
         end

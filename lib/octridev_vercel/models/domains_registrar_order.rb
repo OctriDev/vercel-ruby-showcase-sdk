@@ -14,6 +14,7 @@ module OctridevVercel
   class OrderTooExpensive
     include BuySingleDomainBadRequestError
     include BuyDomainsBadRequestError
+
     FIELDS = {
       status: 'status',
       code: 'code',

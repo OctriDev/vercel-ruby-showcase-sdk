@@ -78,11 +78,11 @@ module OctridevVercel
     ORGANIZATION_TEAMS = 'organization-teams'
     SAML = 'saml'
     TEAMS = 'teams'
-    VALUES = [
-      'account-update', 'bitbucket', 'dsync', 'feedback', 'github', 'gitlab', 'import', 'link', 'mail',
-      'nsnb-auto-approve', 'nsnb-hobby-upgrade', 'nsnb-invite', 'nsnb-redeploy',
-      'nsnb-redeploy-attribution-card', 'nsnb-request-access', 'nsnb-viewer-upgrade',
-      'organization-teams', 'saml', 'teams'
+    VALUES = %w[
+      account-update bitbucket dsync feedback github gitlab import link mail
+      nsnb-auto-approve nsnb-hobby-upgrade nsnb-invite nsnb-redeploy
+      nsnb-redeploy-attribution-card nsnb-request-access nsnb-viewer-upgrade
+      organization-teams saml teams
     ].freeze
     def self.from_value(value)
       value
@@ -98,9 +98,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -127,12 +127,12 @@ module OctridevVercel
     V0_CHATTER = 'V0Chatter'
     V0_VIEWER = 'V0Viewer'
     WORKFLOW_DECRYPTOR = 'WorkflowDecryptor'
-    VALUES = [
-      'AiGatewayBudgetManager', 'AiGatewayCredits', 'AiGatewaySettings', 'AiGatewayTranscriptsManager',
-      'AiGatewayTranscriptsViewer', 'AiGatewayUser', 'ConnectorManager', 'CreateProject',
-      'EnvVariableManager', 'EnvironmentManager', 'FullProductionDeployment', 'IntegrationManager',
-      'OrgAdmin', 'OrgViewer', 'UsageViewer', 'V0Builder', 'V0Chatter', 'V0Viewer',
-      'WorkflowDecryptor'
+    VALUES = %w[
+      AiGatewayBudgetManager AiGatewayCredits AiGatewaySettings AiGatewayTranscriptsManager
+      AiGatewayTranscriptsViewer AiGatewayUser ConnectorManager CreateProject
+      EnvVariableManager EnvironmentManager FullProductionDeployment IntegrationManager
+      OrgAdmin OrgViewer UsageViewer V0Builder V0Chatter V0Viewer
+      WorkflowDecryptor
     ].freeze
     def self.from_value(value)
       value
@@ -148,9 +148,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -161,7 +161,7 @@ module OctridevVercel
     AUTO_APPROVAL = 'auto-approval'
     BLOCK = 'block'
     MANUAL_APPROVAL = 'manual-approval'
-    VALUES = ['auto-approval', 'block', 'manual-approval'].freeze
+    VALUES = %w[auto-approval block manual-approval].freeze
     def self.from_value(value)
       value
     end
@@ -209,7 +209,7 @@ module OctridevVercel
     ENHANCED = 'enhanced'
     STANDARD = 'standard'
     TURBO = 'turbo'
-    VALUES = ['basic', 'elastic', 'enhanced', 'standard', 'turbo'].freeze
+    VALUES = %w[basic elastic enhanced standard turbo].freeze
     def self.from_value(value)
       value
     end
@@ -227,7 +227,7 @@ module OctridevVercel
   module TeamSamlConnectionSyncState
     ACTIVE = 'ACTIVE'
     SETUP = 'SETUP'
-    VALUES = ['ACTIVE', 'SETUP'].freeze
+    VALUES = %w[ACTIVE SETUP].freeze
     def self.from_value(value)
       value
     end
@@ -246,7 +246,7 @@ module OctridevVercel
   module TeamSamlDirectorySyncState
     ACTIVE = 'ACTIVE'
     SETUP = 'SETUP'
-    VALUES = ['ACTIVE', 'SETUP'].freeze
+    VALUES = %w[ACTIVE SETUP].freeze
     def self.from_value(value)
       value
     end
@@ -281,12 +281,12 @@ module OctridevVercel
     V0_CHATTER = 'V0Chatter'
     V0_VIEWER = 'V0Viewer'
     WORKFLOW_DECRYPTOR = 'WorkflowDecryptor'
-    VALUES = [
-      'AiGatewayBudgetManager', 'AiGatewayCredits', 'AiGatewaySettings', 'AiGatewayTranscriptsManager',
-      'AiGatewayTranscriptsViewer', 'AiGatewayUser', 'ConnectorManager', 'CreateProject',
-      'EnvVariableManager', 'EnvironmentManager', 'FullProductionDeployment', 'IntegrationManager',
-      'OrgAdmin', 'OrgViewer', 'UsageViewer', 'V0Builder', 'V0Chatter', 'V0Viewer',
-      'WorkflowDecryptor'
+    VALUES = %w[
+      AiGatewayBudgetManager AiGatewayCredits AiGatewaySettings AiGatewayTranscriptsManager
+      AiGatewayTranscriptsViewer AiGatewayUser ConnectorManager CreateProject
+      EnvVariableManager EnvironmentManager FullProductionDeployment IntegrationManager
+      OrgAdmin OrgViewer UsageViewer V0Builder V0Chatter V0Viewer
+      WorkflowDecryptor
     ].freeze
     def self.from_value(value)
       value
@@ -302,9 +302,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -320,9 +320,9 @@ module OctridevVercel
     SECURITY = 'SECURITY'
     VIEWER = 'VIEWER'
     VIEWER_FOR_PLUS = 'VIEWER_FOR_PLUS'
-    VALUES = [
-      'BILLING', 'CONTRIBUTOR', 'DEVELOPER', 'MEMBER', 'OWNER', 'SECURITY', 'VIEWER',
-      'VIEWER_FOR_PLUS'
+    VALUES = %w[
+      BILLING CONTRIBUTOR DEVELOPER MEMBER OWNER SECURITY VIEWER
+      VIEWER_FOR_PLUS
     ].freeze
     def self.from_value(value)
       value
@@ -333,7 +333,7 @@ module OctridevVercel
     DEFAULT = 'default'
     OFF = 'off'
     ON = 'on'
-    VALUES = ['default', 'off', 'on'].freeze
+    VALUES = %w[default off on].freeze
     def self.from_value(value)
       value
     end
@@ -452,6 +452,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -466,7 +467,7 @@ module OctridevVercel
   module TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -577,6 +578,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -591,7 +593,7 @@ module OctridevVercel
   module TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end

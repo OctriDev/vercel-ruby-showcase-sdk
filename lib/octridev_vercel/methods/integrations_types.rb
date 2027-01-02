@@ -12,8 +12,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[label].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label, :value
@@ -42,8 +41,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[label].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label, :value
@@ -72,8 +70,7 @@ module OctridevVercel
           line: 'line'
         }.freeze
         REQUIRED_FIELDS = %i[amount line].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :amount, :line
@@ -148,10 +145,23 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :cost, :description, :details, :disabled, :effective_date, :highlighted_details,
-                    :id, :initial_charge, :maximum_amount, :maximum_amount_auto_purchase_per_period,
-                    :minimum_amount, :name, :payment_method_required, :preauthorization_amount,
-                    :quote, :scope, :type
+        attr_reader :cost,
+                    :description,
+                    :details,
+                    :disabled,
+                    :effective_date,
+                    :highlighted_details,
+                    :id,
+                    :initial_charge,
+                    :maximum_amount,
+                    :maximum_amount_auto_purchase_per_period,
+                    :minimum_amount,
+                    :name,
+                    :payment_method_required,
+                    :preauthorization_amount,
+                    :quote,
+                    :scope,
+                    :type
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -173,6 +183,7 @@ module OctridevVercel
 
       class GetBillingPlansResponse
         include ::Enumerable
+
         FIELDS = {
           plans: 'plans'
         }.freeze
@@ -215,7 +226,7 @@ module OctridevVercel
         PRODUCTION = 'production'
         PREVIEW = 'preview'
         DEVELOPMENT = 'development'
-        VALUES = ['production', 'preview', 'development'].freeze
+        VALUES = %w[production preview development].freeze
         def self.from_value(value)
           value
         end
@@ -262,8 +273,7 @@ module OctridevVercel
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = %i[id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :id
@@ -293,8 +303,7 @@ module OctridevVercel
           slug: 'slug'
         }.freeze
         REQUIRED_FIELDS = %i[id name slug].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :id, :name, :slug

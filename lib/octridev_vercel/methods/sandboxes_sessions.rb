@@ -192,7 +192,7 @@ module OctridevVercel
         attach_stdin: nil,
         request_options: nil
       )
-        Validation.if_given(timeout) { Validation.validate_range('timeout', timeout, min: 100, max: 18000000) }
+        Validation.if_given(timeout) { Validation.validate_range('timeout', timeout, min: 100, max: 18_000_000) }
 
         SdkClient.request(
           'POST',
@@ -280,36 +280,39 @@ module OctridevVercel
         request_options: nil,
         &block
       )
-        return enum_for(
-          __method__,
-          config: config,
-          session_id: session_id,
-          cmd_id: cmd_id,
-          command: command,
-          team_id: team_id,
-          slug: slug,
-          args: args,
-          cwd: cwd,
-          env: env,
-          sudo: sudo,
-          wait: wait,
-          logs: logs,
-          timeout: timeout,
-          attach_stdin: attach_stdin,
-          request_options: request_options
-        ) unless block
+        unless block
+          return enum_for(
+            __method__,
+            config: config,
+            session_id: session_id,
+            cmd_id: cmd_id,
+            command: command,
+            team_id: team_id,
+            slug: slug,
+            args: args,
+            cwd: cwd,
+            env: env,
+            sudo: sudo,
+            wait: wait,
+            logs: logs,
+            timeout: timeout,
+            attach_stdin: attach_stdin,
+            request_options: request_options
+          )
+        end
         SdkClient.stream(
-          'POST', [
+          'POST',
+          [
             '/v2/sandboxes/sessions/',
             SdkClient.encode_path_segment(session_id, name: 'sessionId'),
             '/cmd'
           ].join,
           config: config,
           query: {
-          'cmdId' => QueryValue.new(cmd_id, style: 'form', explode: true),
-          'teamId' => QueryValue.new(team_id, style: 'form', explode: true),
-          'slug' => QueryValue.new(slug, style: 'form', explode: true)
-        },
+            'cmdId' => QueryValue.new(cmd_id, style: 'form', explode: true),
+            'teamId' => QueryValue.new(team_id, style: 'form', explode: true),
+            'slug' => QueryValue.new(slug, style: 'form', explode: true)
+          },
           body: {
             'command' => command,
             'args' => args,
@@ -324,10 +327,11 @@ module OctridevVercel
           content_type: 'application/json',
           operation_id: 'run_session_command_stream',
           stream_format: :ndjson,
-          stream_media_type: "application/x-ndjson",
+          stream_media_type: 'application/x-ndjson',
           request_options: request_options
         ).each do |ev|
           break if ev.data == '[DONE]'
+
           decoded = JSON.parse(ev.data)
           block.call(SdkClient.decode_event(decoded, ::OctridevVercel::RunSessionCommandResponse))
         end
@@ -468,7 +472,7 @@ module OctridevVercel
         close: nil,
         request_options: nil
       )
-        Validation.if_given(data) { Validation.validate_length('data', data, max: 1000000) }
+        Validation.if_given(data) { Validation.validate_length('data', data, max: 1_000_000) }
 
         Validation.if_given(offset) { Validation.validate_range('offset', offset, min: 0) }
 
@@ -522,17 +526,20 @@ module OctridevVercel
         request_options: nil,
         &block
       )
-        return enum_for(
-          __method__,
-          config: config,
-          session_id: session_id,
-          cmd_id: cmd_id,
-          team_id: team_id,
-          slug: slug,
-          request_options: request_options
-        ) unless block
+        unless block
+          return enum_for(
+            __method__,
+            config: config,
+            session_id: session_id,
+            cmd_id: cmd_id,
+            team_id: team_id,
+            slug: slug,
+            request_options: request_options
+          )
+        end
         SdkClient.stream(
-          'GET', [
+          'GET',
+          [
             '/v2/sandboxes/sessions/',
             SdkClient.encode_path_segment(session_id, name: 'sessionId'),
             '/cmd/',
@@ -541,15 +548,16 @@ module OctridevVercel
           ].join,
           config: config,
           query: {
-          'teamId' => QueryValue.new(team_id, style: 'form', explode: true),
-          'slug' => QueryValue.new(slug, style: 'form', explode: true)
-        },
+            'teamId' => QueryValue.new(team_id, style: 'form', explode: true),
+            'slug' => QueryValue.new(slug, style: 'form', explode: true)
+          },
           operation_id: 'get_session_command_logs',
           stream_format: :ndjson,
-          stream_media_type: "application/x-ndjson",
+          stream_media_type: 'application/x-ndjson',
           request_options: request_options
         ).each do |ev|
           break if ev.data == '[DONE]'
+
           decoded = JSON.parse(ev.data)
           block.call(SdkClient.decode_event(decoded, ::OctridevVercel::GetSessionCommandLogsResponse))
         end

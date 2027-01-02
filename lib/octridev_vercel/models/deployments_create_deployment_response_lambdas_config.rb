@@ -41,8 +41,13 @@ module OctridevVercel
       function_timeout secure_compute_fallback_region secure_compute_primary_region
     ].freeze
 
-    attr_reader :function_memory_type, :function_timeout, :function_type, :is_using_active_cpu,
-                :secure_compute_fallback_region, :secure_compute_primary_region, :version
+    attr_reader :function_memory_type,
+                :function_timeout,
+                :function_type,
+                :is_using_active_cpu,
+                :secure_compute_fallback_region,
+                :secure_compute_primary_region,
+                :version
     # @return [CreateDeploymentResponseLambdasConfigResourceConfig] Build resource
     #   configuration snapshot for this deployment.
     attr_reader :resource_config
@@ -116,8 +121,7 @@ module OctridevVercel
       schedule: 'schedule'
     }.freeze
     REQUIRED_FIELDS = %i[path schedule].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :path, :schedule
@@ -192,8 +196,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[domain reason type value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :domain, :reason, :type, :value
@@ -247,8 +250,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_environment_id git_branch redirect redirect_status_code].freeze
 
-    attr_reader :apex_name, :created_at, :custom_environment_id, :git_branch, :name, :project_id,
-                :redirect, :redirect_status_code, :updated_at
+    attr_reader :apex_name,
+                :created_at,
+                :custom_environment_id,
+                :git_branch,
+                :name,
+                :project_id,
+                :redirect,
+                :redirect_status_code,
+                :updated_at
     # @return
     #   [Array_of_CreateDeploymentResponseLambdasCustomEnvironmentWithCreatedAtDomainsItemVerificationItem]
     #   A list of verification challenges, one of which must be completed to verify
@@ -362,8 +372,7 @@ module OctridevVercel
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id
@@ -397,8 +406,7 @@ module OctridevVercel
       time_to_ready: 'timeToReady'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] Unix timestamp in milliseconds when the build container
@@ -448,8 +456,7 @@ module OctridevVercel
       definitions: 'definitions'
     }.freeze
     REQUIRED_FIELDS = %i[definitions].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :definitions
@@ -500,7 +507,14 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :default_branch, :name, :namespace, :owner_type, :path, :private, :project_id, :type,
+    attr_reader :default_branch,
+                :name,
+                :namespace,
+                :owner_type,
+                :path,
+                :private,
+                :project_id,
+                :type,
                 :url
 
     def initialize(**attributes)
@@ -550,8 +564,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :default_branch, :name, :org, :owner_type, :path, :private, :repo, :repo_id,
-                :repo_owner_id, :type
+    attr_reader :default_branch,
+                :name,
+                :org,
+                :owner_type,
+                :path,
+                :private,
+                :repo,
+                :repo_id,
+                :repo_owner_id,
+                :type
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -600,7 +622,15 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :default_branch, :name, :owner, :owner_type, :path, :private, :repo_uuid, :slug, :type,
+    attr_reader :default_branch,
+                :name,
+                :owner,
+                :owner_type,
+                :path,
+                :private,
+                :repo_uuid,
+                :slug,
+                :type,
                 :workspace_uuid
 
     def initialize(**attributes)

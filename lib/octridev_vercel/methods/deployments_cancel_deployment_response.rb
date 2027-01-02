@@ -286,18 +286,64 @@ module OctridevVercel
           git_repo inspector_url monorepo_manager routes target
         ].freeze
 
-        attr_reader :alias_assigned_at, :alias_final, :alias_warning, :always_refuse_to_build,
-                    :atproto, :automatic_aliases, :booted_at, :build, :build_artifact_urls,
-                    :build_error_at, :building_at, :builds, :build_skipped, :canceled_at, :checks,
-                    :checks_conclusion, :checks_state, :connect_builds_enabled,
-                    :connect_configuration_id, :created_in, :crons, :custom_environment, :duration,
-                    :env, :error_code, :error_link, :error_message, :error_step, :flags, :functions,
-                    :git_repo, :git_source, :images, :init_ready_at, :inspector_url, :integrations,
-                    :is_first_branch_deployment, :is_in_concurrent_builds_queue,
-                    :is_in_system_builds_queue, :lambdas, :meta, :microfrontends, :monorepo_manager,
-                    :oidc_token_claims, :oom_report, :origin_cache_region, :owner_id, :plan,
-                    :prebuilt, :project_id, :project_settings, :ready, :ready_state_reason,
-                    :resource_config, :routes, :status, :tty_build_logs, :type
+        attr_reader :alias_assigned_at,
+                    :alias_final,
+                    :alias_warning,
+                    :always_refuse_to_build,
+                    :atproto,
+                    :automatic_aliases,
+                    :booted_at,
+                    :build,
+                    :build_artifact_urls,
+                    :build_error_at,
+                    :building_at,
+                    :builds,
+                    :build_skipped,
+                    :canceled_at,
+                    :checks,
+                    :checks_conclusion,
+                    :checks_state,
+                    :connect_builds_enabled,
+                    :connect_configuration_id,
+                    :created_in,
+                    :crons,
+                    :custom_environment,
+                    :duration,
+                    :env,
+                    :error_code,
+                    :error_link,
+                    :error_message,
+                    :error_step,
+                    :flags,
+                    :functions,
+                    :git_repo,
+                    :git_source,
+                    :images,
+                    :init_ready_at,
+                    :inspector_url,
+                    :integrations,
+                    :is_first_branch_deployment,
+                    :is_in_concurrent_builds_queue,
+                    :is_in_system_builds_queue,
+                    :lambdas,
+                    :meta,
+                    :microfrontends,
+                    :monorepo_manager,
+                    :oidc_token_claims,
+                    :oom_report,
+                    :origin_cache_region,
+                    :owner_id,
+                    :plan,
+                    :prebuilt,
+                    :project_id,
+                    :project_settings,
+                    :ready,
+                    :ready_state_reason,
+                    :resource_config,
+                    :routes,
+                    :status,
+                    :tty_build_logs,
+                    :type
         # @return [Array_of_String] A list of all the aliases (default aliases,
         #   staging aliases and production aliases) that were assigned upon deployment
         #   creation
@@ -452,8 +498,7 @@ module OctridevVercel
           message: 'message'
         }.freeze
         REQUIRED_FIELDS = %i[code message].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :code, :message
@@ -529,8 +574,7 @@ module OctridevVercel
           type: 'type'
         }.freeze
         REQUIRED_FIELDS = %i[id login].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :id

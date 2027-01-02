@@ -25,7 +25,12 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :access, :compute_units_max, :compute_units_min, :id, :name, :suspend_timeout_seconds,
+    attr_reader :access,
+                :compute_units_max,
+                :compute_units_min,
+                :id,
+                :name,
+                :suspend_timeout_seconds,
                 :type
 
     def initialize(**attributes)
@@ -52,8 +57,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -134,8 +138,14 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :access, :compute_units_max, :compute_units_min, :id, :name, :suspend_timeout_seconds,
-                :type, :locked
+    attr_reader :access,
+                :compute_units_max,
+                :compute_units_min,
+                :id,
+                :name,
+                :suspend_timeout_seconds,
+                :type,
+                :locked
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -196,8 +206,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :slug
@@ -375,8 +384,7 @@ module OctridevVercel
       trial_credits_issued_at: 'trialCreditsIssuedAt'
     }.freeze
     REQUIRED_FIELDS = %i[amount currency expires_at trial_credits_issued_at].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :amount, :currency, :expires_at, :trial_credits_issued_at
@@ -408,8 +416,7 @@ module OctridevVercel
       surface: 'surface'
     }.freeze
     REQUIRED_FIELDS = %i[event_id occurred_at session_id session_kind surface].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :event_id, :occurred_at, :session_id
@@ -459,12 +466,17 @@ module OctridevVercel
       github_scope_count github_scopes merged_scope_count merged_scopes plan_id requested_scope_count
       requested_scopes
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :event_id, :occurred_at, :session_id, :elevated_scope_count, :github_scope_count,
-                :merged_scope_count, :plan_id, :requested_scope_count
+    attr_reader :event_id,
+                :occurred_at,
+                :session_id,
+                :elevated_scope_count,
+                :github_scope_count,
+                :merged_scope_count,
+                :plan_id,
+                :requested_scope_count
     # @return [String] Currently emitted session kinds: chat, investigation.
     attr_reader :session_kind
     # @return [String] Currently emitted surfaces: dashboard, internal, slack,
@@ -587,8 +599,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[description slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :description, :slug
@@ -630,7 +641,13 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :by, :by_uid, :reasons, :removed_member_count, :removed_users, :slug, :team_id,
+    attr_reader :by,
+                :by_uid,
+                :reasons,
+                :removed_member_count,
+                :removed_users,
+                :slug,
+                :team_id,
                 :timestamp
 
     def initialize(**attributes)

@@ -8,6 +8,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Array)
+
       raise SdkValidationError.new(
         'ListAliasesDomain',
         'variant',

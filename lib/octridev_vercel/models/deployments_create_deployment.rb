@@ -30,7 +30,7 @@ module OctridevVercel
   module CreateDeploymentForceNew
     V_0 = '0'
     V_1 = '1'
-    VALUES = ['0', '1'].freeze
+    VALUES = %w[0 1].freeze
     def self.from_value(value)
       value
     end
@@ -85,8 +85,7 @@ module OctridevVercel
       size: 'size'
     }.freeze
     REQUIRED_FIELDS = %i[file].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The file path relative to the project root
@@ -127,7 +126,7 @@ module OctridevVercel
   module CreateDeploymentRequestFilesItemInlinedFileEncoding
     BASE64 = 'base64'
     UTF_8 = 'utf-8'
-    VALUES = ['base64', 'utf-8'].freeze
+    VALUES = %w[base64 utf-8].freeze
     def self.from_value(value)
       value
     end
@@ -568,8 +567,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -600,8 +598,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :action, :code, :link, :message
@@ -635,8 +632,7 @@ module OctridevVercel
       time_to_ready: 'timeToReady'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] Unix timestamp in milliseconds when the build container

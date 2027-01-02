@@ -10,8 +10,7 @@ module OctridevVercel
       updated: 'updated'
     }.freeze
     REQUIRED_FIELDS = %i[updated].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :uid, :updated
@@ -39,8 +38,7 @@ module OctridevVercel
       uid: 'uid'
     }.freeze
     REQUIRED_FIELDS = %i[uid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The id of the newly created DNS record

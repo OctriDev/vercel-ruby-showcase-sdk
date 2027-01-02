@@ -12,8 +12,7 @@ module OctridevVercel
           subnet_ids: 'subnetIds'
         }.freeze
         REQUIRED_FIELDS = %i[subnet_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :security_group_id, :subnet_ids
@@ -39,7 +38,7 @@ module OctridevVercel
       module GetProjectsResponseConnectConfigurationsItemEnvIdPreset
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['preview', 'production'].freeze
+        VALUES = %w[preview production].freeze
         def self.from_value(value)
           value
         end
@@ -75,8 +74,14 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :aws, :builds_enabled, :connect_configuration_id, :created_at, :dc, :env_id,
-                    :passive, :updated_at
+        attr_reader :aws,
+                    :builds_enabled,
+                    :connect_configuration_id,
+                    :created_at,
+                    :dc,
+                    :env_id,
+                    :passive,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -248,8 +253,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[domain reason type value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :domain, :reason, :type, :value
@@ -303,8 +307,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[custom_environment_id git_branch redirect redirect_status_code].freeze
 
-        attr_reader :apex_name, :created_at, :custom_environment_id, :git_branch, :name, :project_id,
-                    :redirect, :redirect_status_code, :updated_at
+        attr_reader :apex_name,
+                    :created_at,
+                    :custom_environment_id,
+                    :git_branch,
+                    :name,
+                    :project_id,
+                    :redirect,
+                    :redirect_status_code,
+                    :updated_at
         # @return
         #   [Array_of_GetProjectsResponseCustomEnvironmentsItemDomainsItemVerificationItem]
         #   A list of verification challenges, one of which must be completed to verify

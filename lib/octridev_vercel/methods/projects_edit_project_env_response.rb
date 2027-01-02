@@ -53,9 +53,23 @@ module OctridevVercel
           internal_content_hint updated_by
         ].freeze
 
-        attr_reader :comment, :configuration_id, :content_hint, :created_at, :created_by,
-                    :custom_environment_ids, :decrypted, :edge_config_id, :edge_config_token_id,
-                    :git_branch, :id, :key, :target, :type, :updated_at, :updated_by, :value
+        attr_reader :comment,
+                    :configuration_id,
+                    :content_hint,
+                    :created_at,
+                    :created_by,
+                    :custom_environment_ids,
+                    :decrypted,
+                    :edge_config_id,
+                    :edge_config_token_id,
+                    :git_branch,
+                    :id,
+                    :key,
+                    :target,
+                    :type,
+                    :updated_at,
+                    :updated_by,
+                    :value
         # @return [EditProjectEnvResponseInternalContentHint] Similar to
         #   `contentHints`, but should not be exposed to the user.
         attr_reader :internal_content_hint
@@ -93,8 +107,7 @@ module OctridevVercel
           ids: 'ids'
         }.freeze
         REQUIRED_FIELDS = %i[ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] Array of environment variable IDs to delete
@@ -124,8 +137,7 @@ module OctridevVercel
           ids: 'ids'
         }.freeze
         REQUIRED_FIELDS = %i[deleted ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :deleted, :ids
@@ -154,8 +166,7 @@ module OctridevVercel
           callback_secret: 'callbackSecret'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The URL to send a webhook to when the transfer is accepted.
@@ -187,8 +198,7 @@ module OctridevVercel
           code: 'code'
         }.freeze
         REQUIRED_FIELDS = %i[code].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :code
@@ -218,8 +228,7 @@ module OctridevVercel
           preview_deployment_suffix: 'previewDeploymentSuffix'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[concurrent_builds password_protection preview_deployment_suffix].freeze
 
         attr_reader :concurrent_builds, :password_protection, :preview_deployment_suffix
@@ -393,8 +402,7 @@ module OctridevVercel
           regenerate: 'regenerate'
         }.freeze
         REQUIRED_FIELDS = %i[secret regenerate].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Automation bypass to revoked
@@ -429,8 +437,7 @@ module OctridevVercel
           note: 'note'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Optional value of the secret to generate, don't send it for
@@ -465,8 +472,7 @@ module OctridevVercel
           note: 'note'
         }.freeze
         REQUIRED_FIELDS = %i[secret].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Automation bypass to updated

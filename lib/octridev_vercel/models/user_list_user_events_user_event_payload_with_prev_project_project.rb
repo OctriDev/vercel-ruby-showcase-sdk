@@ -11,8 +11,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :microfrontends, :name
@@ -81,8 +80,7 @@ module OctridevVercel
       alert_name: 'alertName'
     }.freeze
     REQUIRED_FIELDS = %i[alert_id alert_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :alert_id, :alert_name
@@ -111,8 +109,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name
@@ -141,8 +138,7 @@ module OctridevVercel
       organization_id: 'organizationId'
     }.freeze
     REQUIRED_FIELDS = %i[avatar organization_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[avatar].freeze
 
     attr_reader :avatar, :organization_id
@@ -173,8 +169,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[name organization_id root_team_id slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name, :organization_id, :root_team_id, :slug
@@ -203,8 +198,7 @@ module OctridevVercel
       organization_id: 'organizationId'
     }.freeze
     REQUIRED_FIELDS = %i[directory_id organization_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :directory_id, :organization_id
@@ -309,8 +303,7 @@ module OctridevVercel
       organization_id: 'organizationId'
     }.freeze
     REQUIRED_FIELDS = %i[directory_group_id directory_id organization_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :directory_group_id, :directory_id, :organization_id
@@ -352,8 +345,12 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :copied_domains, :enabled_organization_emu, :enabled_team_ids, :organization_id,
-                :team_id, :team_slug
+    attr_reader :copied_domains,
+                :enabled_organization_emu,
+                :enabled_team_ids,
+                :organization_id,
+                :team_id,
+                :team_slug
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -398,7 +395,11 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :enabled, :enforced_team_ids, :organization_id, :previous_enabled, :trigger,
+    attr_reader :enabled,
+                :enforced_team_ids,
+                :organization_id,
+                :previous_enabled,
+                :trigger,
                 :unenforced_team_ids
 
     def initialize(**attributes)
@@ -460,8 +461,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[organization_id slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :organization_id, :slug
@@ -600,8 +600,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name

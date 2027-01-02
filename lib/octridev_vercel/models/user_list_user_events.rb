@@ -8,6 +8,7 @@ module OctridevVercel
   # authentication token missing privileges to read the full User data.
   class AuthUserLimited
     include GetAuthUserResponseUser
+
     FIELDS = {
       avatar: 'avatar',
       default_team_id: 'defaultTeamId',
@@ -110,8 +111,7 @@ module OctridevVercel
       targets: 'targets'
     }.freeze
     REQUIRED_FIELDS = %i[targets].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :targets
@@ -139,8 +139,7 @@ module OctridevVercel
       targets: 'targets'
     }.freeze
     REQUIRED_FIELDS = %i[targets].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :targets
@@ -166,6 +165,7 @@ module OctridevVercel
   # The payload of the event, if requested.
   class DeploymentCheckUpdatedPayload
     include UserEventPayload
+
     FIELDS = {
       check_id: 'checkId',
       check_name: 'checkName',
@@ -294,11 +294,11 @@ module OctridevVercel
     V0 = 'v0'
     VERCEL_APP = 'vercel-app'
     WORKFLOW = 'workflow'
-    VALUES = [
-      'account', 'ai', 'ai-gateway', 'billing', 'connect', 'deployment', 'domain', 'edge',
-      'env-variable', 'feature-flags', 'firewall', 'integration', 'microfrontends', 'network',
-      'observability', 'other', 'project', 'security', 'storage', 'team', 'v0', 'vercel-app',
-      'workflow'
+    VALUES = %w[
+      account ai ai-gateway billing connect deployment domain edge
+      env-variable feature-flags firewall integration microfrontends network
+      observability other project security storage team v0 vercel-app
+      workflow
     ].freeze
     def self.from_value(value)
       value

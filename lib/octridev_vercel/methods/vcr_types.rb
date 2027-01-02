@@ -12,8 +12,7 @@ module OctridevVercel
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[project_id name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] Project ID or name (slug) within the authenticated team.
@@ -112,8 +111,7 @@ module OctridevVercel
           team_slug: 'teamSlug'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] ID of a team that is granted access to a repository.
@@ -179,8 +177,7 @@ module OctridevVercel
           team_slug: 'teamSlug'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] ID of a team that is granted access to a repository.
@@ -233,8 +230,17 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[status].freeze
 
-        attr_reader :arch, :created_at, :image_id, :kind, :manifest_digest, :platform, :pushed_by,
-                    :size_in_bytes, :status, :tag, :updated_at
+        attr_reader :arch,
+                    :created_at,
+                    :image_id,
+                    :kind,
+                    :manifest_digest,
+                    :platform,
+                    :pushed_by,
+                    :size_in_bytes,
+                    :status,
+                    :tag,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -256,6 +262,7 @@ module OctridevVercel
 
       class ListRepositoryTagsResponse
         include ::Enumerable
+
         FIELDS = {
           next_cursor: 'nextCursor',
           tags: 'tags'
@@ -364,13 +371,13 @@ module OctridevVercel
 
       class GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse
         include ::Enumerable
+
         FIELDS = {
           name: 'name',
           tags: 'tags'
         }.freeze
         REQUIRED_FIELDS = %i[name tags].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :name, :tags
@@ -403,7 +410,7 @@ module OctridevVercel
         PREPARING = 'preparing'
         READY = 'ready'
         UNOPTIMIZED = 'unoptimized'
-        VALUES = ['errored', 'preparing', 'ready', 'unoptimized'].freeze
+        VALUES = %w[errored preparing ready unoptimized].freeze
         def self.from_value(value)
           value
         end
@@ -413,7 +420,7 @@ module OctridevVercel
         ATTESTATION = 'attestation'
         INDEX = 'index'
         MANIFEST = 'manifest'
-        VALUES = ['attestation', 'index', 'manifest'].freeze
+        VALUES = %w[attestation index manifest].freeze
         def self.from_value(value)
           value
         end

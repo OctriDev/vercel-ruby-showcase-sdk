@@ -14,8 +14,7 @@ module OctridevVercel
           priority: 'priority'
         }.freeze
         REQUIRED_FIELDS = %i[target weight port priority].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[target weight port priority].freeze
 
         attr_reader :target, :weight, :port, :priority
@@ -45,8 +44,7 @@ module OctridevVercel
           params: 'params'
         }.freeze
         REQUIRED_FIELDS = %i[priority target].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[priority target params].freeze
 
         attr_reader :priority, :target, :params
@@ -152,7 +150,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[created_at].freeze
 
-        attr_reader :comment, :created_at, :creator, :domain, :id, :name, :record_type, :ttl, :type,
+        attr_reader :comment,
+                    :created_at,
+                    :creator,
+                    :domain,
+                    :id,
+                    :name,
+                    :record_type,
+                    :ttl,
+                    :type,
                     :value
 
         def initialize(**attributes)
@@ -184,7 +190,7 @@ module OctridevVercel
         NS = 'NS'
         SRV = 'SRV'
         TXT = 'TXT'
-        VALUES = ['A', 'AAAA', 'ALIAS', 'CAA', 'CNAME', 'HTTPS', 'MX', 'NS', 'SRV', 'TXT'].freeze
+        VALUES = %w[A AAAA ALIAS CAA CNAME HTTPS MX NS SRV TXT].freeze
         def self.from_value(value)
           value
         end
@@ -211,7 +217,7 @@ module OctridevVercel
         NS = 'NS'
         SRV = 'SRV'
         TXT = 'TXT'
-        VALUES = ['A', 'AAAA', 'ALIAS', 'CAA', 'CNAME', 'HTTPS', 'MX', 'NS', 'SRV', 'TXT'].freeze
+        VALUES = %w[A AAAA ALIAS CAA CNAME HTTPS MX NS SRV TXT].freeze
         def self.from_value(value)
           value
         end
@@ -258,7 +264,7 @@ module OctridevVercel
         NS = 'NS'
         SRV = 'SRV'
         TXT = 'TXT'
-        VALUES = ['A', 'AAAA', 'ALIAS', 'CAA', 'CNAME', 'HTTPS', 'MX', 'NS', 'SRV', 'TXT'].freeze
+        VALUES = %w[A AAAA ALIAS CAA CNAME HTTPS MX NS SRV TXT].freeze
         def self.from_value(value)
           value
         end
@@ -267,7 +273,7 @@ module OctridevVercel
       module UpdateRecordResponseType
         RECORD = 'record'
         RECORD_SYS = 'record-sys'
-        VALUES = ['record', 'record-sys'].freeze
+        VALUES = %w[record record-sys].freeze
         def self.from_value(value)
           value
         end
@@ -294,7 +300,7 @@ module OctridevVercel
         SRV = 'SRV'
         TXT = 'TXT'
         NS = 'NS'
-        VALUES = ['A', 'AAAA', 'ALIAS', 'CAA', 'CNAME', 'HTTPS', 'MX', 'SRV', 'TXT', 'NS'].freeze
+        VALUES = %w[A AAAA ALIAS CAA CNAME HTTPS MX SRV TXT NS].freeze
         def self.from_value(value)
           value
         end
@@ -341,7 +347,7 @@ module OctridevVercel
         SRV = 'SRV'
         TXT = 'TXT'
         NS = 'NS'
-        VALUES = ['A', 'AAAA', 'ALIAS', 'CAA', 'CNAME', 'HTTPS', 'MX', 'SRV', 'TXT', 'NS'].freeze
+        VALUES = %w[A AAAA ALIAS CAA CNAME HTTPS MX SRV TXT NS].freeze
         def self.from_value(value)
           value
         end

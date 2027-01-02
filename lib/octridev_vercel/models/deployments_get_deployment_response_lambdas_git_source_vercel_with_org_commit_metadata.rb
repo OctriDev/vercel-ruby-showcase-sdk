@@ -126,8 +126,7 @@ module OctridevVercel
       search: 'search'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Can be literal or wildcard. Single `*` matches a single
@@ -238,8 +237,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :content_disposition_type, :content_security_policy, :dangerously_allow_svg, :domains,
-                :formats, :local_patterns, :minimum_cache_ttl, :qualities, :remote_patterns, :sizes
+    attr_reader :content_disposition_type,
+                :content_security_policy,
+                :dangerously_allow_svg,
+                :domains,
+                :formats,
+                :local_patterns,
+                :minimum_cache_ttl,
+                :qualities,
+                :remote_patterns,
+                :sizes
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -302,8 +309,7 @@ module OctridevVercel
       path: 'path'
     }.freeze
     REQUIRED_FIELDS = %i[function_name path].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :function_name, :path
@@ -530,12 +536,22 @@ module OctridevVercel
       sub: 'sub'
     }.freeze
     REQUIRED_FIELDS = %i[aud environment iss owner owner_id project project_id scope sub].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :aud, :custom_environment_id, :deployment_id, :environment, :iss, :mfe_group_ids,
-                :owner, :owner_id, :plan, :project, :project_id, :scope, :sub
+    attr_reader :aud,
+                :custom_environment_id,
+                :deployment_id,
+                :environment,
+                :iss,
+                :mfe_group_ids,
+                :owner,
+                :owner_id,
+                :plan,
+                :project,
+                :project_id,
+                :scope,
+                :sub
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -562,8 +578,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] URL of the platform user's avatar image.
@@ -633,8 +648,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Display name of the platform.

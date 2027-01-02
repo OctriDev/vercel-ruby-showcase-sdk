@@ -7,7 +7,7 @@ module OctridevVercel
   module ListRepositoryTagsSortBy
     UPDATED_AT = 'updatedAt'
     TAG = 'tag'
-    VALUES = ['updatedAt', 'tag'].freeze
+    VALUES = %w[updatedAt tag].freeze
     def self.from_value(value)
       value
     end
@@ -16,7 +16,7 @@ module OctridevVercel
   module ListRepositoryTagsSortOrder
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -105,7 +105,7 @@ module OctridevVercel
     ATTESTATION = 'attestation'
     INDEX = 'index'
     MANIFEST = 'manifest'
-    VALUES = ['attestation', 'index', 'manifest'].freeze
+    VALUES = %w[attestation index manifest].freeze
     def self.from_value(value)
       value
     end
@@ -116,7 +116,7 @@ module OctridevVercel
     PREPARING = 'preparing'
     READY = 'ready'
     UNOPTIMIZED = 'unoptimized'
-    VALUES = ['errored', 'preparing', 'ready', 'unoptimized'].freeze
+    VALUES = %w[errored preparing ready unoptimized].freeze
     def self.from_value(value)
       value
     end
@@ -146,8 +146,13 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[created_by digest size_bytes base_image].freeze
 
-    attr_reader :created_by, :digest, :size_bytes, :base_image, :collapsed_digests,
-                :collapsed_layer_count, :type
+    attr_reader :created_by,
+                :digest,
+                :size_bytes,
+                :base_image,
+                :collapsed_digests,
+                :collapsed_layer_count,
+                :type
     # @return [VcrImageLayerFromOperation] Docker/OCI build instruction associated
     #   with an image layer.
     attr_reader :operation
@@ -324,9 +329,9 @@ module OctridevVercel
     USER = 'USER'
     VOLUME = 'VOLUME'
     WORKDIR = 'WORKDIR'
-    VALUES = [
-      'ADD', 'ARG', 'CMD', 'COPY', 'ENTRYPOINT', 'ENV', 'EXPOSE', 'FROM', 'HEALTHCHECK', 'LABEL',
-      'ONBUILD', 'RUN', 'SHELL', 'STOPSIGNAL', 'UNKNOWN', 'USER', 'VOLUME', 'WORKDIR'
+    VALUES = %w[
+      ADD ARG CMD COPY ENTRYPOINT ENV EXPOSE FROM HEALTHCHECK LABEL
+      ONBUILD RUN SHELL STOPSIGNAL UNKNOWN USER VOLUME WORKDIR
     ].freeze
     def self.from_value(value)
       value
@@ -360,9 +365,9 @@ module OctridevVercel
     USER = 'USER'
     VOLUME = 'VOLUME'
     WORKDIR = 'WORKDIR'
-    VALUES = [
-      'ADD', 'ARG', 'CMD', 'COPY', 'ENTRYPOINT', 'ENV', 'EXPOSE', 'FROM', 'HEALTHCHECK', 'LABEL',
-      'ONBUILD', 'RUN', 'SHELL', 'STOPSIGNAL', 'UNKNOWN', 'USER', 'VOLUME', 'WORKDIR'
+    VALUES = %w[
+      ADD ARG CMD COPY ENTRYPOINT ENV EXPOSE FROM HEALTHCHECK LABEL
+      ONBUILD RUN SHELL STOPSIGNAL UNKNOWN USER VOLUME WORKDIR
     ].freeze
     def self.from_value(value)
       value
@@ -396,9 +401,9 @@ module OctridevVercel
     USER = 'USER'
     VOLUME = 'VOLUME'
     WORKDIR = 'WORKDIR'
-    VALUES = [
-      'ADD', 'ARG', 'CMD', 'COPY', 'ENTRYPOINT', 'ENV', 'EXPOSE', 'FROM', 'HEALTHCHECK', 'LABEL',
-      'ONBUILD', 'RUN', 'SHELL', 'STOPSIGNAL', 'UNKNOWN', 'USER', 'VOLUME', 'WORKDIR'
+    VALUES = %w[
+      ADD ARG CMD COPY ENTRYPOINT ENV EXPOSE FROM HEALTHCHECK LABEL
+      ONBUILD RUN SHELL STOPSIGNAL UNKNOWN USER VOLUME WORKDIR
     ].freeze
     def self.from_value(value)
       value
@@ -432,9 +437,9 @@ module OctridevVercel
     USER = 'USER'
     VOLUME = 'VOLUME'
     WORKDIR = 'WORKDIR'
-    VALUES = [
-      'ADD', 'ARG', 'CMD', 'COPY', 'ENTRYPOINT', 'ENV', 'EXPOSE', 'FROM', 'HEALTHCHECK', 'LABEL',
-      'ONBUILD', 'RUN', 'SHELL', 'STOPSIGNAL', 'UNKNOWN', 'USER', 'VOLUME', 'WORKDIR'
+    VALUES = %w[
+      ADD ARG CMD COPY ENTRYPOINT ENV EXPOSE FROM HEALTHCHECK LABEL
+      ONBUILD RUN SHELL STOPSIGNAL UNKNOWN USER VOLUME WORKDIR
     ].freeze
     def self.from_value(value)
       value
@@ -457,9 +462,9 @@ module OctridevVercel
     USER = 'USER'
     VOLUME = 'VOLUME'
     WORKDIR = 'WORKDIR'
-    VALUES = [
-      'ADD', 'ARG', 'CMD', 'COPY', 'ENTRYPOINT', 'EXPOSE', 'HEALTHCHECK', 'LABEL', 'ONBUILD', 'SHELL',
-      'STOPSIGNAL', 'UNKNOWN', 'USER', 'VOLUME', 'WORKDIR'
+    VALUES = %w[
+      ADD ARG CMD COPY ENTRYPOINT EXPOSE HEALTHCHECK LABEL ONBUILD SHELL
+      STOPSIGNAL UNKNOWN USER VOLUME WORKDIR
     ].freeze
     def self.from_value(value)
       value
@@ -469,6 +474,7 @@ module OctridevVercel
   # A paginated list of images for a repository.
   class VcrImageList
     include ::Enumerable
+
     FIELDS = {
       images: 'images',
       next_cursor: 'nextCursor'
@@ -588,7 +594,7 @@ module OctridevVercel
     ATTESTATION = 'attestation'
     INDEX = 'index'
     MANIFEST = 'manifest'
-    VALUES = ['attestation', 'index', 'manifest'].freeze
+    VALUES = %w[attestation index manifest].freeze
     def self.from_value(value)
       value
     end
@@ -599,7 +605,7 @@ module OctridevVercel
     PREPARING = 'preparing'
     READY = 'ready'
     UNOPTIMIZED = 'unoptimized'
-    VALUES = ['errored', 'preparing', 'ready', 'unoptimized'].freeze
+    VALUES = %w[errored preparing ready unoptimized].freeze
     def self.from_value(value)
       value
     end

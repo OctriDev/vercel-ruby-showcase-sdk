@@ -39,8 +39,17 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :algorithm, :claims_schema, :created_at, :id, :managed_by, :name, :origin,
-                    :owner_id, :policies, :signing_keys, :updated_at
+        attr_reader :algorithm,
+                    :claims_schema,
+                    :created_at,
+                    :id,
+                    :managed_by,
+                    :name,
+                    :origin,
+                    :owner_id,
+                    :policies,
+                    :signing_keys,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -124,8 +133,7 @@ module OctridevVercel
           x5t_s256: 'x5t#S256'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :alg, :key_ops, :kid, :kty, :use
@@ -185,8 +193,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :activate_at, :algorithm, :created_at, :issuer_id, :public_key,
-                    :public_key_fingerprint, :revoke_at, :status, :updated_at
+        attr_reader :activate_at,
+                    :algorithm,
+                    :created_at,
+                    :issuer_id,
+                    :public_key,
+                    :public_key_fingerprint,
+                    :revoke_at,
+                    :status,
+                    :updated_at
         # @return [String] When the key became the active signer. Present for active
         #   and revoking keys (and absent for pending keys and rows predating this
         #   field).
@@ -230,8 +245,7 @@ module OctridevVercel
           revoke_previous_after_hours: 'revokePreviousAfterHours'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Float] How many hours after activation the previously-active key
@@ -268,8 +282,7 @@ module OctridevVercel
           x5t_s256: 'x5t#S256'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :alg, :key_ops, :kid, :kty, :use
@@ -329,8 +342,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :activate_at, :algorithm, :created_at, :issuer_id, :public_key,
-                    :public_key_fingerprint, :revoke_at, :status, :updated_at
+        attr_reader :activate_at,
+                    :algorithm,
+                    :created_at,
+                    :issuer_id,
+                    :public_key,
+                    :public_key_fingerprint,
+                    :revoke_at,
+                    :status,
+                    :updated_at
         # @return [String] When the key became the active signer. Present for active
         #   and revoking keys (and absent for pending keys and rows predating this
         #   field).
@@ -380,8 +400,7 @@ module OctridevVercel
           x5t_s256: 'x5t#S256'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :alg, :key_ops, :kid, :kty, :use
@@ -441,8 +460,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :activate_at, :algorithm, :created_at, :issuer_id, :public_key,
-                    :public_key_fingerprint, :revoke_at, :status, :updated_at
+        attr_reader :activate_at,
+                    :algorithm,
+                    :created_at,
+                    :issuer_id,
+                    :public_key,
+                    :public_key_fingerprint,
+                    :revoke_at,
+                    :status,
+                    :updated_at
         # @return [String] When the key became the active signer. Present for active
         #   and revoking keys (and absent for pending keys and rows predating this
         #   field).
@@ -516,8 +542,17 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :algorithm, :claims_schema, :created_at, :id, :managed_by, :name, :origin,
-                    :owner_id, :policies, :signing_keys, :updated_at
+        attr_reader :algorithm,
+                    :claims_schema,
+                    :created_at,
+                    :id,
+                    :managed_by,
+                    :name,
+                    :origin,
+                    :owner_id,
+                    :policies,
+                    :signing_keys,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)

@@ -40,6 +40,7 @@ module OctridevVercel
   module AiGatewayVirtualModelConfigModelsItem
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
+
       SdkModel.closest(
         [AiGatewayVirtualModelConfigModelsItemWithSlug, AiGatewayVirtualModelConfigModelsItemWithModel],
         hash
@@ -52,7 +53,7 @@ module OctridevVercel
     PROJECT = 'project'
     API_KEY = 'api-key'
     USER = 'user'
-    VALUES = ['team', 'project', 'api-key', 'user'].freeze
+    VALUES = %w[team project api-key user].freeze
     def self.from_value(value)
       value
     end
@@ -62,7 +63,7 @@ module OctridevVercel
     TEAM = 'team'
     PROJECT = 'project'
     USER = 'user'
-    VALUES = ['team', 'project', 'user'].freeze
+    VALUES = %w[team project user].freeze
     def self.from_value(value)
       value
     end
@@ -77,7 +78,7 @@ module OctridevVercel
   module ListAiGatewayBudgetsIncludeDefaultCovered
     TRUE = 'true'
     FALSE = 'false'
-    VALUES = ['true', 'false'].freeze
+    VALUES = %w[true false].freeze
     def self.from_value(value)
       value
     end
@@ -88,7 +89,7 @@ module OctridevVercel
     PROJECT = 'project'
     USER = 'user'
     API_KEY = 'api-key'
-    VALUES = ['team', 'project', 'user', 'api-key'].freeze
+    VALUES = %w[team project user api-key].freeze
     def self.from_value(value)
       value
     end
@@ -97,7 +98,7 @@ module OctridevVercel
   module ListAiGatewayRulesIncludeDisabled
     TRUE = 'true'
     FALSE = 'false'
-    VALUES = ['true', 'false'].freeze
+    VALUES = %w[true false].freeze
     def self.from_value(value)
       value
     end
@@ -106,7 +107,7 @@ module OctridevVercel
   module ListAiGatewayVirtualModelConfigsIncludeArchived
     TRUE = 'true'
     FALSE = 'false'
-    VALUES = ['true', 'false'].freeze
+    VALUES = %w[true false].freeze
     def self.from_value(value)
       value
     end

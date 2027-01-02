@@ -12,8 +12,7 @@ module OctridevVercel
           message: 'message'
         }.freeze
         REQUIRED_FIELDS = %i[code message].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :code, :message
@@ -80,8 +79,7 @@ module OctridevVercel
           use: 'use'
         }.freeze
         REQUIRED_FIELDS = %i[use].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :dest, :src, :use
@@ -113,8 +111,7 @@ module OctridevVercel
           username: 'username'
         }.freeze
         REQUIRED_FIELDS = %i[email uid username].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :email, :github_login, :gitlab_login, :uid, :username
@@ -154,12 +151,22 @@ module OctridevVercel
           sub: 'sub'
         }.freeze
         REQUIRED_FIELDS = %i[aud environment iss owner owner_id project project_id scope sub].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :aud, :custom_environment_id, :deployment_id, :environment, :iss, :mfe_group_ids,
-                    :owner, :owner_id, :plan, :project, :project_id, :scope, :sub
+        attr_reader :aud,
+                    :custom_environment_id,
+                    :deployment_id,
+                    :environment,
+                    :iss,
+                    :mfe_group_ids,
+                    :owner,
+                    :owner_id,
+                    :plan,
+                    :project,
+                    :project_id,
+                    :scope,
+                    :sub
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -278,12 +285,39 @@ module OctridevVercel
           alias_assigned alias_error alias_final creator monorepo_manager target team_id
         ].freeze
 
-        attr_reader :alias_, :alias_assigned, :alias_error, :alias_final, :automatic_aliases,
-                    :branch_matcher, :building_at, :builds, :checks_conclusion, :checks_state,
-                    :connect_builds_enabled, :connect_configuration_id, :created_at, :created_in,
-                    :creator, :deleted_at, :deployment_hostname, :forced, :id, :meta,
-                    :monorepo_manager, :name, :oidc_token_claims, :plan, :private, :ready_at,
-                    :ready_state, :ready_substate, :requested_at, :target, :team_id, :type, :url,
+        attr_reader :alias_,
+                    :alias_assigned,
+                    :alias_error,
+                    :alias_final,
+                    :automatic_aliases,
+                    :branch_matcher,
+                    :building_at,
+                    :builds,
+                    :checks_conclusion,
+                    :checks_state,
+                    :connect_builds_enabled,
+                    :connect_configuration_id,
+                    :created_at,
+                    :created_in,
+                    :creator,
+                    :deleted_at,
+                    :deployment_hostname,
+                    :forced,
+                    :id,
+                    :meta,
+                    :monorepo_manager,
+                    :name,
+                    :oidc_token_claims,
+                    :plan,
+                    :private,
+                    :ready_at,
+                    :ready_state,
+                    :ready_substate,
+                    :requested_at,
+                    :target,
+                    :team_id,
+                    :type,
+                    :url,
                     :with_cache
         # @return
         #   [UploadProjectAvatarResponseAliasItemDeploymentPreviewCommentsEnabled]
@@ -347,8 +381,16 @@ module OctridevVercel
           redirect_status_code
         ].freeze
 
-        attr_reader :configured_by, :configured_changed_at, :created_at, :deployment, :domain,
-                    :environment, :git_branch, :redirect, :redirect_status_code, :target
+        attr_reader :configured_by,
+                    :configured_changed_at,
+                    :created_at,
+                    :deployment,
+                    :domain,
+                    :environment,
+                    :git_branch,
+                    :redirect,
+                    :redirect_status_code,
+                    :target
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -379,11 +421,15 @@ module OctridevVercel
           spend_limit_in_dollars: 'spendLimitInDollars'
         }.freeze
         REQUIRED_FIELDS = %i[disabled_at enabled_at id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[canceled_at sample_rate_percent spend_limit_in_dollars].freeze
 
-        attr_reader :canceled_at, :disabled_at, :enabled_at, :id, :paid_at, :sample_rate_percent,
+        attr_reader :canceled_at,
+                    :disabled_at,
+                    :enabled_at,
+                    :id,
+                    :paid_at,
+                    :sample_rate_percent,
                     :spend_limit_in_dollars
 
         def initialize(**attributes)
@@ -448,8 +494,7 @@ module OctridevVercel
           subnet_ids: 'subnetIds'
         }.freeze
         REQUIRED_FIELDS = %i[subnet_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :security_group_id, :subnet_ids
@@ -475,7 +520,7 @@ module OctridevVercel
       module UploadProjectAvatarResponseConnectConfigurationsItemEnvIdPreset
         PREVIEW = 'preview'
         PRODUCTION = 'production'
-        VALUES = ['preview', 'production'].freeze
+        VALUES = %w[preview production].freeze
         def self.from_value(value)
           value
         end
@@ -511,8 +556,14 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :aws, :builds_enabled, :connect_configuration_id, :created_at, :dc, :env_id,
-                    :passive, :updated_at
+        attr_reader :aws,
+                    :builds_enabled,
+                    :connect_configuration_id,
+                    :created_at,
+                    :dc,
+                    :env_id,
+                    :passive,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)

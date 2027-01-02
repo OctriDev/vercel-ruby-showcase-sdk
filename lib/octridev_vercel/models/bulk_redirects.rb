@@ -360,6 +360,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if [true, false].include?(hash)
       return GetRedirectsDiffOnly.from_value(hash) if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'GetRedirectsDiff',
         'variant',
@@ -380,7 +381,7 @@ module OctridevVercel
     SOURCE = 'source'
     DESTINATION = 'destination'
     STATUS_CODE = 'statusCode'
-    VALUES = ['source', 'destination', 'statusCode'].freeze
+    VALUES = %w[source destination statusCode].freeze
     def self.from_value(value)
       value
     end
@@ -389,7 +390,7 @@ module OctridevVercel
   module GetRedirectsSortOrder
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end

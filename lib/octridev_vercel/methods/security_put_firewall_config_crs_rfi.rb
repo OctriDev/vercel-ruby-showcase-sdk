@@ -512,8 +512,7 @@ module OctridevVercel
           permanent: 'permanent'
         }.freeze
         REQUIRED_FIELDS = %i[location permanent].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :location, :permanent

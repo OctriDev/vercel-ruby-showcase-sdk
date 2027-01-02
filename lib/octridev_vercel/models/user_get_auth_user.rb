@@ -13,8 +13,7 @@ module OctridevVercel
       work_email: 'workEmail'
     }.freeze
     REQUIRED_FIELDS = %i[avatar name slug team_id work_email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[avatar].freeze
 
     attr_reader :avatar, :name, :slug, :team_id, :work_email
@@ -44,8 +43,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[id name slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name, :slug
@@ -196,8 +194,7 @@ module OctridevVercel
       scope_id: 'scopeId'
     }.freeze
     REQUIRED_FIELDS = %i[created_at scope_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :scope_id
@@ -262,8 +259,7 @@ module OctridevVercel
       team_id: 'teamId'
     }.freeze
     REQUIRED_FIELDS = %i[project_id team_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :team_id
@@ -407,8 +403,7 @@ module OctridevVercel
       scope_id: 'scopeId'
     }.freeze
     REQUIRED_FIELDS = %i[git_namespace_id scope_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[git_namespace_id].freeze
 
     attr_reader :git_namespace_id, :scope_id
@@ -552,8 +547,7 @@ module OctridevVercel
       team_level_rulesets: 'teamLevelRulesets'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] An object containing infomation related to the amount of

@@ -11,8 +11,7 @@ module OctridevVercel
       integration_name: 'integrationName'
     }.freeze
     REQUIRED_FIELDS = %i[drain_name drain_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[drain_name drain_url].freeze
 
     attr_reader :drain_name, :drain_url, :integration_name
@@ -41,8 +40,7 @@ module OctridevVercel
       integration_name: 'integrationName'
     }.freeze
     REQUIRED_FIELDS = %i[drain_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[drain_url].freeze
 
     attr_reader :drain_url, :integration_name
@@ -72,8 +70,7 @@ module OctridevVercel
       src_images: 'srcImages'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name src_images].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name, :src_images
@@ -104,8 +101,7 @@ module OctridevVercel
       target: 'target'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name tags].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name, :tags, :target
@@ -135,8 +131,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[path project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :path, :project_id, :project_name
@@ -165,8 +160,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name
@@ -196,8 +190,7 @@ module OctridevVercel
       edge_config_slug: 'edgeConfigSlug'
     }.freeze
     REQUIRED_FIELDS = %i[edge_config_digest edge_config_id edge_config_slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :edge_config_digest, :edge_config_id, :edge_config_slug
@@ -230,11 +223,12 @@ module OctridevVercel
     REQUIRED_FIELDS = %i[
       edge_config_digest edge_config_id edge_config_slug edge_config_backup_version_id
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :edge_config_digest, :edge_config_id, :edge_config_slug,
+    attr_reader :edge_config_digest,
+                :edge_config_id,
+                :edge_config_slug,
                 :edge_config_backup_version_id
 
     def initialize(**attributes)
@@ -262,8 +256,7 @@ module OctridevVercel
       edge_config_slug: 'edgeConfigSlug'
     }.freeze
     REQUIRED_FIELDS = %i[edge_config_id edge_config_slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :edge_config_id, :edge_config_schema, :edge_config_slug
@@ -293,8 +286,7 @@ module OctridevVercel
       edge_config_slug: 'edgeConfigSlug'
     }.freeze
     REQUIRED_FIELDS = %i[edge_config_id edge_config_slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :edge_config_digest, :edge_config_id, :edge_config_slug
@@ -323,8 +315,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = %i[id slug].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :slug
@@ -465,8 +456,7 @@ module OctridevVercel
       label: 'label'
     }.freeze
     REQUIRED_FIELDS = %i[edge_config_id edge_config_slug edge_config_token_id label].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :edge_config_id, :edge_config_slug, :edge_config_token_id, :label
@@ -496,8 +486,7 @@ module OctridevVercel
       edge_config_token_ids: 'edgeConfigTokenIds'
     }.freeze
     REQUIRED_FIELDS = %i[edge_config_id edge_config_slug edge_config_token_ids].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :edge_config_id, :edge_config_slug
@@ -528,8 +517,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[email name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email, :name
@@ -557,8 +545,7 @@ module OctridevVercel
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = %i[email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email
@@ -587,8 +574,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -652,8 +638,7 @@ module OctridevVercel
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = %i[email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email

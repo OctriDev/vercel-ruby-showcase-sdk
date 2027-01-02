@@ -7,7 +7,7 @@ module OctridevVercel
   module UserEventPayloadWithEdgeConfigToAccountType
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['team', 'user'].freeze
+    VALUES = %w[team user].freeze
     def self.from_value(value)
       value
     end
@@ -44,7 +44,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -54,7 +54,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -71,7 +71,7 @@ module OctridevVercel
   module UserEventPayloadAdminProvider
     CHATGPT = 'chatgpt'
     STRIPE = 'stripe'
-    VALUES = ['chatgpt', 'stripe'].freeze
+    VALUES = %w[chatgpt stripe].freeze
     def self.from_value(value)
       value
     end
@@ -80,7 +80,7 @@ module OctridevVercel
   module UserEventPayloadWithVisibilityConfigVisibility
     CONFIG = 'config'
     SECRET = 'secret'
-    VALUES = ['config', 'secret'].freeze
+    VALUES = %w[config secret].freeze
     def self.from_value(value)
       value
     end
@@ -136,7 +136,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -147,7 +147,7 @@ module OctridevVercel
     PLAIN = 'plain'
     SENSITIVE = 'sensitive'
     SYSTEM = 'system'
-    VALUES = ['encrypted', 'plain', 'sensitive', 'system'].freeze
+    VALUES = %w[encrypted plain sensitive system].freeze
     def self.from_value(value)
       value
     end
@@ -157,7 +157,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -213,7 +213,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -224,7 +224,7 @@ module OctridevVercel
     PLAIN = 'plain'
     SENSITIVE = 'sensitive'
     SYSTEM = 'system'
-    VALUES = ['encrypted', 'plain', 'sensitive', 'system'].freeze
+    VALUES = %w[encrypted plain sensitive system].freeze
     def self.from_value(value)
       value
     end
@@ -280,7 +280,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -291,7 +291,7 @@ module OctridevVercel
     PLAIN = 'plain'
     SENSITIVE = 'sensitive'
     SYSTEM = 'system'
-    VALUES = ['encrypted', 'plain', 'sensitive', 'system'].freeze
+    VALUES = %w[encrypted plain sensitive system].freeze
     def self.from_value(value)
       value
     end
@@ -328,7 +328,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -338,7 +338,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -356,7 +356,7 @@ module OctridevVercel
   module UserEventPayloadWithFromPlanFromPlan
     HOBBY = 'hobby'
     PRO = 'pro'
-    VALUES = ['hobby', 'pro'].freeze
+    VALUES = %w[hobby pro].freeze
     def self.from_value(value)
       value
     end
@@ -365,7 +365,7 @@ module OctridevVercel
   module UserEventPayloadWithFromPlanProvider
     CHATGPT = 'chatgpt'
     STRIPE = 'stripe'
-    VALUES = ['chatgpt', 'stripe'].freeze
+    VALUES = %w[chatgpt stripe].freeze
     def self.from_value(value)
       value
     end
@@ -374,7 +374,7 @@ module OctridevVercel
   module UserEventPayloadWithFromPlanToPlan
     HOBBY = 'hobby'
     PRO = 'pro'
-    VALUES = ['hobby', 'pro'].freeze
+    VALUES = %w[hobby pro].freeze
     def self.from_value(value)
       value
     end
@@ -384,7 +384,7 @@ module OctridevVercel
     CHALLENGE = 'challenge'
     DENY = 'deny'
     LOG = 'log'
-    VALUES = ['challenge', 'deny', 'log'].freeze
+    VALUES = %w[challenge deny log].freeze
     def self.from_value(value)
       value
     end
@@ -403,7 +403,7 @@ module OctridevVercel
     CHALLENGE = 'challenge'
     DENY = 'deny'
     LOG = 'log'
-    VALUES = ['challenge', 'deny', 'log'].freeze
+    VALUES = %w[challenge deny log].freeze
     def self.from_value(value)
       value
     end
@@ -421,7 +421,7 @@ module OctridevVercel
   module UserEventPayloadWithOnlyActionAction
     DISABLE = 'disable'
     ENABLE = 'enable'
-    VALUES = ['disable', 'enable'].freeze
+    VALUES = %w[disable enable].freeze
     def self.from_value(value)
       value
     end
@@ -431,7 +431,7 @@ module OctridevVercel
     CREATE = 'create'
     ENABLE = 'enable'
     UPGRADE = 'upgrade'
-    VALUES = ['create', 'enable', 'upgrade'].freeze
+    VALUES = %w[create enable upgrade].freeze
     def self.from_value(value)
       value
     end
@@ -443,7 +443,7 @@ module OctridevVercel
     UNEXPECTED = 'unexpected'
     UNKNOWN = 'unknown'
     VALIDATION = 'validation'
-    VALUES = ['authorization', 'push', 'unexpected', 'unknown', 'validation'].freeze
+    VALUES = %w[authorization push unexpected unknown validation].freeze
     def self.from_value(value)
       value
     end
@@ -452,7 +452,7 @@ module OctridevVercel
   module UserEventPayloadWithActorAccountIdOutcome
     FAILURE = 'failure'
     SUCCESS = 'success'
-    VALUES = ['failure', 'success'].freeze
+    VALUES = %w[failure success].freeze
     def self.from_value(value)
       value
     end
@@ -463,7 +463,7 @@ module OctridevVercel
     CURSOR_ORIGIN = 'cursor-origin'
     GITHUB = 'github'
     GITLAB = 'gitlab'
-    VALUES = ['bitbucket', 'cursor-origin', 'github', 'gitlab'].freeze
+    VALUES = %w[bitbucket cursor-origin github gitlab].freeze
     def self.from_value(value)
       value
     end
@@ -491,7 +491,7 @@ module OctridevVercel
     DATA_VIEW = 'data-view'
     SCHEMA = 'schema'
     USER = 'user'
-    VALUES = ['data-edit', 'data-view', 'schema', 'user'].freeze
+    VALUES = %w[data-edit data-view schema user].freeze
     def self.from_value(value)
       value
     end
@@ -554,7 +554,7 @@ module OctridevVercel
     DELETED = 'deleted'
     UNARCHIVED = 'unarchived'
     UPDATED = 'updated'
-    VALUES = ['archived', 'created', 'deleted', 'unarchived', 'updated'].freeze
+    VALUES = %w[archived created deleted unarchived updated].freeze
     def self.from_value(value)
       value
     end
@@ -578,9 +578,9 @@ module OctridevVercel
     GITLAB = 'gitlab'
     GOOGLE = 'google'
     SAML = 'saml'
-    VALUES = [
-      'apple', 'bitbucket', 'chatgpt', 'github', 'github-custom-host', 'github-limited', 'gitlab',
-      'google', 'saml'
+    VALUES = %w[
+      apple bitbucket chatgpt github github-custom-host github-limited gitlab
+      google saml
     ].freeze
     def self.from_value(value)
       value
@@ -591,7 +591,7 @@ module OctridevVercel
     PROJECT = 'project'
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['project', 'team', 'user'].freeze
+    VALUES = %w[project team user].freeze
     def self.from_value(value)
       value
     end
@@ -607,9 +607,9 @@ module OctridevVercel
     GITLAB = 'gitlab'
     GOOGLE = 'google'
     SAML = 'saml'
-    VALUES = [
-      'apple', 'bitbucket', 'chatgpt', 'github', 'github-custom-host', 'github-limited', 'gitlab',
-      'google', 'saml'
+    VALUES = %w[
+      apple bitbucket chatgpt github github-custom-host github-limited gitlab
+      google saml
     ].freeze
     def self.from_value(value)
       value
@@ -640,9 +640,9 @@ module OctridevVercel
     OTP_LINK = 'otp-link'
     SAML = 'saml'
     WEBAUTHN = 'webauthn'
-    VALUES = [
-      'apple', 'bitbucket', 'chatgpt', 'email', 'emu-recovery', 'github', 'gitlab', 'google', 'invite',
-      'magic-link', 'otp', 'otp-link', 'saml', 'webauthn'
+    VALUES = %w[
+      apple bitbucket chatgpt email emu-recovery github gitlab google invite
+      magic-link otp otp-link saml webauthn
     ].freeze
     def self.from_value(value)
       value

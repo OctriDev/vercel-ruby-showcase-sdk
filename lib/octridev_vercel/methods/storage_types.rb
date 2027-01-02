@@ -13,8 +13,7 @@ module OctridevVercel
           repos: 'repos'
         }.freeze
         REQUIRED_FIELDS = %i[providers].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :owners, :providers, :repos
@@ -75,8 +74,7 @@ module OctridevVercel
           slug: 'slug'
         }.freeze
         REQUIRED_FIELDS = %i[environments slug].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :environments, :slug
@@ -166,8 +164,16 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[env_var_prefix framework].freeze
 
-        attr_reader :deployments, :environments, :environment_variables, :env_var_prefix, :framework,
-                    :id, :latest_deployment, :make_env_vars_sensitive, :name, :project_id
+        attr_reader :deployments,
+                    :environments,
+                    :environment_variables,
+                    :env_var_prefix,
+                    :framework,
+                    :id,
+                    :latest_deployment,
+                    :make_env_vars_sensitive,
+                    :name,
+                    :project_id
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -214,7 +220,10 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[status].freeze
 
-        attr_reader :project_filter, :projects_metadata, :status, :total_connected_projects,
+        attr_reader :project_filter,
+                    :projects_metadata,
+                    :status,
+                    :total_connected_projects,
                     :usage_quota_exceeded
 
         def initialize(**attributes)
@@ -312,8 +321,7 @@ module OctridevVercel
           repos: 'repos'
         }.freeze
         REQUIRED_FIELDS = %i[providers].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :owners, :providers, :repos
@@ -374,8 +382,7 @@ module OctridevVercel
           slug: 'slug'
         }.freeze
         REQUIRED_FIELDS = %i[environments slug].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :environments, :slug
@@ -465,8 +472,16 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[env_var_prefix framework].freeze
 
-        attr_reader :deployments, :environments, :environment_variables, :env_var_prefix, :framework,
-                    :id, :latest_deployment, :make_env_vars_sensitive, :name, :project_id
+        attr_reader :deployments,
+                    :environments,
+                    :environment_variables,
+                    :env_var_prefix,
+                    :framework,
+                    :id,
+                    :latest_deployment,
+                    :make_env_vars_sensitive,
+                    :name,
+                    :project_id
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -534,8 +549,16 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = %i[status].freeze
 
-        attr_reader :project_filter, :projects_metadata, :status, :total_connected_projects,
-                    :usage_quota_exceeded, :access, :count, :is_token_expired, :region, :size
+        attr_reader :project_filter,
+                    :projects_metadata,
+                    :status,
+                    :total_connected_projects,
+                    :usage_quota_exceeded,
+                    :access,
+                    :count,
+                    :is_token_expired,
+                    :region,
+                    :size
         # @return [CreateStorageStoresBlobResponseStoreKind] A project-default store
         #   is a private blob store that is lazily created per-project, uses OIDC auth
         #   instead of read-write tokens, and cannot be modified through standard store

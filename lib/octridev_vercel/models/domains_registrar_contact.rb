@@ -8,6 +8,7 @@ module OctridevVercel
   # verified by `verifyBy`, and a verification email is sent to `email`.
   class ContactPendingVerification
     include GetDomainContactVerificationResponse
+
     FIELDS = {
       verified: 'verified',
       verify_by: 'verifyBy',
@@ -63,6 +64,7 @@ module OctridevVercel
   # The registrant contact has been verified.
   class ContactVerified
     include GetDomainContactVerificationResponse
+
     FIELDS = {
       verified: 'verified'
     }.freeze

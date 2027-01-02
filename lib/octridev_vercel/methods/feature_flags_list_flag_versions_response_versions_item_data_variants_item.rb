@@ -14,8 +14,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[id value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[value].freeze
 
         attr_reader :description, :id, :label, :value
@@ -65,7 +64,13 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :description, :environments, :maintainer_ids, :permanent, :seed, :state, :tags,
+        attr_reader :description,
+                    :environments,
+                    :maintainer_ids,
+                    :permanent,
+                    :seed,
+                    :state,
+                    :tags,
                     :variants
 
         def initialize(**attributes)
@@ -92,8 +97,7 @@ module OctridevVercel
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = %i[id name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :id, :name
@@ -171,8 +175,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :changed_environments, :created_at, :created_by, :flag_id, :id, :message,
-                    :revision, :data, :metadata
+        attr_reader :changed_environments,
+                    :created_at,
+                    :created_by,
+                    :flag_id,
+                    :id,
+                    :message,
+                    :revision,
+                    :data,
+                    :metadata
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -194,6 +205,7 @@ module OctridevVercel
 
       class ListFlagVersionsResponse
         include ::Enumerable
+
         FIELDS = {
           pagination: 'pagination',
           versions: 'versions'
@@ -239,8 +251,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[label value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label, :value
@@ -347,12 +358,15 @@ module OctridevVercel
         REQUIRED_FIELDS = %i[
           active_flag_count archived_flag_count pack_size_in_bytes segment_count
         ].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :active_flag_count, :archived_flag_count, :config_updated_at, :pack_revision,
-                    :pack_size_in_bytes, :segment_count
+        attr_reader :active_flag_count,
+                    :archived_flag_count,
+                    :config_updated_at,
+                    :pack_revision,
+                    :pack_size_in_bytes,
+                    :segment_count
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -374,6 +388,7 @@ module OctridevVercel
 
       class GetFlagSettingsResponse
         include ::Enumerable
+
         FIELDS = {
           created_at: 'createdAt',
           enabled: 'enabled',
@@ -404,8 +419,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :created_at, :enabled, :entities, :environments, :metadata, :owner_id,
-                    :project_id, :type_name, :updated_at
+        attr_reader :created_at,
+                    :enabled,
+                    :entities,
+                    :environments,
+                    :metadata,
+                    :owner_id,
+                    :project_id,
+                    :type_name,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -436,8 +458,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[label value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label, :value

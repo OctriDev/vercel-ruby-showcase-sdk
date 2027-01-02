@@ -12,8 +12,7 @@ module OctridevVercel
       vpc_id: 'vpcId'
     }.freeze
     REQUIRED_FIELDS = %i[account_id id region vpc_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :account_id, :id, :region, :vpc_id
@@ -42,8 +41,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -112,8 +110,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -142,8 +139,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -172,8 +168,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -242,8 +237,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -272,8 +266,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -302,8 +295,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name
@@ -405,8 +397,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :url
@@ -435,8 +426,7 @@ module OctridevVercel
       chat_title: 'chatTitle'
     }.freeze
     REQUIRED_FIELDS = %i[chat_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :chat_id, :chat_title
@@ -474,12 +464,17 @@ module OctridevVercel
       cache_creation_input_tokens cache_read_input_tokens event_id input_tokens model_id output_tokens
       timestamp total_tokens
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :cache_creation_input_tokens, :cache_read_input_tokens, :event_id, :input_tokens,
-                :model_id, :output_tokens, :timestamp, :total_tokens
+    attr_reader :cache_creation_input_tokens,
+                :cache_read_input_tokens,
+                :event_id,
+                :input_tokens,
+                :model_id,
+                :output_tokens,
+                :timestamp,
+                :total_tokens
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -520,7 +515,13 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :chat_id, :events, :input_tokens, :message_id, :model, :output_tokens, :timestamp,
+    attr_reader :chat_id,
+                :events,
+                :input_tokens,
+                :message_id,
+                :model,
+                :output_tokens,
+                :timestamp,
                 :use_case
 
     def initialize(**attributes)
@@ -548,8 +549,7 @@ module OctridevVercel
       message_id: 'messageId'
     }.freeze
     REQUIRED_FIELDS = %i[chat_id message_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :chat_id, :chat_title, :message_id
@@ -580,8 +580,7 @@ module OctridevVercel
       run_id: 'runId'
     }.freeze
     REQUIRED_FIELDS = %i[deployment_id project_id run_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :deployment_id, :project_id, :project_name, :run_id

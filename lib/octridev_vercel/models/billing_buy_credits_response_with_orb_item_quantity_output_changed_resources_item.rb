@@ -17,8 +17,7 @@ module OctridevVercel
       resource_ids: 'resourceIds'
     }.freeze
     REQUIRED_FIELDS = %i[product_alias product_id quantity].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Resource IDs that were added.
@@ -63,8 +62,7 @@ module OctridevVercel
       start_date: 'startDate'
     }.freeze
     REQUIRED_FIELDS = %i[end_date start_date].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The exclusive end of the reference billing period.
@@ -228,8 +226,7 @@ module OctridevVercel
       removed_resource_ids: 'removedResourceIds'
     }.freeze
     REQUIRED_FIELDS = %i[added_resource_ids product_alias removed_resource_ids].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] The resource IDs to incrementally add. The
@@ -272,8 +269,7 @@ module OctridevVercel
       resource_ids: 'resourceIds'
     }.freeze
     REQUIRED_FIELDS = %i[product_alias product_id quantity].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] Resource IDs that were added.
@@ -318,8 +314,7 @@ module OctridevVercel
       start_date: 'startDate'
     }.freeze
     REQUIRED_FIELDS = %i[end_date start_date].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The exclusive end of the reference billing period.

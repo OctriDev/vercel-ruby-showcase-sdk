@@ -7,7 +7,7 @@ module OctridevVercel
   module FilterProjectEnvsDecrypt
     TRUE = 'true'
     FALSE = 'false'
-    VALUES = ['true', 'false'].freeze
+    VALUES = %w[true false].freeze
     def self.from_value(value)
       value
     end
@@ -526,7 +526,10 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :integration_configuration_id, :integration_id, :integration_product_id, :store_id,
+    attr_reader :integration_configuration_id,
+                :integration_id,
+                :integration_product_id,
+                :store_id,
                 :type
 
     def initialize(**attributes)
@@ -626,10 +629,25 @@ module OctridevVercel
       configuration_id content_hint created_by edge_config_id edge_config_token_id updated_by
     ].freeze
 
-    attr_reader :comment, :configuration_id, :content_hint, :created_at, :created_by,
-                :custom_environment_ids, :decrypted, :edge_config_id, :edge_config_token_id,
-                :git_branch, :id, :key, :security_issues, :system, :target, :type, :updated_at,
-                :updated_by, :value
+    attr_reader :comment,
+                :configuration_id,
+                :content_hint,
+                :created_at,
+                :created_by,
+                :custom_environment_ids,
+                :decrypted,
+                :edge_config_id,
+                :edge_config_token_id,
+                :git_branch,
+                :id,
+                :key,
+                :security_issues,
+                :system,
+                :target,
+                :type,
+                :updated_at,
+                :updated_by,
+                :value
     # @return [String] This is used to identify variables that have been migrated
     #   from type secret to sensitive.
     attr_reader :sunset_secret_id

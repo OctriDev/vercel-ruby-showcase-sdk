@@ -128,7 +128,7 @@ module OctridevVercel
       )
         Validation.if_given(type) { Validation.validate_length('type', type, max: 255) }
 
-        Validation.if_given(ttl) { Validation.validate_range('ttl', ttl, min: 60, max: 2147483647) }
+        Validation.if_given(ttl) { Validation.validate_range('ttl', ttl, min: 60, max: 2_147_483_647) }
 
         Validation.if_given(comment) { Validation.validate_length('comment', comment, max: 500) }
 

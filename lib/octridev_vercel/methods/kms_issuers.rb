@@ -27,7 +27,7 @@ module OctridevVercel
         message:,
         request_options: nil
       )
-        Validation.validate_length('message', message, max: 44000)
+        Validation.validate_length('message', message, max: 44_000)
         Validation.validate_pattern('message', message, '^[A-Za-z0-9+/]*={0,2}$')
 
         SdkClient.request(

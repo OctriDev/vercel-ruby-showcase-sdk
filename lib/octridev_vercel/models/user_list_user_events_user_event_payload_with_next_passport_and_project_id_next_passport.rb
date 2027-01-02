@@ -370,8 +370,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :is_downgrade, :is_reactivate, :is_trial_upgrade, :plan, :prev_plan, :prior_plan,
-                :removed_member_count, :removed_users, :timestamp, :user_agent
+    attr_reader :is_downgrade,
+                :is_reactivate,
+                :is_trial_upgrade,
+                :plan,
+                :prev_plan,
+                :prior_plan,
+                :removed_member_count,
+                :removed_users,
+                :timestamp,
+                :user_agent
     # @return [UserEventPayloadWithIsDowngradeWithoutActorIdAutomated] Whether the
     #   plan change was system-initiated rather than human-initiated.
     attr_reader :automated
@@ -436,8 +444,17 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :is_downgrade, :is_reactivate, :is_trial_upgrade, :plan, :prev_plan, :prior_plan,
-                :removed_member_count, :removed_users, :timestamp, :user_agent, :actor_name,
+    attr_reader :is_downgrade,
+                :is_reactivate,
+                :is_trial_upgrade,
+                :plan,
+                :prev_plan,
+                :prior_plan,
+                :removed_member_count,
+                :removed_users,
+                :timestamp,
+                :user_agent,
+                :actor_name,
                 :actor_type
     # @return [UserEventPayloadAdminWithPlanAutomated] Whether the plan change was
     #   system-initiated rather than human-initiated.
@@ -507,8 +524,7 @@ module OctridevVercel
       previous_preview_deployment_suffix: 'previousPreviewDeploymentSuffix'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[preview_deployment_suffix previous_preview_deployment_suffix].freeze
 
     attr_reader :preview_deployment_suffix, :previous_preview_deployment_suffix
@@ -580,8 +596,7 @@ module OctridevVercel
       vercel_region: 'vercelRegion'
     }.freeze
     REQUIRED_FIELDS = %i[aws_service_name configuration_id id name vercel_region].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :aws_service_name, :configuration_id, :id, :name, :private_dns_names, :vercel_region
@@ -651,8 +666,7 @@ module OctridevVercel
       vercel_region: 'vercelRegion'
     }.freeze
     REQUIRED_FIELDS = %i[aws_service_name id name project_id vercel_region].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :aws_service_name, :id, :name, :private_dns_names, :project_id, :vercel_region

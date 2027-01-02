@@ -8,7 +8,7 @@ module OctridevVercel
     RUNNING = 'running'
     STOPPING = 'stopping'
     STOPPED = 'stopped'
-    VALUES = ['running', 'stopping', 'stopped'].freeze
+    VALUES = %w[running stopping stopped].freeze
     def self.from_value(value)
       value
     end
@@ -18,6 +18,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Array)
+
       raise SdkValidationError.new(
         'ListNamedSandboxesTags',
         'variant',
@@ -29,7 +30,7 @@ module OctridevVercel
   module ListSessionSnapshotsSortOrder
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -38,7 +39,7 @@ module OctridevVercel
   module ListSessionsSortOrder
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -280,7 +281,7 @@ module OctridevVercel
   module NamedSandboxArchitecture
     AMD64 = 'amd64'
     ARM64 = 'arm64'
-    VALUES = ['amd64', 'arm64'].freeze
+    VALUES = %w[amd64 arm64].freeze
     def self.from_value(value)
       value
     end
@@ -306,9 +307,9 @@ module OctridevVercel
     SIN1 = 'sin1'
     SYD1 = 'syd1'
     YUL1 = 'yul1'
-    VALUES = [
-      'arn1', 'bom1', 'cdg1', 'cle1', 'cpt1', 'dub1', 'fra1', 'gru1', 'hkg1', 'hnd1', 'iad1', 'icn1',
-      'kix1', 'lhr1', 'pdx1', 'sfo1', 'sin1', 'syd1', 'yul1'
+    VALUES = %w[
+      arn1 bom1 cdg1 cle1 cpt1 dub1 fra1 gru1 hkg1 hnd1 iad1 icn1
+      kix1 lhr1 pdx1 sfo1 sin1 syd1 yul1
     ].freeze
     def self.from_value(value)
       value
@@ -328,7 +329,7 @@ module OctridevVercel
     READ_ONLY = 'read-only'
     READ_WRITE = 'read-write'
     SNAPSHOT = 'snapshot'
-    VALUES = ['read-only', 'read-write', 'snapshot'].freeze
+    VALUES = %w[read-only read-write snapshot].freeze
     def self.from_value(value)
       value
     end
@@ -340,7 +341,7 @@ module OctridevVercel
     DEFAULT_ALLOW = 'default-allow'
     DEFAULT_DENY = 'default-deny'
     DENY_ALL = 'deny-all'
-    VALUES = ['allow-all', 'custom', 'default-allow', 'default-deny', 'deny-all'].freeze
+    VALUES = %w[allow-all custom default-allow default-deny deny-all].freeze
     def self.from_value(value)
       value
     end
@@ -359,7 +360,7 @@ module OctridevVercel
     RUNNING = 'running'
     STOPPED = 'stopped'
     STOPPING = 'stopping'
-    VALUES = ['running', 'stopped', 'stopping'].freeze
+    VALUES = %w[running stopped stopping].freeze
     def self.from_value(value)
       value
     end
@@ -486,8 +487,7 @@ module OctridevVercel
       stream: 'stream'
     }.freeze
     REQUIRED_FIELDS = %i[data stream].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :data, :stream
@@ -547,8 +547,7 @@ module OctridevVercel
       header_names: 'headerNames'
     }.freeze
     REQUIRED_FIELDS = %i[domain].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The domain (or pattern) that this injection rule applies
@@ -637,7 +636,7 @@ module OctridevVercel
     ALLOW_ALL = 'allow-all'
     CUSTOM = 'custom'
     DENY_ALL = 'deny-all'
-    VALUES = ['allow-all', 'custom', 'deny-all'].freeze
+    VALUES = %w[allow-all custom deny-all].freeze
     def self.from_value(value)
       value
     end

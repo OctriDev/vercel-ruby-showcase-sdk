@@ -28,8 +28,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created, :date, :deployment_id, :id, :info, :proxy, :request_id, :serial,
-                :status_code, :text
+    attr_reader :created,
+                :date,
+                :deployment_id,
+                :id,
+                :info,
+                :proxy,
+                :request_id,
+                :serial,
+                :status_code,
+                :text
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)
@@ -97,8 +105,7 @@ module OctridevVercel
       type: 'type'
     }.freeze
     REQUIRED_FIELDS = %i[name type].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :entrypoint, :name, :path, :ready_state, :service_name, :step, :type
@@ -173,8 +180,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -205,8 +211,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :action, :code, :link, :message
@@ -292,7 +297,7 @@ module OctridevVercel
     PRERENDER = 'PRERENDER'
     REVALIDATED = 'REVALIDATED'
     STALE = 'STALE'
-    VALUES = ['BYPASS', 'HIT', 'MISS', 'PRERENDER', 'REVALIDATED', 'STALE'].freeze
+    VALUES = %w[BYPASS HIT MISS PRERENDER REVALIDATED STALE].freeze
     def self.from_value(value)
       value
     end
@@ -304,7 +309,7 @@ module OctridevVercel
     DENY = 'deny'
     LOG = 'log'
     RATE_LIMIT = 'rate_limit'
-    VALUES = ['bypass', 'challenge', 'deny', 'log', 'rate_limit'].freeze
+    VALUES = %w[bypass challenge deny log rate_limit].freeze
     def self.from_value(value)
       value
     end
@@ -323,9 +328,9 @@ module OctridevVercel
     REPORT = 'report'
     STDERR = 'stderr'
     STDOUT = 'stdout'
-    VALUES = [
-      'command', 'delimiter', 'deployment-state', 'edge-function-invocation', 'exit', 'fatal',
-      'metric', 'middleware', 'middleware-invocation', 'report', 'stderr', 'stdout'
+    VALUES = %w[
+      command delimiter deployment-state edge-function-invocation exit fatal
+      metric middleware middleware-invocation report stderr stdout
     ].freeze
     def self.from_value(value)
       value
@@ -335,7 +340,7 @@ module OctridevVercel
   module GetDeploymentEventsResponseItemWithIdLevel
     ERROR = 'error'
     WARNING = 'warning'
-    VALUES = ['error', 'warning'].freeze
+    VALUES = %w[error warning].freeze
     def self.from_value(value)
       value
     end
@@ -354,9 +359,9 @@ module OctridevVercel
     REPORT = 'report'
     STDERR = 'stderr'
     STDOUT = 'stdout'
-    VALUES = [
-      'command', 'delimiter', 'deployment-state', 'edge-function-invocation', 'exit', 'fatal',
-      'metric', 'middleware', 'middleware-invocation', 'report', 'stderr', 'stdout'
+    VALUES = %w[
+      command delimiter deployment-state edge-function-invocation exit fatal
+      metric middleware middleware-invocation report stderr stdout
     ].freeze
     def self.from_value(value)
       value
@@ -375,6 +380,7 @@ module OctridevVercel
     def self.from_hash(hash)
       return hash if hash.is_a?(::Numeric)
       return hash if hash.is_a?(::String)
+
       raise SdkValidationError.new(
         'GetDeploymentEventsStatusCode',
         'variant',
@@ -391,8 +397,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -423,8 +428,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :action, :code, :link, :message
@@ -458,8 +462,7 @@ module OctridevVercel
       time_to_ready: 'timeToReady'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] Unix timestamp in milliseconds when the build container
@@ -581,8 +584,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :code, :message
@@ -613,8 +615,7 @@ module OctridevVercel
       message: 'message'
     }.freeze
     REQUIRED_FIELDS = %i[code message].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :action, :code, :link, :message

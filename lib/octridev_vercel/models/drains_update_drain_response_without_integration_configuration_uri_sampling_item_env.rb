@@ -7,7 +7,7 @@ module OctridevVercel
   module UpdateDrainResponseWithoutIntegrationConfigurationUriSamplingItemEnv
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -61,7 +61,7 @@ module OctridevVercel
     DISABLED = 'disabled'
     ENABLED = 'enabled'
     ERRORED = 'errored'
-    VALUES = ['disabled', 'enabled', 'errored'].freeze
+    VALUES = %w[disabled enabled errored].freeze
     def self.from_value(value)
       value
     end
@@ -70,7 +70,7 @@ module OctridevVercel
   module UpdateDrainResponseWithIntegrationConfigurationUriDeliveryHttpCompression
     GZIP = 'gzip'
     NONE = 'none'
-    VALUES = ['gzip', 'none'].freeze
+    VALUES = %w[gzip none].freeze
     def self.from_value(value)
       value
     end
@@ -79,7 +79,7 @@ module OctridevVercel
   module UpdateDrainResponseWithIntegrationConfigurationUriDeliveryHttpEncoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -110,7 +110,7 @@ module OctridevVercel
   module UpdateDrainResponseWithIntegrationConfigurationUriDeliveryOtlphttpEncoding
     JSON = 'json'
     PROTO = 'proto'
-    VALUES = ['json', 'proto'].freeze
+    VALUES = %w[json proto].freeze
     def self.from_value(value)
       value
     end
@@ -163,7 +163,7 @@ module OctridevVercel
   module UpdateDrainResponseWithIntegrationConfigurationUriDeliveryS3Encoding
     JSON = 'json'
     NDJSON = 'ndjson'
-    VALUES = ['json', 'ndjson'].freeze
+    VALUES = %w[json ndjson].freeze
     def self.from_value(value)
       value
     end
@@ -185,9 +185,9 @@ module OctridevVercel
     PRIVATE = 'private'
     PUBLIC_READ = 'public-read'
     PUBLIC_READ_WRITE = 'public-read-write'
-    VALUES = [
-      'authenticated-read', 'aws-exec-read', 'bucket-owner-full-control', 'bucket-owner-read',
-      'private', 'public-read', 'public-read-write'
+    VALUES = %w[
+      authenticated-read aws-exec-read bucket-owner-full-control bucket-owner-read
+      private public-read public-read-write
     ].freeze
     def self.from_value(value)
       value
@@ -246,9 +246,9 @@ module OctridevVercel
     DISABLED_BY_OWNER = 'disabled-by-owner'
     FEATURE_NOT_AVAILABLE = 'feature-not-available'
     LIMITS_EXCEEDED = 'limits-exceeded'
-    VALUES = [
-      'account-plan-downgrade', 'disabled-by-admin', 'disabled-by-owner', 'feature-not-available',
-      'limits-exceeded'
+    VALUES = %w[
+      account-plan-downgrade disabled-by-admin disabled-by-owner feature-not-available
+      limits-exceeded
     ].freeze
     def self.from_value(value)
       value
@@ -258,7 +258,7 @@ module OctridevVercel
   module UpdateDrainResponseWithIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -281,7 +281,7 @@ module OctridevVercel
     LAMBDA = 'lambda'
     REDIRECT = 'redirect'
     STATIC = 'static'
-    VALUES = ['build', 'edge', 'external', 'firewall', 'lambda', 'redirect', 'static'].freeze
+    VALUES = %w[build edge external firewall lambda redirect static].freeze
     def self.from_value(value)
       value
     end
@@ -340,7 +340,7 @@ module OctridevVercel
   module UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy
     DRAIN = 'drain'
     INTEGRATION = 'integration'
-    VALUES = ['drain', 'integration'].freeze
+    VALUES = %w[drain integration].freeze
     def self.from_value(value)
       value
     end
@@ -363,7 +363,7 @@ module OctridevVercel
   module UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeManagedBy
     DRAIN = 'drain'
     INTEGRATION = 'integration'
-    VALUES = ['drain', 'integration'].freeze
+    VALUES = %w[drain integration].freeze
     def self.from_value(value)
       value
     end
@@ -372,7 +372,7 @@ module OctridevVercel
   module UpdateDrainResponseWithIntegrationConfigurationUriSamplingItemEnv
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['preview', 'production'].freeze
+    VALUES = %w[preview production].freeze
     def self.from_value(value)
       value
     end
@@ -426,7 +426,7 @@ module OctridevVercel
     DISABLED = 'disabled'
     ENABLED = 'enabled'
     ERRORED = 'errored'
-    VALUES = ['disabled', 'enabled', 'errored'].freeze
+    VALUES = %w[disabled enabled errored].freeze
     def self.from_value(value)
       value
     end

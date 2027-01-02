@@ -259,9 +259,21 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :invocation_id, :attempt, :team_id, :source, :created_at, :repository_key, :ref,
-                    :commit_sha, :skipped, :bootstrapping_started, :bootstrapping_failed,
-                    :sandbox_snapshotted, :sandbox_named, :job_definitions_created, :completed,
+        attr_reader :invocation_id,
+                    :attempt,
+                    :team_id,
+                    :source,
+                    :created_at,
+                    :repository_key,
+                    :ref,
+                    :commit_sha,
+                    :skipped,
+                    :bootstrapping_started,
+                    :bootstrapping_failed,
+                    :sandbox_snapshotted,
+                    :sandbox_named,
+                    :job_definitions_created,
+                    :completed,
                     :status
         # @return [GetVercelCiInvocationTreeResponseInvocationSetupConclusion] The
         #   terminal setup result. Omitted while invocation setup is still running.
@@ -325,7 +337,12 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :invocation_id, :invocation_attempt, :job_definition_id, :kind, :name, :command,
+        attr_reader :invocation_id,
+                    :invocation_attempt,
+                    :job_definition_id,
+                    :kind,
+                    :name,
+                    :command,
                     :created_at
 
         def initialize(**attributes)
@@ -351,8 +368,7 @@ module OctridevVercel
           started_at: 'startedAt'
         }.freeze
         REQUIRED_FIELDS = %i[started_at].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :started_at
@@ -431,8 +447,13 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :invocation_id, :invocation_attempt, :job_definition_id, :attempt, :created_at,
-                    :started, :completed
+        attr_reader :invocation_id,
+                    :invocation_attempt,
+                    :job_definition_id,
+                    :attempt,
+                    :created_at,
+                    :started,
+                    :completed
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -476,9 +497,16 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :invocation_id, :invocation_attempt, :job_definition_id, :job_run_attempt,
-                    :task_definition_id, :name, :package_directory, :operation,
-                    :dependency_task_definition_ids, :created_at
+        attr_reader :invocation_id,
+                    :invocation_attempt,
+                    :job_definition_id,
+                    :job_run_attempt,
+                    :task_definition_id,
+                    :name,
+                    :package_directory,
+                    :operation,
+                    :dependency_task_definition_ids,
+                    :created_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -503,8 +531,7 @@ module OctridevVercel
           started_at: 'startedAt'
         }.freeze
         REQUIRED_FIELDS = %i[started_at].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :started_at

@@ -34,10 +34,25 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :browser_name, :country, :device_type, :environment, :flags, :os_name,
-                    :project_id, :project_name, :referrer_hostname, :request_hostname, :request_path,
-                    :route, :utm_campaign, :utm_content, :utm_medium, :utm_source, :utm_term,
-                    :visitor_id, :timestamp
+        attr_reader :browser_name,
+                    :country,
+                    :device_type,
+                    :environment,
+                    :flags,
+                    :os_name,
+                    :project_id,
+                    :project_name,
+                    :referrer_hostname,
+                    :request_hostname,
+                    :request_path,
+                    :route,
+                    :utm_campaign,
+                    :utm_content,
+                    :utm_medium,
+                    :utm_source,
+                    :utm_term,
+                    :visitor_id,
+                    :timestamp
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -83,13 +98,26 @@ module OctridevVercel
           referrer_hostname request_hostname request_path route utm_campaign utm_content utm_medium
           utm_source utm_term visitor_id
         ].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :browser_name, :country, :device_type, :environment, :flags, :os_name,
-                    :project_id, :project_name, :referrer_hostname, :request_hostname, :request_path,
-                    :route, :utm_campaign, :utm_content, :utm_medium, :utm_source, :utm_term,
+        attr_reader :browser_name,
+                    :country,
+                    :device_type,
+                    :environment,
+                    :flags,
+                    :os_name,
+                    :project_id,
+                    :project_name,
+                    :referrer_hostname,
+                    :request_hostname,
+                    :request_path,
+                    :route,
+                    :utm_campaign,
+                    :utm_content,
+                    :utm_medium,
+                    :utm_source,
+                    :utm_term,
                     :visitor_id
         # @return [Hash{String => Object}] Keys the schema admits beside the declared fields.
         attr_reader :additional_properties
@@ -127,10 +155,10 @@ module OctridevVercel
         UTM_MEDIUM = 'utmMedium'
         UTM_SOURCE = 'utmSource'
         UTM_TERM = 'utmTerm'
-        VALUES = [
-          'browserName', 'country', 'deviceType', 'environment', 'flags', 'osName',
-          'referrerHostname', 'requestPath', 'route', 'utmCampaign', 'utmContent', 'utmMedium',
-          'utmSource', 'utmTerm'
+        VALUES = %w[
+          browserName country deviceType environment flags osName
+          referrerHostname requestPath route utmCampaign utmContent utmMedium
+          utmSource utmTerm
         ].freeze
         def self.from_value(value)
           value
@@ -239,10 +267,27 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :browser_name, :country, :device_type, :environment, :event_data, :event_name,
-                    :flags, :os_name, :project_id, :project_name, :referrer_hostname,
-                    :request_hostname, :request_path, :route, :utm_campaign, :utm_content,
-                    :utm_medium, :utm_source, :utm_term, :visitor_id, :timestamp
+        attr_reader :browser_name,
+                    :country,
+                    :device_type,
+                    :environment,
+                    :event_data,
+                    :event_name,
+                    :flags,
+                    :os_name,
+                    :project_id,
+                    :project_name,
+                    :referrer_hostname,
+                    :request_hostname,
+                    :request_path,
+                    :route,
+                    :utm_campaign,
+                    :utm_content,
+                    :utm_medium,
+                    :utm_source,
+                    :utm_term,
+                    :visitor_id,
+                    :timestamp
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -290,14 +335,29 @@ module OctridevVercel
           project_id project_name referrer_hostname request_hostname request_path route utm_campaign
           utm_content utm_medium utm_source utm_term visitor_id
         ].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :browser_name, :country, :device_type, :environment, :event_data, :event_name,
-                    :flags, :os_name, :project_id, :project_name, :referrer_hostname,
-                    :request_hostname, :request_path, :route, :utm_campaign, :utm_content,
-                    :utm_medium, :utm_source, :utm_term, :visitor_id
+        attr_reader :browser_name,
+                    :country,
+                    :device_type,
+                    :environment,
+                    :event_data,
+                    :event_name,
+                    :flags,
+                    :os_name,
+                    :project_id,
+                    :project_name,
+                    :referrer_hostname,
+                    :request_hostname,
+                    :request_path,
+                    :route,
+                    :utm_campaign,
+                    :utm_content,
+                    :utm_medium,
+                    :utm_source,
+                    :utm_term,
+                    :visitor_id
         # @return [Hash{String => Object}] Keys the schema admits beside the declared fields.
         attr_reader :additional_properties
 
@@ -336,10 +396,10 @@ module OctridevVercel
         UTM_MEDIUM = 'utmMedium'
         UTM_SOURCE = 'utmSource'
         UTM_TERM = 'utmTerm'
-        VALUES = [
-          'browserName', 'country', 'deviceType', 'environment', 'eventData', 'eventName', 'flags',
-          'osName', 'referrerHostname', 'requestPath', 'route', 'utmCampaign', 'utmContent',
-          'utmMedium', 'utmSource', 'utmTerm'
+        VALUES = %w[
+          browserName country deviceType environment eventData eventName flags
+          osName referrerHostname requestPath route utmCampaign utmContent
+          utmMedium utmSource utmTerm
         ].freeze
         def self.from_value(value)
           value
@@ -425,8 +485,7 @@ module OctridevVercel
           until_: 'until'
         }.freeze
         REQUIRED_FIELDS = %i[since until_].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :filter, :since, :until_
@@ -493,8 +552,7 @@ module OctridevVercel
           until_: 'until'
         }.freeze
         REQUIRED_FIELDS = %i[since until_].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :filter, :since, :until_

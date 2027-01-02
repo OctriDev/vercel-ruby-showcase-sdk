@@ -11,8 +11,7 @@ module OctridevVercel
       webhook_secret: 'webhookSecret'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_secret].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Photon project ID.
@@ -64,7 +63,7 @@ module OctridevVercel
   module ConnectConnectorCreateDataRequestTypeOauthServerConfigJwksKeysItemUse
     SIG = 'sig'
     ENC = 'enc'
-    VALUES = ['sig', 'enc'].freeze
+    VALUES = %w[sig enc].freeze
     def self.from_value(value)
       value
     end
@@ -73,7 +72,7 @@ module OctridevVercel
   module ConnectConnectorCreateDataRequestTypeApiKeySubjectType
     APP = 'app'
     USER = 'user'
-    VALUES = ['app', 'user'].freeze
+    VALUES = %w[app user].freeze
     def self.from_value(value)
       value
     end
@@ -84,7 +83,7 @@ module OctridevVercel
     ORGANIZATION_2 = 'organization'
     USER = 'User'
     ORGANIZATION = 'Organization'
-    VALUES = ['user', 'organization', 'User', 'Organization'].freeze
+    VALUES = %w[user organization User Organization].freeze
     def self.from_value(value)
       value
     end
@@ -93,7 +92,7 @@ module OctridevVercel
   module ConnectConnectorCreateDataRequestTypeSlackShortcutsItemType
     GLOBAL = 'global'
     MESSAGE = 'message'
-    VALUES = ['global', 'message'].freeze
+    VALUES = %w[global message].freeze
     def self.from_value(value)
       value
     end
@@ -139,7 +138,7 @@ module OctridevVercel
     DEVELOPMENT = 'development'
     PREVIEW = 'preview'
     PRODUCTION = 'production'
-    VALUES = ['development', 'preview', 'production'].freeze
+    VALUES = %w[development preview production].freeze
     def self.from_value(value)
       value
     end
@@ -196,6 +195,7 @@ module OctridevVercel
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -699,7 +699,7 @@ module OctridevVercel
   module ConnectConnectorCreateResultCreationMode
     MANAGED = 'managed'
     MANUAL = 'manual'
-    VALUES = ['managed', 'manual'].freeze
+    VALUES = %w[managed manual].freeze
     def self.from_value(value)
       value
     end

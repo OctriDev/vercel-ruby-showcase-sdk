@@ -309,8 +309,19 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :created_at, :created_by, :data, :description, :hint, :id, :label, :project_id, :slug,
-                :type_name, :updated_at, :used_by_flags, :used_by_segments
+    attr_reader :created_at,
+                :created_by,
+                :data,
+                :description,
+                :hint,
+                :id,
+                :label,
+                :project_id,
+                :slug,
+                :type_name,
+                :updated_at,
+                :used_by_flags,
+                :used_by_segments
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

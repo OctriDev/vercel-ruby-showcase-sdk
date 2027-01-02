@@ -146,9 +146,11 @@ module OctridevVercel
             )
             items = SdkClient.page_value(page, :data) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :pagination, :next_)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -188,10 +190,12 @@ module OctridevVercel
             )
             items = SdkClient.page_value(page, :data) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :pagination, :next_)
             has_more = !next_cursor.nil?
             y << ListFlagsV2Page.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end
@@ -327,9 +331,11 @@ module OctridevVercel
             )
             items = SdkClient.page_value(page, :data) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :pagination, :next_)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -365,10 +371,12 @@ module OctridevVercel
             )
             items = SdkClient.page_value(page, :data) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :pagination, :next_)
             has_more = !next_cursor.nil?
             y << ListFlagsPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end
@@ -419,7 +427,7 @@ module OctridevVercel
       )
         Validation.validate_pattern('slug', slug2, '^[a-zA-Z0-9_-]{1,512}$')
 
-        Validation.if_given(seed) { Validation.validate_range('seed', seed, min: 0, max: 100000) }
+        Validation.if_given(seed) { Validation.validate_range('seed', seed, min: 0, max: 100_000) }
 
         Validation.if_given(maintainer_ids) { Validation.validate_items('maintainerIds', maintainer_ids, max: 5) }
 

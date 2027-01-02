@@ -12,8 +12,7 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[label value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :label, :value
@@ -120,12 +119,15 @@ module OctridevVercel
         REQUIRED_FIELDS = %i[
           active_flag_count archived_flag_count pack_size_in_bytes segment_count
         ].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :active_flag_count, :archived_flag_count, :config_updated_at, :pack_revision,
-                    :pack_size_in_bytes, :segment_count
+        attr_reader :active_flag_count,
+                    :archived_flag_count,
+                    :config_updated_at,
+                    :pack_revision,
+                    :pack_size_in_bytes,
+                    :segment_count
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -176,8 +178,15 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :created_at, :enabled, :entities, :environments, :metadata, :owner_id,
-                    :project_id, :type_name, :updated_at
+        attr_reader :created_at,
+                    :enabled,
+                    :entities,
+                    :environments,
+                    :metadata,
+                    :owner_id,
+                    :project_id,
+                    :type_name,
+                    :updated_at
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -202,8 +211,7 @@ module OctridevVercel
           next_: 'next'
         }.freeze
         REQUIRED_FIELDS = %i[next_].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[next_].freeze
 
         attr_reader :next_
@@ -228,6 +236,7 @@ module OctridevVercel
 
       class ListTeamFlagsV2Response
         include ::Enumerable
+
         FIELDS = {
           pagination: 'pagination',
           data: 'data'
@@ -273,8 +282,7 @@ module OctridevVercel
           next_: 'next'
         }.freeze
         REQUIRED_FIELDS = %i[next_].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[next_].freeze
 
         attr_reader :next_
@@ -299,6 +307,7 @@ module OctridevVercel
 
       class ListTeamFlagsResponse
         include ::Enumerable
+
         FIELDS = {
           data: 'data',
           pagination: 'pagination'
@@ -344,8 +353,7 @@ module OctridevVercel
           ignore_case: 'ignoreCase'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :ignore_case

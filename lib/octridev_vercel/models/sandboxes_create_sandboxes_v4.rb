@@ -233,8 +233,7 @@ module OctridevVercel
       deny: 'deny'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :allow, :deny
@@ -305,7 +304,7 @@ module OctridevVercel
     CUSTOM = 'custom'
     DEFAULT_ALLOW = 'default-allow'
     DEFAULT_DENY = 'default-deny'
-    VALUES = ['allow-all', 'deny-all', 'custom', 'default-allow', 'default-deny'].freeze
+    VALUES = %w[allow-all deny-all custom default-allow default-deny].freeze
     def self.from_value(value)
       value
     end
@@ -321,8 +320,7 @@ module OctridevVercel
       revision: 'revision'
     }.freeze
     REQUIRED_FIELDS = %i[type url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[type].freeze
 
     # @return [Object] Indicates the source is a Git repository.
@@ -367,8 +365,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[type url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[type].freeze
 
     # @return [Object] Indicates the source is a tarball.
@@ -400,8 +397,7 @@ module OctridevVercel
       snapshot_id: 'snapshotId'
     }.freeze
     REQUIRED_FIELDS = %i[type snapshot_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[type].freeze
 
     # @return [Object] Indicates the source is a snapshot.
@@ -594,8 +590,7 @@ module OctridevVercel
       stream: 'stream'
     }.freeze
     REQUIRED_FIELDS = %i[data stream].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :data, :stream
@@ -644,7 +639,7 @@ module OctridevVercel
   module GetSessionCommandWait
     TRUE = 'true'
     FALSE = 'false'
-    VALUES = ['true', 'false'].freeze
+    VALUES = %w[true false].freeze
     def self.from_value(value)
       value
     end
@@ -654,7 +649,7 @@ module OctridevVercel
     CREATED_AT = 'createdAt'
     UPDATED_AT = 'updatedAt'
     NAME = 'name'
-    VALUES = ['createdAt', 'updatedAt', 'name'].freeze
+    VALUES = %w[createdAt updatedAt name].freeze
     def self.from_value(value)
       value
     end
@@ -663,7 +658,7 @@ module OctridevVercel
   module ListDrivesSortOrder
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -674,7 +669,7 @@ module OctridevVercel
     NAME = 'name'
     STATUS_UPDATED_AT = 'statusUpdatedAt'
     CURRENT_SNAPSHOT_ID = 'currentSnapshotId'
-    VALUES = ['createdAt', 'name', 'statusUpdatedAt', 'currentSnapshotId'].freeze
+    VALUES = %w[createdAt name statusUpdatedAt currentSnapshotId].freeze
     def self.from_value(value)
       value
     end
@@ -683,7 +678,7 @@ module OctridevVercel
   module ListNamedSandboxesSortOrder
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end

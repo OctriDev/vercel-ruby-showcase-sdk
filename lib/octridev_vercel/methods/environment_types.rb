@@ -13,8 +13,7 @@ module OctridevVercel
           comment: 'comment'
         }.freeze
         REQUIRED_FIELDS = %i[key value].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The name of the Shared Environment Variable
@@ -225,12 +224,20 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[code message].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :action, :code, :env_var_id, :env_var_key, :git_branch, :key, :link, :message,
-                    :project, :target, :value
+        attr_reader :action,
+                    :code,
+                    :env_var_id,
+                    :env_var_key,
+                    :git_branch,
+                    :key,
+                    :link,
+                    :message,
+                    :project,
+                    :target,
+                    :value
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -445,6 +452,7 @@ module OctridevVercel
 
       class ListSharedEnvVariableResponse
         include ::Enumerable
+
         FIELDS = {
           data: 'data',
           pagination: 'pagination'
@@ -496,8 +504,7 @@ module OctridevVercel
           updates: 'updates'
         }.freeze
         REQUIRED_FIELDS = %i[updates].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Hash] An object where each key is an environment variable ID (not
@@ -537,12 +544,20 @@ module OctridevVercel
           value: 'value'
         }.freeze
         REQUIRED_FIELDS = %i[code message].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :action, :code, :env_var_id, :env_var_key, :git_branch, :key, :link, :message,
-                    :project, :target, :value
+        attr_reader :action,
+                    :code,
+                    :env_var_id,
+                    :env_var_key,
+                    :git_branch,
+                    :key,
+                    :link,
+                    :message,
+                    :project,
+                    :target,
+                    :value
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)

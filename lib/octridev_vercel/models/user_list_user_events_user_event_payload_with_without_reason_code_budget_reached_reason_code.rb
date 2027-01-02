@@ -7,7 +7,7 @@ module OctridevVercel
   module UserEventPayloadWithReasonCodeWithoutReasonCodeBudgetReachedReasonCode
     BACKOFFICE = 'BACKOFFICE'
     PUBLIC_API = 'PUBLIC_API'
-    VALUES = ['BACKOFFICE', 'PUBLIC_API'].freeze
+    VALUES = %w[BACKOFFICE PUBLIC_API].freeze
     def self.from_value(value)
       value
     end
@@ -151,8 +151,8 @@ module OctridevVercel
     GOOGLE = 'google'
     OTP = 'otp'
     SAML = 'saml'
-    VALUES = [
-      'apple', 'bitbucket', 'chatgpt', 'email', 'github', 'gitlab', 'google', 'otp', 'saml'
+    VALUES = %w[
+      apple bitbucket chatgpt email github gitlab google otp saml
     ].freeze
     def self.from_value(value)
       value
@@ -255,7 +255,7 @@ module OctridevVercel
     PLATFORM = 'platform'
     PLUS = 'plus'
     UNBUNDLED = 'unbundled'
-    VALUES = ['flex', 'legacy', 'platform', 'plus', 'unbundled'].freeze
+    VALUES = %w[flex legacy platform plus unbundled].freeze
     def self.from_value(value)
       value
     end
@@ -265,7 +265,7 @@ module OctridevVercel
     ORGANIZATION = 'organization'
     PROJECT = 'project'
     TEAM = 'team'
-    VALUES = ['organization', 'project', 'team'].freeze
+    VALUES = %w[organization project team].freeze
     def self.from_value(value)
       value
     end
@@ -312,7 +312,7 @@ module OctridevVercel
     PLATFORM = 'platform'
     PLUS = 'plus'
     UNBUNDLED = 'unbundled'
-    VALUES = ['flex', 'legacy', 'platform', 'plus', 'unbundled'].freeze
+    VALUES = %w[flex legacy platform plus unbundled].freeze
     def self.from_value(value)
       value
     end
@@ -322,7 +322,7 @@ module OctridevVercel
     ORGANIZATION = 'organization'
     PROJECT = 'project'
     TEAM = 'team'
-    VALUES = ['organization', 'project', 'team'].freeze
+    VALUES = %w[organization project team].freeze
     def self.from_value(value)
       value
     end
@@ -348,7 +348,7 @@ module OctridevVercel
   module UserEventPayloadWithRetentionRetentionCeilingMode
     DAYS = 'days'
     UNTIL_REQUESTED = 'until-requested'
-    VALUES = ['days', 'until-requested'].freeze
+    VALUES = %w[days until-requested].freeze
     def self.from_value(value)
       value
     end
@@ -357,7 +357,7 @@ module OctridevVercel
   module UserEventPayloadWithRetentionRetentionDefaultMode
     DAYS = 'days'
     UNTIL_REQUESTED = 'until-requested'
-    VALUES = ['days', 'until-requested'].freeze
+    VALUES = %w[days until-requested].freeze
     def self.from_value(value)
       value
     end
@@ -387,7 +387,7 @@ module OctridevVercel
     PLATFORM = 'platform'
     PLUS = 'plus'
     UNBUNDLED = 'unbundled'
-    VALUES = ['flex', 'legacy', 'platform', 'plus', 'unbundled'].freeze
+    VALUES = %w[flex legacy platform plus unbundled].freeze
     def self.from_value(value)
       value
     end
@@ -397,7 +397,7 @@ module OctridevVercel
     ORGANIZATION = 'organization'
     PROJECT = 'project'
     TEAM = 'team'
-    VALUES = ['organization', 'project', 'team'].freeze
+    VALUES = %w[organization project team].freeze
     def self.from_value(value)
       value
     end
@@ -444,7 +444,7 @@ module OctridevVercel
     PLATFORM = 'platform'
     PLUS = 'plus'
     UNBUNDLED = 'unbundled'
-    VALUES = ['flex', 'legacy', 'platform', 'plus', 'unbundled'].freeze
+    VALUES = %w[flex legacy platform plus unbundled].freeze
     def self.from_value(value)
       value
     end
@@ -454,7 +454,7 @@ module OctridevVercel
     ORGANIZATION = 'organization'
     PROJECT = 'project'
     TEAM = 'team'
-    VALUES = ['organization', 'project', 'team'].freeze
+    VALUES = %w[organization project team].freeze
     def self.from_value(value)
       value
     end
@@ -501,7 +501,7 @@ module OctridevVercel
     PLATFORM = 'platform'
     PLUS = 'plus'
     UNBUNDLED = 'unbundled'
-    VALUES = ['flex', 'legacy', 'platform', 'plus', 'unbundled'].freeze
+    VALUES = %w[flex legacy platform plus unbundled].freeze
     def self.from_value(value)
       value
     end
@@ -511,7 +511,7 @@ module OctridevVercel
     ORGANIZATION = 'organization'
     PROJECT = 'project'
     TEAM = 'team'
-    VALUES = ['organization', 'project', 'team'].freeze
+    VALUES = %w[organization project team].freeze
     def self.from_value(value)
       value
     end
@@ -537,7 +537,7 @@ module OctridevVercel
   module UserEventPayloadWithStoreTypeStoreType
     POSTGRES = 'postgres'
     REDIS = 'redis'
-    VALUES = ['postgres', 'redis'].freeze
+    VALUES = %w[postgres redis].freeze
     def self.from_value(value)
       value
     end
@@ -549,7 +549,7 @@ module OctridevVercel
     INTEGRATION = 'integration'
     POSTGRES = 'postgres'
     REDIS = 'redis'
-    VALUES = ['blob', 'edge-config', 'integration', 'postgres', 'redis'].freeze
+    VALUES = %w[blob edge-config integration postgres redis].freeze
     def self.from_value(value)
       value
     end
@@ -561,7 +561,7 @@ module OctridevVercel
     INTEGRATION = 'integration'
     POSTGRES = 'postgres'
     REDIS = 'redis'
-    VALUES = ['blob', 'edge-config', 'integration', 'postgres', 'redis'].freeze
+    VALUES = %w[blob edge-config integration postgres redis].freeze
     def self.from_value(value)
       value
     end
@@ -573,7 +573,7 @@ module OctridevVercel
     INTEGRATION = 'integration'
     POSTGRES = 'postgres'
     REDIS = 'redis'
-    VALUES = ['blob', 'edge-config', 'integration', 'postgres', 'redis'].freeze
+    VALUES = %w[blob edge-config integration postgres redis].freeze
     def self.from_value(value)
       value
     end
@@ -582,7 +582,7 @@ module OctridevVercel
   module UserEventPayloadWithAccessWithoutLockedAccess
     PRIVATE = 'private'
     PUBLIC = 'public'
-    VALUES = ['private', 'public'].freeze
+    VALUES = %w[private public].freeze
     def self.from_value(value)
       value
     end
@@ -594,7 +594,7 @@ module OctridevVercel
     INTEGRATION = 'integration'
     POSTGRES = 'postgres'
     REDIS = 'redis'
-    VALUES = ['blob', 'edge-config', 'integration', 'postgres', 'redis'].freeze
+    VALUES = %w[blob edge-config integration postgres redis].freeze
     def self.from_value(value)
       value
     end
@@ -603,7 +603,7 @@ module OctridevVercel
   module UserEventPayloadWithLockedAccess
     PRIVATE = 'private'
     PUBLIC = 'public'
-    VALUES = ['private', 'public'].freeze
+    VALUES = %w[private public].freeze
     def self.from_value(value)
       value
     end
@@ -624,7 +624,7 @@ module OctridevVercel
     INTEGRATION = 'integration'
     POSTGRES = 'postgres'
     REDIS = 'redis'
-    VALUES = ['blob', 'edge-config', 'integration', 'postgres', 'redis'].freeze
+    VALUES = %w[blob edge-config integration postgres redis].freeze
     def self.from_value(value)
       value
     end
@@ -633,7 +633,7 @@ module OctridevVercel
   module UserEventPayloadWithCaseNumberActorType
     ADMIN = 'admin'
     USER = 'user'
-    VALUES = ['admin', 'user'].freeze
+    VALUES = %w[admin user].freeze
     def self.from_value(value)
       value
     end

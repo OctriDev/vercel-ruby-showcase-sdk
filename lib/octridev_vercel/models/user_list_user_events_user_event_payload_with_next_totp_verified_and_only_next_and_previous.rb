@@ -71,7 +71,11 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :authoritative, :basis, :email_domain, :email_verified, :hosted_domain_match,
+    attr_reader :authoritative,
+                :basis,
+                :email_domain,
+                :email_verified,
+                :hosted_domain_match,
                 :mx_outcome
 
     def initialize(**attributes)
@@ -139,8 +143,7 @@ module OctridevVercel
       prev_email: 'prevEmail'
     }.freeze
     REQUIRED_FIELDS = %i[email prev_email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email, :prev_email
@@ -245,8 +248,7 @@ module OctridevVercel
       repository_name: 'repositoryName'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name repository_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name, :repository_name
@@ -278,8 +280,7 @@ module OctridevVercel
       repository_name: 'repositoryName'
     }.freeze
     REQUIRED_FIELDS = %i[digest project_id project_name reference repository_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :digest, :project_id, :project_name, :reference, :repository_name
@@ -310,8 +311,7 @@ module OctridevVercel
       repository_name: 'repositoryName'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name reference repository_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name, :reference, :repository_name
@@ -345,11 +345,13 @@ module OctridevVercel
     REQUIRED_FIELDS = %i[
       project_id project_name repository_name shared_with_team_id shared_with_team_slug
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :project_id, :project_name, :repository_name, :shared_with_team_id,
+    attr_reader :project_id,
+                :project_name,
+                :repository_name,
+                :shared_with_team_id,
                 :shared_with_team_slug
 
     def initialize(**attributes)
@@ -378,8 +380,7 @@ module OctridevVercel
       shared_with_team_id: 'sharedWithTeamId'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name repository_name shared_with_team_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name, :repository_name, :shared_with_team_id
@@ -445,8 +446,7 @@ module OctridevVercel
       repository_name: 'repositoryName'
     }.freeze
     REQUIRED_FIELDS = %i[project_id project_name removed_team_ids repository_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :project_id, :project_name, :removed_team_ids, :repository_name
@@ -474,8 +474,7 @@ module OctridevVercel
       rule_name: 'ruleName'
     }.freeze
     REQUIRED_FIELDS = %i[rule_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :rule_name
@@ -504,8 +503,7 @@ module OctridevVercel
       previous_project_count: 'previousProjectCount'
     }.freeze
     REQUIRED_FIELDS = %i[next_project_count previous_project_count].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[next_project_count previous_project_count].freeze
 
     attr_reader :next_project_count, :previous_project_count
@@ -533,8 +531,7 @@ module OctridevVercel
       custom_alert_title: 'customAlertTitle'
     }.freeze
     REQUIRED_FIELDS = %i[custom_alert_title].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :custom_alert_title
@@ -631,8 +628,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :name

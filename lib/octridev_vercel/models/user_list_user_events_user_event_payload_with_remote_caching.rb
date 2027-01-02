@@ -43,8 +43,7 @@ module OctridevVercel
       deleted_count: 'deletedCount'
     }.freeze
     REQUIRED_FIELDS = %i[deleted_count].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :deleted_count
@@ -141,8 +140,7 @@ module OctridevVercel
       previous: 'previous'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :next_, :previous
@@ -171,8 +169,7 @@ module OctridevVercel
       ips: 'ips'
     }.freeze
     REQUIRED_FIELDS = %i[domain ips].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :domain, :ips
@@ -200,8 +197,7 @@ module OctridevVercel
       token_types: 'tokenTypes'
     }.freeze
     REQUIRED_FIELDS = %i[token_types].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :token_types
@@ -232,8 +228,7 @@ module OctridevVercel
       to: 'to'
     }.freeze
     REQUIRED_FIELDS = %i[export_id format from to].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :export_id, :format, :from, :to
@@ -261,8 +256,7 @@ module OctridevVercel
       file_id: 'fileId'
     }.freeze
     REQUIRED_FIELDS = %i[file_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :file_id
@@ -290,8 +284,7 @@ module OctridevVercel
       slug: 'slug'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :slug
@@ -460,8 +453,7 @@ module OctridevVercel
       organization_id: 'organizationId'
     }.freeze
     REQUIRED_FIELDS = %i[organization_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :organization_id
@@ -490,8 +482,7 @@ module OctridevVercel
       team_ids: 'teamIds'
     }.freeze
     REQUIRED_FIELDS = %i[organization_id team_ids].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :organization_id, :team_ids
@@ -519,8 +510,7 @@ module OctridevVercel
       team_name: 'teamName'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :team_name
@@ -591,8 +581,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[deleted_at].freeze
 
     attr_reader :deleted_at, :username
@@ -658,8 +647,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :username

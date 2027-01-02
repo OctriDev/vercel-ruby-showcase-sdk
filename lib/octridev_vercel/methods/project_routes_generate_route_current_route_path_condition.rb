@@ -12,8 +12,7 @@ module OctridevVercel
           syntax: 'syntax'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :value, :syntax
@@ -45,8 +44,7 @@ module OctridevVercel
           missing: 'missing'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :field, :operator, :key, :value, :missing
@@ -76,8 +74,7 @@ module OctridevVercel
           op: 'op'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :key, :value, :op
@@ -511,6 +508,7 @@ module OctridevVercel
 
       class GetRouteVersionsResponse
         include ::Enumerable
+
         FIELDS = {
           versions: 'versions'
         }.freeze

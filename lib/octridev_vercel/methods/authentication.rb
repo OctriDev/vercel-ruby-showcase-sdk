@@ -13,8 +13,7 @@ module OctridevVercel
           project_id: 'projectId'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :name, :expires_at
@@ -118,8 +117,7 @@ module OctridevVercel
           token_id: 'tokenId'
         }.freeze
         REQUIRED_FIELDS = %i[token_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The unique identifier of the token that was deleted.

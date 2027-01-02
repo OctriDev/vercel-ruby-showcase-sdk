@@ -133,9 +133,11 @@ module OctridevVercel
             )
             items = SdkClient.page_value(page, :sandboxes) || []
             break if items.empty?
+
             items.each { |item| y << item }
             next_cursor = SdkClient.page_value(page, :pagination, :next_)
             break if next_cursor.nil?
+
             cursor = next_cursor
           end
         end
@@ -173,10 +175,12 @@ module OctridevVercel
             )
             items = SdkClient.page_value(page, :sandboxes) || []
             break if items.empty?
+
             next_cursor = SdkClient.page_value(page, :pagination, :next_)
             has_more = !next_cursor.nil?
             y << ListNamedSandboxesPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             cursor = next_cursor
           end
         end

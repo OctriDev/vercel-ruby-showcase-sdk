@@ -12,8 +12,7 @@ module OctridevVercel
       updated_at: 'updatedAt'
     }.freeze
     REQUIRED_FIELDS = %i[digest items slug updated_at].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :digest, :items, :updated_at
@@ -48,8 +47,7 @@ module OctridevVercel
       updated_by: 'updatedBy'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :items_bytes, :items_count, :updated_at, :updated_by
@@ -81,8 +79,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[email id username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :avatar, :email, :id, :name, :username
@@ -155,8 +152,7 @@ module OctridevVercel
       updated_at: 'updatedAt'
     }.freeze
     REQUIRED_FIELDS = %i[digest items slug updated_at].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :digest, :items, :updated_at
@@ -191,8 +187,7 @@ module OctridevVercel
       updated_by: 'updatedBy'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :items_bytes, :items_count, :updated_at, :updated_by
@@ -224,8 +219,7 @@ module OctridevVercel
       username: 'username'
     }.freeze
     REQUIRED_FIELDS = %i[email id username].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :avatar, :email, :id, :name, :username
@@ -345,8 +339,7 @@ module OctridevVercel
       token: 'token'
     }.freeze
     REQUIRED_FIELDS = %i[created_at edge_config_id id label partial_token].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :created_at, :edge_config_id, :label
@@ -556,7 +549,7 @@ module OctridevVercel
   module PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateOperation
     UPDATE = 'update'
     UPSERT = 'upsert'
-    VALUES = ['update', 'upsert'].freeze
+    VALUES = %w[update upsert].freeze
     def self.from_value(value)
       value
     end
@@ -565,7 +558,7 @@ module OctridevVercel
   module PatchEdgeConfigItemsRequestItemsItemWithDescriptionOperation
     UPDATE = 'update'
     UPSERT = 'upsert'
-    VALUES = ['update', 'upsert'].freeze
+    VALUES = %w[update upsert].freeze
     def self.from_value(value)
       value
     end

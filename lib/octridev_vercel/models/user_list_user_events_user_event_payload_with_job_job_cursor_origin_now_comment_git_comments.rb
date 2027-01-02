@@ -51,8 +51,7 @@ module OctridevVercel
       sha: 'sha'
     }.freeze
     REQUIRED_FIELDS = %i[owner owner_id ref repo repo_id sha].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :ref, :sha
@@ -122,8 +121,18 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[custom_env_id project_id].freeze
 
-    attr_reader :created_at, :custom_env_id, :eventful, :git_comments, :linked_project_id, :owner,
-                :pr_id, :project_id, :provider, :repo, :repo_id, :type
+    attr_reader :created_at,
+                :custom_env_id,
+                :eventful,
+                :git_comments,
+                :linked_project_id,
+                :owner,
+                :pr_id,
+                :project_id,
+                :provider,
+                :repo,
+                :repo_id,
+                :type
     # @return [UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo]
     #   Cursor Origin
     attr_reader :head_info
@@ -154,8 +163,7 @@ module OctridevVercel
       job: 'job'
     }.freeze
     REQUIRED_FIELDS = %i[job].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :job
@@ -183,8 +191,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name
@@ -212,8 +219,7 @@ module OctridevVercel
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name
@@ -291,7 +297,12 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :git_committer_name, :git_user_platform, :project_id, :project_name, :reason, :sha,
+    attr_reader :git_committer_name,
+                :git_user_platform,
+                :project_id,
+                :project_name,
+                :reason,
+                :sha,
                 :source
 
     def initialize(**attributes)
@@ -320,8 +331,7 @@ module OctridevVercel
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = %i[id meta name url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :id, :meta, :name, :url
@@ -516,8 +526,7 @@ module OctridevVercel
       project_name: 'projectName'
     }.freeze
     REQUIRED_FIELDS = %i[deployment_id deployment_name deployment_url project_id project_name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[deployment_name deployment_url].freeze
 
     attr_reader :deployment_id, :deployment_name, :deployment_url, :project_id, :project_name
@@ -552,11 +561,14 @@ module OctridevVercel
     REQUIRED_FIELDS = %i[
       configuration_id integration_id integration_name integration_slug owner_id
     ].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :configuration_id, :integration_id, :integration_name, :integration_slug, :owner_id,
+    attr_reader :configuration_id,
+                :integration_id,
+                :integration_name,
+                :integration_slug,
+                :owner_id,
                 :project_ids
 
     def initialize(**attributes)
@@ -587,8 +599,7 @@ module OctridevVercel
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = %i[domain id name type value].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :domain, :id, :mx_priority, :name, :type, :value
@@ -635,8 +646,16 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :action, :domain, :id, :initiator, :mx_priority, :name, :previous_value, :source,
-                :type, :value
+    attr_reader :action,
+                :domain,
+                :id,
+                :initiator,
+                :mx_priority,
+                :name,
+                :previous_value,
+                :source,
+                :type,
+                :value
 
     def initialize(**attributes)
       SdkModel.assign(self, attributes)

@@ -136,10 +136,29 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :blocks, :completed_at, :conclusion, :conclusion_text, :created_at, :deployment_id,
-                :expectation_ref, :external_id, :external_url, :id, :name, :output, :owner_id,
-                :project_id, :requires, :started_at, :status, :targets, :task_summary, :timeout,
-                :updated_at, :check_id, :source
+    attr_reader :blocks,
+                :completed_at,
+                :conclusion,
+                :conclusion_text,
+                :created_at,
+                :deployment_id,
+                :expectation_ref,
+                :external_id,
+                :external_url,
+                :id,
+                :name,
+                :output,
+                :owner_id,
+                :project_id,
+                :requires,
+                :started_at,
+                :status,
+                :targets,
+                :task_summary,
+                :timeout,
+                :updated_at,
+                :check_id,
+                :source
     # @return [Float] Latest aggregate revision applied to this check run.
     attr_reader :expectation_revision
 
@@ -169,8 +188,7 @@ module OctridevVercel
       job_run_attempt: 'jobRunAttempt'
     }.freeze
     REQUIRED_FIELDS = %i[invocation_attempt invocation_id job_definition_id job_run_attempt].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :invocation_attempt, :invocation_id, :job_definition_id, :job_run_attempt
@@ -201,8 +219,7 @@ module OctridevVercel
       total: 'total'
     }.freeze
     REQUIRED_FIELDS = %i[failed pending succeeded total].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :failed, :pending, :succeeded, :total
@@ -353,10 +370,28 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :blocks, :completed_at, :conclusion, :conclusion_text, :created_at, :deployment_id,
-                :expectation_ref, :external_id, :external_url, :id, :name, :output, :owner_id,
-                :project_id, :requires, :started_at, :status, :targets, :task_summary, :timeout,
-                :updated_at, :source
+    attr_reader :blocks,
+                :completed_at,
+                :conclusion,
+                :conclusion_text,
+                :created_at,
+                :deployment_id,
+                :expectation_ref,
+                :external_id,
+                :external_url,
+                :id,
+                :name,
+                :output,
+                :owner_id,
+                :project_id,
+                :requires,
+                :started_at,
+                :status,
+                :targets,
+                :task_summary,
+                :timeout,
+                :updated_at,
+                :source
     # @return [Float] Latest aggregate revision applied to this check run.
     attr_reader :expectation_revision
 
@@ -390,8 +425,8 @@ module OctridevVercel
     DEPLOYMENT_PROMOTION = 'deployment-promotion'
     DEPLOYMENT_START = 'deployment-start'
     NONE = 'none'
-    VALUES = [
-      'build-start', 'deployment-alias', 'deployment-promotion', 'deployment-start', 'none'
+    VALUES = %w[
+      build-start deployment-alias deployment-promotion deployment-start none
     ].freeze
     def self.from_value(value)
       value
@@ -405,7 +440,7 @@ module OctridevVercel
     SKIPPED = 'skipped'
     SUCCEEDED = 'succeeded'
     TIMEOUT = 'timeout'
-    VALUES = ['canceled', 'failed', 'neutral', 'skipped', 'succeeded', 'timeout'].freeze
+    VALUES = %w[canceled failed neutral skipped succeeded timeout].freeze
     def self.from_value(value)
       value
     end
@@ -415,7 +450,7 @@ module OctridevVercel
     BUILD_READY = 'build-ready'
     DEPLOYMENT_URL = 'deployment-url'
     NONE = 'none'
-    VALUES = ['build-ready', 'deployment-url', 'none'].freeze
+    VALUES = %w[build-ready deployment-url none].freeze
     def self.from_value(value)
       value
     end
@@ -449,7 +484,7 @@ module OctridevVercel
     BITBUCKET = 'bitbucket'
     GITHUB = 'github'
     GITLAB = 'gitlab'
-    VALUES = ['bitbucket', 'github', 'gitlab'].freeze
+    VALUES = %w[bitbucket github gitlab].freeze
     def self.from_value(value)
       value
     end
@@ -458,7 +493,7 @@ module OctridevVercel
   module ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheckOrigin
     API = 'api'
     PLATFORM = 'platform'
-    VALUES = ['api', 'platform'].freeze
+    VALUES = %w[api platform].freeze
     def self.from_value(value)
       value
     end
@@ -565,7 +600,7 @@ module OctridevVercel
     COMPLETED = 'completed'
     QUEUED = 'queued'
     RUNNING = 'running'
-    VALUES = ['completed', 'queued', 'running'].freeze
+    VALUES = %w[completed queued running].freeze
     def self.from_value(value)
       value
     end
@@ -577,8 +612,8 @@ module OctridevVercel
     DEPLOYMENT_PROMOTION = 'deployment-promotion'
     DEPLOYMENT_START = 'deployment-start'
     NONE = 'none'
-    VALUES = [
-      'build-start', 'deployment-alias', 'deployment-promotion', 'deployment-start', 'none'
+    VALUES = %w[
+      build-start deployment-alias deployment-promotion deployment-start none
     ].freeze
     def self.from_value(value)
       value
@@ -592,7 +627,7 @@ module OctridevVercel
     SKIPPED = 'skipped'
     SUCCEEDED = 'succeeded'
     TIMEOUT = 'timeout'
-    VALUES = ['canceled', 'failed', 'neutral', 'skipped', 'succeeded', 'timeout'].freeze
+    VALUES = %w[canceled failed neutral skipped succeeded timeout].freeze
     def self.from_value(value)
       value
     end
@@ -602,7 +637,7 @@ module OctridevVercel
     BUILD_READY = 'build-ready'
     DEPLOYMENT_URL = 'deployment-url'
     NONE = 'none'
-    VALUES = ['build-ready', 'deployment-url', 'none'].freeze
+    VALUES = %w[build-ready deployment-url none].freeze
     def self.from_value(value)
       value
     end
@@ -656,7 +691,7 @@ module OctridevVercel
     COMPLETED = 'completed'
     QUEUED = 'queued'
     RUNNING = 'running'
-    VALUES = ['completed', 'queued', 'running'].freeze
+    VALUES = %w[completed queued running].freeze
     def self.from_value(value)
       value
     end
@@ -670,8 +705,7 @@ module OctridevVercel
       job_run_attempt: 'jobRunAttempt'
     }.freeze
     REQUIRED_FIELDS = %i[invocation_attempt invocation_id job_definition_id job_run_attempt].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :invocation_attempt, :invocation_id, :job_definition_id, :job_run_attempt

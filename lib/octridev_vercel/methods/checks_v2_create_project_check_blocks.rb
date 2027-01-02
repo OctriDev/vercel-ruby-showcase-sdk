@@ -12,8 +12,8 @@ module OctridevVercel
         DEPLOYMENT_ALIAS = 'deployment-alias'
         DEPLOYMENT_PROMOTION = 'deployment-promotion'
         NONE = 'none'
-        VALUES = [
-          'build-start', 'deployment-start', 'deployment-alias', 'deployment-promotion', 'none'
+        VALUES = %w[
+          build-start deployment-start deployment-alias deployment-promotion none
         ].freeze
         def self.from_value(value)
           value
@@ -24,7 +24,7 @@ module OctridevVercel
         BUILD_READY = 'build-ready'
         DEPLOYMENT_URL = 'deployment-url'
         NONE = 'none'
-        VALUES = ['build-ready', 'deployment-url', 'none'].freeze
+        VALUES = %w[build-ready deployment-url none].freeze
         def self.from_value(value)
           value
         end
@@ -36,8 +36,8 @@ module OctridevVercel
         DEPLOYMENT_ALIAS = 'deployment-alias'
         DEPLOYMENT_PROMOTION = 'deployment-promotion'
         NONE = 'none'
-        VALUES = [
-          'build-start', 'deployment-start', 'deployment-alias', 'deployment-promotion', 'none'
+        VALUES = %w[
+          build-start deployment-start deployment-alias deployment-promotion none
         ].freeze
         def self.from_value(value)
           value
@@ -51,7 +51,7 @@ module OctridevVercel
         FAILED = 'failed'
         NEUTRAL = 'neutral'
         SUCCEEDED = 'succeeded'
-        VALUES = ['canceled', 'skipped', 'timeout', 'failed', 'neutral', 'succeeded'].freeze
+        VALUES = %w[canceled skipped timeout failed neutral succeeded].freeze
         def self.from_value(value)
           value
         end
@@ -61,7 +61,7 @@ module OctridevVercel
         BUILD_READY = 'build-ready'
         DEPLOYMENT_URL = 'deployment-url'
         NONE = 'none'
-        VALUES = ['build-ready', 'deployment-url', 'none'].freeze
+        VALUES = %w[build-ready deployment-url none].freeze
         def self.from_value(value)
           value
         end
@@ -72,7 +72,7 @@ module OctridevVercel
         INTEGRATION = 'integration'
         VERCEL = 'vercel'
         WEBHOOK = 'webhook'
-        VALUES = ['git-provider', 'integration', 'vercel', 'webhook'].freeze
+        VALUES = %w[git-provider integration vercel webhook].freeze
         def self.from_value(value)
           value
         end
@@ -82,7 +82,7 @@ module OctridevVercel
         QUEUED = 'queued'
         RUNNING = 'running'
         COMPLETED = 'completed'
-        VALUES = ['queued', 'running', 'completed'].freeze
+        VALUES = %w[queued running completed].freeze
         def self.from_value(value)
           value
         end
@@ -111,7 +111,7 @@ module OctridevVercel
         INTEGRATION = 'integration'
         VERCEL = 'vercel'
         WEBHOOK = 'webhook'
-        VALUES = ['git-provider', 'integration', 'vercel', 'webhook'].freeze
+        VALUES = %w[git-provider integration vercel webhook].freeze
         def self.from_value(value)
           value
         end
@@ -123,8 +123,8 @@ module OctridevVercel
         DEPLOYMENT_PROMOTION = 'deployment-promotion'
         DEPLOYMENT_START = 'deployment-start'
         NONE = 'none'
-        VALUES = [
-          'build-start', 'deployment-alias', 'deployment-promotion', 'deployment-start', 'none'
+        VALUES = %w[
+          build-start deployment-alias deployment-promotion deployment-start none
         ].freeze
         def self.from_value(value)
           value
@@ -137,8 +137,8 @@ module OctridevVercel
         DEPLOYMENT_PROMOTION = 'deployment-promotion'
         DEPLOYMENT_START = 'deployment-start'
         NONE = 'none'
-        VALUES = [
-          'build-start', 'deployment-alias', 'deployment-promotion', 'deployment-start', 'none'
+        VALUES = %w[
+          build-start deployment-alias deployment-promotion deployment-start none
         ].freeze
         def self.from_value(value)
           value
@@ -149,7 +149,7 @@ module OctridevVercel
         BUILD_READY = 'build-ready'
         DEPLOYMENT_URL = 'deployment-url'
         NONE = 'none'
-        VALUES = ['build-ready', 'deployment-url', 'none'].freeze
+        VALUES = %w[build-ready deployment-url none].freeze
         def self.from_value(value)
           value
         end
@@ -160,7 +160,7 @@ module OctridevVercel
         INTEGRATION = 'integration'
         VERCEL = 'vercel'
         WEBHOOK = 'webhook'
-        VALUES = ['git-provider', 'integration', 'vercel', 'webhook'].freeze
+        VALUES = %w[git-provider integration vercel webhook].freeze
         def self.from_value(value)
           value
         end
@@ -171,7 +171,7 @@ module OctridevVercel
         INTEGRATION = 'integration'
         VERCEL = 'vercel'
         WEBHOOK = 'webhook'
-        VALUES = ['git-provider', 'integration', 'vercel', 'webhook'].freeze
+        VALUES = %w[git-provider integration vercel webhook].freeze
         def self.from_value(value)
           value
         end
@@ -183,8 +183,8 @@ module OctridevVercel
         DEPLOYMENT_PROMOTION = 'deployment-promotion'
         DEPLOYMENT_START = 'deployment-start'
         NONE = 'none'
-        VALUES = [
-          'build-start', 'deployment-alias', 'deployment-promotion', 'deployment-start', 'none'
+        VALUES = %w[
+          build-start deployment-alias deployment-promotion deployment-start none
         ].freeze
         def self.from_value(value)
           value
@@ -195,7 +195,7 @@ module OctridevVercel
         BUILD_READY = 'build-ready'
         DEPLOYMENT_URL = 'deployment-url'
         NONE = 'none'
-        VALUES = ['build-ready', 'deployment-url', 'none'].freeze
+        VALUES = %w[build-ready deployment-url none].freeze
         def self.from_value(value)
           value
         end
@@ -214,7 +214,7 @@ module OctridevVercel
         BUILD_READY = 'build-ready'
         DEPLOYMENT_URL = 'deployment-url'
         NONE = 'none'
-        VALUES = ['build-ready', 'deployment-url', 'none'].freeze
+        VALUES = %w[build-ready deployment-url none].freeze
         def self.from_value(value)
           value
         end
@@ -224,7 +224,7 @@ module OctridevVercel
         BUILD_READY = 'build-ready'
         DEPLOYMENT_URL = 'deployment-url'
         NONE = 'none'
-        VALUES = ['build-ready', 'deployment-url', 'none'].freeze
+        VALUES = %w[build-ready deployment-url none].freeze
         def self.from_value(value)
           value
         end
@@ -245,8 +245,8 @@ module OctridevVercel
         DEPLOYMENT_PROMOTION = 'deployment-promotion'
         DEPLOYMENT_START = 'deployment-start'
         NONE = 'none'
-        VALUES = [
-          'build-start', 'deployment-alias', 'deployment-promotion', 'deployment-start', 'none'
+        VALUES = %w[
+          build-start deployment-alias deployment-promotion deployment-start none
         ].freeze
         def self.from_value(value)
           value

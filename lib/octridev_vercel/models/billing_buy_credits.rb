@@ -10,8 +10,7 @@ module OctridevVercel
       checkout_session_url: 'checkoutSessionUrl'
     }.freeze
     REQUIRED_FIELDS = %i[checkout_session_id checkout_session_url].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :checkout_session_id, :checkout_session_url
@@ -239,8 +238,7 @@ module OctridevVercel
       replaces_price_id: 'replacesPriceId'
     }.freeze
     REQUIRED_FIELDS = %i[fixed_price_quantity replaces_price_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] The quantity for the fixed price
@@ -327,8 +325,7 @@ module OctridevVercel
       pending_subscription_change_id: 'pendingSubscriptionChangeId'
     }.freeze
     REQUIRED_FIELDS = %i[pending_subscription_change_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the pending subscription change
@@ -451,8 +448,7 @@ module OctridevVercel
       pending_subscription_change_id: 'pendingSubscriptionChangeId'
     }.freeze
     REQUIRED_FIELDS = %i[pending_subscription_change_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the pending subscription change
@@ -523,8 +519,7 @@ module OctridevVercel
       price_id: 'priceId'
     }.freeze
     REQUIRED_FIELDS = %i[price_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the price to add
@@ -554,8 +549,7 @@ module OctridevVercel
       price_id: 'priceId'
     }.freeze
     REQUIRED_FIELDS = %i[price_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the price to remove
@@ -586,8 +580,7 @@ module OctridevVercel
       replaces_price_id: 'replacesPriceId'
     }.freeze
     REQUIRED_FIELDS = %i[fixed_price_quantity replaces_price_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Float] The quantity for the fixed price

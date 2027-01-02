@@ -301,8 +301,18 @@ module OctridevVercel
         }.freeze
         NULLABLE_FIELDS = [].freeze
 
-        attr_reader :ai, :authentication, :checks, :experimentation, :log_drain, :messaging,
-                    :observability, :other, :storage, :trace_drain, :video, :workflow
+        attr_reader :ai,
+                    :authentication,
+                    :checks,
+                    :experimentation,
+                    :log_drain,
+                    :messaging,
+                    :observability,
+                    :other,
+                    :storage,
+                    :trace_drain,
+                    :video,
+                    :workflow
 
         def initialize(**attributes)
           SdkModel.assign(self, attributes)
@@ -367,6 +377,7 @@ module OctridevVercel
 
       class GetConfigurationProductsResponse
         include ::Enumerable
+
         FIELDS = {
           configuration: 'configuration',
           integration: 'integration',
@@ -489,8 +500,7 @@ module OctridevVercel
           repos: 'repos'
         }.freeze
         REQUIRED_FIELDS = %i[providers].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :owners, :providers, :repos

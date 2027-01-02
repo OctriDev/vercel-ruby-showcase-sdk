@@ -18,7 +18,7 @@ module OctridevVercel
     LOG = 'log'
     RATE_LIMIT = 'rate_limit'
     BYPASS = 'bypass'
-    VALUES = ['deny', 'challenge', 'log', 'rate_limit', 'bypass'].freeze
+    VALUES = %w[deny challenge log rate_limit bypass].freeze
     def self.from_value(value)
       value
     end
@@ -27,7 +27,7 @@ module OctridevVercel
   module GetSecurityFirewallEventsActionType
     SYSTEM_ACTION = 'system-action'
     CUSTOMER_ACTION = 'customer-action'
-    VALUES = ['system-action', 'customer-action'].freeze
+    VALUES = %w[system-action customer-action].freeze
     def self.from_value(value)
       value
     end
@@ -36,7 +36,7 @@ module OctridevVercel
   module GetSecurityFirewallEventsRuleKind
     SYSTEM = 'system'
     CUSTOM = 'custom'
-    VALUES = ['system', 'custom'].freeze
+    VALUES = %w[system custom].freeze
     def self.from_value(value)
       value
     end
@@ -57,7 +57,7 @@ module OctridevVercel
     LOG = 'log'
     RATE_LIMIT = 'rate_limit'
     BYPASS = 'bypass'
-    VALUES = ['deny', 'challenge', 'log', 'rate_limit', 'bypass'].freeze
+    VALUES = %w[deny challenge log rate_limit bypass].freeze
     def self.from_value(value)
       value
     end
@@ -66,7 +66,7 @@ module OctridevVercel
   module GetSecurityFirewallEventsSummaryActionType
     SYSTEM_ACTION = 'system-action'
     CUSTOMER_ACTION = 'customer-action'
-    VALUES = ['system-action', 'customer-action'].freeze
+    VALUES = %w[system-action customer-action].freeze
     def self.from_value(value)
       value
     end
@@ -75,7 +75,7 @@ module OctridevVercel
   module GetSecurityFirewallEventsSummaryRuleKind
     SYSTEM = 'system'
     CUSTOM = 'custom'
-    VALUES = ['system', 'custom'].freeze
+    VALUES = %w[system custom].freeze
     def self.from_value(value)
       value
     end
@@ -337,7 +337,13 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = %i[validation_errors].freeze
 
-    attr_reader :action, :active, :condition_group, :description, :id, :name, :valid,
+    attr_reader :action,
+                :active,
+                :condition_group,
+                :description,
+                :id,
+                :name,
+                :valid,
                 :validation_errors
 
     def initialize(**attributes)
@@ -614,7 +620,13 @@ module OctridevVercel
     }.freeze
     NULLABLE_FIELDS = [].freeze
 
-    attr_reader :action, :active, :condition_group, :description, :id, :name, :valid,
+    attr_reader :action,
+                :active,
+                :condition_group,
+                :description,
+                :id,
+                :name,
+                :valid,
                 :validation_errors
 
     def initialize(**attributes)
@@ -652,7 +664,7 @@ module OctridevVercel
     LOG = 'log'
     RATE_LIMIT = 'rate_limit'
     REDIRECT = 'redirect'
-    VALUES = ['allow', 'bypass', 'challenge', 'deny', 'log', 'rate_limit', 'redirect'].freeze
+    VALUES = %w[allow bypass challenge deny log rate_limit redirect].freeze
     def self.from_value(value)
       value
     end
@@ -680,7 +692,7 @@ module OctridevVercel
     DENY = 'deny'
     LOG = 'log'
     RATE_LIMIT = 'rate_limit'
-    VALUES = ['challenge', 'deny', 'log', 'rate_limit'].freeze
+    VALUES = %w[challenge deny log rate_limit].freeze
     def self.from_value(value)
       value
     end
