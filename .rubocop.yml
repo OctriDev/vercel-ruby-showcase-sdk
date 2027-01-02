@@ -1,0 +1,81 @@
+# Auto-generated SDK
+AllCops:
+  NewCops: enable
+  TargetRubyVersion: 3.0
+  SuggestExtensions: false
+
+# An operation such as `getPet` keeps the name the API gives it.
+Naming/AccessorMethodName:
+  Enabled: false
+Naming/MethodParameterName:
+  MinNameLength: 1
+Naming/VariableNumber:
+  AllowedPatterns: ['\A[a-zA-Z]+_[0-9]+\z']
+
+# A comment, a name of 60 characters and a text of 80 cannot be broken. Any
+# other line past the limit is reported without failing the run.
+Layout/LineLength:
+  Max: 120
+  Severity: info
+  AllowedPatterns:
+    - '\A\s*#'
+    - '\S{60}'
+    - '\A\s*(\S+ ){0,2}"[^"]{80,}"\S*\z'
+    - "\\A\\s*(\\S+ ){0,2}'[^']{80,}'\\S*\\z"
+
+# A list that does not fit on one line has a line for each item.
+Layout/FirstHashElementLineBreak:
+  Enabled: true
+  AllowMultilineFinalElement: true
+Layout/FirstMethodArgumentLineBreak:
+  Enabled: true
+  AllowMultilineFinalElement: true
+Layout/FirstMethodParameterLineBreak:
+  Enabled: true
+  AllowMultilineFinalElement: true
+Layout/MultilineHashKeyLineBreaks:
+  Enabled: true
+  AllowMultilineFinalElement: true
+Layout/MultilineMethodArgumentLineBreaks:
+  Enabled: true
+  AllowMultilineFinalElement: true
+Layout/MultilineMethodParameterLineBreaks:
+  Enabled: true
+  AllowMultilineFinalElement: true
+
+# A model the API does not describe has nothing to say beyond its name.
+Style/Documentation:
+  Enabled: false
+
+Layout/FirstArrayElementIndentation:
+  EnforcedStyle: consistent
+Layout/FirstHashElementIndentation:
+  EnforcedStyle: consistent
+
+# Keyword arguments are the SDK's named-parameter surface, not a long
+# positional list, so they are not counted against this cop.
+Metrics/ParameterLists:
+  CountKeywordArgs: false
+  Max: 20
+
+# Generated transport, operation, and replay code has a schema-sized
+# shape. These package-wide ceilings keep the metrics active while
+# leaving room for the largest supported generated fixture.
+Metrics/AbcSize:
+  Max: 70
+Metrics/BlockLength:
+  Max: 100
+  CountAsOne: [array, hash, method_call]
+Metrics/CollectionLiteralLength:
+  Enabled: false
+Metrics/ClassLength:
+  Max: 12000
+Metrics/CyclomaticComplexity:
+  Max: 20
+Metrics/MethodLength:
+  Max: 100
+  CountAsOne: [array, hash, method_call]
+Metrics/ModuleLength:
+  Max: 6000
+Metrics/PerceivedComplexity:
+  Max: 25
